@@ -1,0 +1,121 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "carola",
+      "action": "attack",
+      "run": "carola-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        76,
+        51,
+        605,
+        1170
+      ],
+      "output_size": [
+        529,
+        1119
+      ],
+      "source_center_x": 340.0,
+      "source_bottom": 1165,
+      "main_component_area": 286757,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "carola",
+      "action": "attack",
+      "run": "carola-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        703,
+        67,
+        1234,
+        1185
+      ],
+      "output_size": [
+        531,
+        1118
+      ],
+      "source_center_x": 968.0,
+      "source_bottom": 1180,
+      "main_component_area": 281906,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "carola",
+      "action": "attack",
+      "run": "carola-v2",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1303,
+        1207
+      ],
+      "source_bbox": [
+        72,
+        48,
+        620,
+        1152
+      ],
+      "output_size": [
+        548,
+        1104
+      ],
+      "source_center_x": 345.5,
+      "source_bottom": 1147,
+      "main_component_area": 278354,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "carola",
+      "action": "attack",
+      "run": "carola-v2",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1303,
+        1207
+      ],
+      "source_bbox": [
+        721,
+        105,
+        1203,
+        1201
+      ],
+      "output_size": [
+        482,
+        1096
+      ],
+      "source_center_x": 961.5,
+      "source_bottom": 1196,
+      "main_component_area": 276394,
+      "resized": false
+    }
+  ]
+}

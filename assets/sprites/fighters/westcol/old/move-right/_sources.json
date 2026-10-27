@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "westcol",
+      "action": "move-right",
+      "run": "westcol-v1",
+      "state": "move-right",
+      "source_file": "move-right.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        26,
+        47,
+        474,
+        937
+      ],
+      "output_size": [
+        448,
+        890
+      ],
+      "source_center_x": 249.5,
+      "source_bottom": 932,
+      "main_component_area": 198579,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "westcol",
+      "action": "move-right",
+      "run": "westcol-v1",
+      "state": "move-right",
+      "source_file": "move-right.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        582,
+        57,
+        991,
+        949
+      ],
+      "output_size": [
+        409,
+        892
+      ],
+      "source_center_x": 786.0,
+      "source_bottom": 944,
+      "main_component_area": 179794,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "westcol",
+      "action": "move-right",
+      "run": "westcol-v1",
+      "state": "move-right",
+      "source_file": "move-right.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1048,
+        51,
+        1556,
+        948
+      ],
+      "output_size": [
+        508,
+        897
+      ],
+      "source_center_x": 1301.5,
+      "source_bottom": 943,
+      "main_component_area": 205798,
+      "resized": false
+    }
+  ]
+}

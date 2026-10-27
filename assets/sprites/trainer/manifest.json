@@ -1,0 +1,129 @@
+{
+  "id": "trainer",
+  "name": "Entrenador",
+  "version": 1,
+  "sprites": {
+    "attack": [
+      "attack/01.png",
+      "attack/02.png"
+    ],
+    "block": [
+      "block/01.png",
+      "block/02.png",
+      "block/03.png"
+    ],
+    "charge": [
+      "charge/01.png",
+      "charge/02.png",
+      "charge/03.png"
+    ],
+    "cornerSit": [
+      "corner-sit/01.png"
+    ],
+    "hit": [
+      "hit/01.png",
+      "hit/02.png",
+      "hit/03.png",
+      "hit/04.png"
+    ],
+    "idle": [
+      "idle/01.png",
+      "idle/02.png",
+      "idle/03.png",
+      "idle/04.png"
+    ],
+    "lose": [
+      "lose/01.png",
+      "lose/02.png"
+    ],
+    "moveLeft": [
+      "move-left/01.png",
+      "move-left/02.png",
+      "move-left/03.png"
+    ],
+    "moveRight": [
+      "move-right/01.png",
+      "move-right/02.png",
+      "move-right/03.png"
+    ],
+    "trainerArmsCrossed": [
+      "trainer-arms-crossed/01.png",
+      "trainer-arms-crossed/02.png",
+      "trainer-arms-crossed/03.png"
+    ],
+    "trainerBlink": [
+      "trainer-blink/01.png",
+      "trainer-blink/02.png",
+      "trainer-blink/03.png"
+    ],
+    "trainerCommenting": [
+      "trainer-commenting/01.png",
+      "trainer-commenting/02.png",
+      "trainer-commenting/03.png",
+      "trainer-commenting/04.png"
+    ],
+    "trainerIdle": [
+      "trainer-idle/01.png",
+      "trainer-idle/02.png",
+      "trainer-idle/03.png",
+      "trainer-idle/04.png"
+    ],
+    "trainerNod": [
+      "trainer-nod/01.png",
+      "trainer-nod/02.png",
+      "trainer-nod/03.png"
+    ],
+    "trainerPointing": [
+      "trainer-pointing/01.png",
+      "trainer-pointing/02.png",
+      "trainer-pointing/03.png",
+      "trainer-pointing/04.png"
+    ],
+    "victory": [
+      "victory/01.png",
+      "victory/02.png",
+      "victory/03.png"
+    ]
+  },
+  "animationModes": {
+    "attack": "RANDOM_POOL",
+    "block": "RANDOM_POOL",
+    "charge": "RANDOM_POOL",
+    "cornerSit": "SINGLE",
+    "hit": "RANDOM_POOL",
+    "idle": "LOOP",
+    "lose": "SEQUENCE",
+    "moveLeft": "LOOP",
+    "moveRight": "LOOP",
+    "trainerArmsCrossed": "RANDOM_POOL",
+    "trainerBlink": "SEQUENCE",
+    "trainerCommenting": "RANDOM_POOL",
+    "trainerIdle": "LOOP",
+    "trainerNod": "SEQUENCE",
+    "trainerPointing": "RANDOM_POOL",
+    "victory": "SEQUENCE"
+  },
+  "tutorialBehavior": {
+    "blink": {
+      "base": "trainerIdle",
+      "animation": "trainerBlink",
+      "while": "trainerIdle",
+      "intervalSeconds": [
+        4.5,
+        9.0
+      ]
+    },
+    "commenting": {
+      "animation": "trainerCommenting",
+      "changeEveryBubbles": [
+        2,
+        3
+      ]
+    },
+    "nod": {
+      "animation": "trainerNod",
+      "afterBubbleProbability": 0.33,
+      "returnTo": "trainerIdle"
+    }
+  }
+}

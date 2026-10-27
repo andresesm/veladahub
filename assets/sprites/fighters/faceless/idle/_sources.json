@@ -1,0 +1,121 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "faceless",
+      "action": "idle",
+      "run": "faceless-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1825,
+        862
+      ],
+      "source_bbox": [
+        20,
+        71,
+        434,
+        832
+      ],
+      "output_size": [
+        414,
+        761
+      ],
+      "source_center_x": 226.5,
+      "source_bottom": 827,
+      "main_component_area": 139649,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "faceless",
+      "action": "idle",
+      "run": "faceless-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1825,
+        862
+      ],
+      "source_bbox": [
+        476,
+        59,
+        890,
+        832
+      ],
+      "output_size": [
+        414,
+        773
+      ],
+      "source_center_x": 682.5,
+      "source_bottom": 827,
+      "main_component_area": 141531,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "faceless",
+      "action": "idle",
+      "run": "faceless-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1825,
+        862
+      ],
+      "source_bbox": [
+        932,
+        71,
+        1347,
+        832
+      ],
+      "output_size": [
+        415,
+        761
+      ],
+      "source_center_x": 1139.0,
+      "source_bottom": 827,
+      "main_component_area": 140127,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "faceless",
+      "action": "idle",
+      "run": "faceless-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        1825,
+        862
+      ],
+      "source_bbox": [
+        1389,
+        71,
+        1803,
+        832
+      ],
+      "output_size": [
+        414,
+        761
+      ],
+      "source_center_x": 1595.5,
+      "source_bottom": 827,
+      "main_component_area": 140283,
+      "resized": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "westcol",
+      "action": "portraits/hud-small",
+      "run": "portraits\\westcol-v1",
+      "state": "hud-small",
+      "source_file": "hud-small.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1254,
+        1254
+      ],
+      "source_bbox": [
+        68,
+        97,
+        1188,
+        1220
+      ],
+      "output_size": [
+        1120,
+        1123
+      ],
+      "source_center_x": 627.5,
+      "source_bottom": 1215,
+      "main_component_area": 768134,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "westcol",
+      "action": "portraits/hud-small",
+      "run": "portraits\\westcol-v2",
+      "state": "hud-small",
+      "source_file": "hud-small.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1254,
+        1254
+      ],
+      "source_bbox": [
+        51,
+        101,
+        1211,
+        1230
+      ],
+      "output_size": [
+        1160,
+        1129
+      ],
+      "source_center_x": 630.5,
+      "source_bottom": 1225,
+      "main_component_area": 792121,
+      "resized": false
+    }
+  ]
+}

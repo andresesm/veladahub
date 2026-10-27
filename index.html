@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+  <title>StreamHUB · Velada StreamHub· v0.9</title>
+  <meta name="theme-color" content="#05070b">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Velada">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/sprites/logo-crown.png">
+  <link rel="icon" type="image/png" href="assets/sprites/logo-crown.png">
+  <link rel="stylesheet" href="styles.css?v=combo-system-v3-stamina-window">
+</head>
+<body>
+
+  <div class="startup-overlay" id="startupOverlay" role="dialog" aria-modal="true" aria-label="Inicio de PunchHUB" tabindex="-1">
+    <div class="startup-story-video-layer" id="startupStoryVideoLayer" hidden aria-hidden="true">
+      <img class="startup-story-backdrop-image" id="startupStoryBackdropImage" alt="" draggable="false" hidden>
+      <div class="startup-story-blink" aria-hidden="true">
+        <div class="startup-story-blink-lid startup-story-blink-top"></div>
+        <div class="startup-story-blink-lid startup-story-blink-bottom"></div>
+      </div>
+      <div class="startup-story-video-shade" aria-hidden="true"></div>
+    </div>
+
+    <div class="startup-stage" id="startupLoadingStage">
+      <div class="startup-loading-title" id="startupLoadingLabel">CARGANDO ASSETS</div>
+      <div class="startup-progress-track" aria-hidden="true">
+        <div class="startup-progress-fill" id="startupProgressBar"></div>
+      </div>
+      <div class="startup-progress-text" id="startupProgressText">0%</div>
+      <div class="startup-progress-size" id="startupProgressSize">0.00 MB / CALCULANDO...</div>
+    </div>
+
+    <div class="startup-stage startup-notice-stage" id="startupNoticeStage" hidden>
+      <p>Este proyecto utiliza IA generativa en su producción visual. Al ser un juego completamente gratuito y sin financiación, realizar un trabajo de esta magnitud exclusivamente mediante encargos profesionales resulta totalmente inviable.
+
+Todo nuestro respeto y reconocimiento a diseñadores, ilustradores y creadores digitales: siempre que sea posible, prefieran trabajar con un artista, porque ninguna herramienta sustituye la intención, el criterio, el cariño y el alma que una persona puede aportar a una obra.</p>
+      <div class="startup-advance-cue" id="startupNoticeHint" hidden aria-hidden="true"><span class="startup-advance-chevron"></span></div>
+    </div>
+
+    <div class="startup-stage startup-name-stage" id="startupNameStage" hidden>
+      <form class="startup-profile-form" id="startupProfileForm" novalidate>
+        <label class="startup-name-copy" for="startupNameInput">¿Cuál es tu nombre?</label>
+        <div class="startup-profile-controls" id="startupProfileControls" aria-hidden="true" inert>
+          <input class="player-name-input" id="startupNameInput" type="text" maxlength="25" autocomplete="off" spellcheck="false" inputmode="text" aria-describedby="startupProfileError" required>
+          <fieldset class="startup-gender-options" aria-label="Personaje">
+            <label title="Hombre"><input id="startupGenderMale" type="radio" name="startupGender" value="male" aria-label="Hombre" required><span aria-hidden="true">♂</span></label>
+            <label title="Mujer"><input id="startupGenderFemale" type="radio" name="startupGender" value="female" aria-label="Mujer" required><span aria-hidden="true">♀</span></label>
+          </fieldset>
+          <p class="startup-profile-error" id="startupProfileError" role="alert"></p>
+          <button class="startup-ok-btn startup-profile-confirm" id="startupNameConfirmButton" type="button" disabled>CONFIRMAR</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="startup-stage startup-fullscreen-stage" id="startupFullscreenStage" hidden>
+      <div class="startup-fullscreen-title">Juega mejor en pantalla completa</div>
+      <img class="startup-fullscreen-image" id="startupFullscreenImage" src="assets/Keyboard-fullscreen.png" alt="Tecla para usar pantalla completa">
+      <aside class="startup-ios-advice" id="startupIOSAudioStage" hidden>
+        <img class="startup-ios-audio-image" id="startupIOSAudioImage" src="assets/Iphone-Selector-w.webp" alt="Selector lateral de sonido del iPhone">
+        <p class="startup-ios-audio-copy">VELADA MEZCLA SU AUDIO CON OTRAS APPS EN IPHONE. SI NO ESCUCHAS EL JUEGO, REVISA QUE EL SELECTOR LATERAL DE SONIDO NO ESTÉ EN SILENCIO.</p>
+      </aside>
+      <div class="startup-advance-cue" id="startupFullscreenHint" hidden aria-hidden="true"><span class="startup-advance-chevron"></span></div>
+    </div>
+
+    <div class="startup-stage startup-story-stage" id="startupStoryStage" hidden>
+      <div class="startup-story-scroll" id="startupStoryScroll" aria-label="Texto de introducción">
+        <div class="startup-story-text" id="startupStoryText" aria-live="polite" aria-atomic="true"></div>
+      </div>
+      <p class="startup-profile-error" id="startupStoryError" role="alert"></p>
+      <div class="startup-advance-cue" id="startupStoryHint" hidden aria-hidden="true"><span class="startup-advance-chevron"></span></div>
+    </div>
+
+    <div class="startup-stage startup-present-stage" id="startupPresentStage" hidden>
+      <img class="startup-present-logo" id="startupPresentLogo" alt="StreamHUB">
+      <div class="startup-present-text">PRESENTA</div>
+    </div>
+  </div>
+
+  <div class="mobile-play-gate" id="mobilePlayGate" hidden aria-hidden="true">
+    <div class="mobile-play-gate-panel">
+      <div class="mobile-rotate-icon" id="mobileRotateIcon" aria-hidden="true">↻</div>
+      <div class="mobile-play-gate-title" id="mobilePlayGateTitle">GIRA TU TELÉFONO</div>
+      <div class="mobile-play-gate-copy" id="mobilePlayGateCopy">VELADA SE JUEGA EN HORIZONTAL.</div>
+      <button class="retro-menu-btn mobile-fullscreen-button" id="mobileFullscreenButton" type="button" hidden>JUGAR EN PANTALLA COMPLETA</button>
+      <button class="mobile-ignore-button" id="mobileIgnoreButton" type="button" hidden>IGNORAR</button>
+    </div>
+  </div>
+
+  <main class="shell" inert aria-hidden="true">
+    <!--<section class="event-card">
+      <h1>La Velada StreamHub</h1>
+      <p class="event-copy">
+        Evento simple.
+      </p>
+    </section>-->
+
+    <section class="game-card" id="gameCard">
+      <div class="canvas-wrap" id="canvasWrap">
+        <canvas id="boxingCanvas" width="960" height="540" aria-label="Minijuego de boxeo"></canvas>
+
+        <div class="combat-commentary" id="combatCommentary" aria-live="polite" aria-atomic="true">
+          <span id="fightStatus">Esperando combate.</span>
+        </div>
+
+        <div class="combo-badge" id="comboBadge" hidden aria-live="polite" aria-atomic="true"></div>
+
+        <div class="game-menu" id="gameMenu">
+          <div class="menu-vignette" aria-hidden="true"></div>
+          <div class="menu-logo" id="menuLogo" aria-label="Velada By Streamhub">
+            <div class="menu-logo-stack" aria-hidden="true">
+              <div class="menu-logo-part menu-logo-laurels-wrap">
+                <img class="menu-logo-layer menu-logo-laurels" src="assets/sprites/logo-laurels.png" alt="" draggable="false">
+                <span class="menu-logo-sparkle sparkle-laurel-left"></span>
+                <span class="menu-logo-sparkle sparkle-laurel-right"></span>
+              </div>
+              <div class="menu-logo-part menu-logo-gloves-wrap">
+                <img class="menu-logo-layer menu-logo-gloves" src="assets/sprites/logo-gloves.png" alt="" draggable="false">
+              </div>
+              <div class="menu-logo-part menu-logo-crown-wrap">
+                <img class="menu-logo-layer menu-logo-crown" src="assets/sprites/logo-crown.png" alt="" draggable="false">
+                <span class="menu-logo-sparkle sparkle-crown-left"></span>
+                <span class="menu-logo-sparkle sparkle-crown-right"></span>
+                <span class="menu-logo-sparkle sparkle-crown-top"></span>
+              </div>
+              <div class="menu-logo-wordmark">
+                <span class="menu-logo-title">Velada</span>
+                <span class="menu-logo-subtitle">By Streamhub</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-panel" id="mainMenuPanel">
+            <button class="retro-menu-btn" id="menuPlayButton" type="button" disabled>JUGAR</button>
+            <button class="retro-menu-btn" id="menuMedalsButton" type="button">MEDALLAS</button>
+            <button class="retro-menu-btn" id="menuStatisticsButton" type="button">ESTADÍSTICAS</button>
+            <button class="retro-menu-btn" id="menuOptionsButton" type="button">OPCIONES</button>
+            <button class="retro-menu-btn" id="menuInfoButton" type="button">INFORMACIÓN</button>
+
+            <div class="menu-build-label" aria-label="La Velada StreamHub version 0.9">
+              <strong>LA VELADA STREAMHUB</strong>
+              <span>v0.9</span>
+            </div>
+          </div>
+
+          <div class="menu-panel play-mode-menu-panel" id="playModeMenuPanel" hidden>
+            <div class="options-menu-title">JUGAR</div>
+
+            <div class="play-mode-option-row" id="menuTutorialRow">
+              <button class="retro-menu-btn" id="menuTutorialButton" type="button">TUTORIAL</button>
+            </div>
+
+            <div class="play-mode-option-row">
+              <button class="retro-menu-btn" id="menuHistoryButton" type="button">HISTORIA</button>
+            </div>
+
+            <div class="play-mode-option-row">
+              <button class="retro-menu-btn" id="menuQuickplayButton" type="button">PARTIDA RÁPIDA</button>
+            </div>
+
+            <button class="retro-menu-btn mode-spacer-button" type="button" tabindex="-1" aria-hidden="true" disabled></button>
+
+            <div class="play-mode-option-row">
+              <button class="retro-menu-btn" id="menuIbaiChallengeButton" type="button">IBAI CHALLENGE</button>
+              <div class="play-mode-help-bubble" id="menuIbaiChallengeHelpBubble" aria-hidden="true">¿Puedes derrotar todas las fases?</div>
+            </div>
+
+            <div class="play-mode-option-row">
+              <button class="retro-menu-btn" id="menuTowerButton" type="button">TORRE INFINITA</button>
+              <div class="play-mode-help-bubble" id="menuTowerHelpBubble" aria-hidden="true">El último desafío, la torre infinita... ¿Hasta qué piso puedes llegar?</div>
+            </div>
+
+            <button class="retro-menu-btn mode-spacer-button" type="button" tabindex="-1" aria-hidden="true" disabled></button>
+            <button class="retro-menu-btn compact back-action-btn" id="playModeBackButton" type="button">VOLVER</button>
+          </div>
+
+          <div class="history-menu-panel" id="historyMenuPanel" hidden>
+            <div class="quickplay-mosaic history-mosaic" id="historyMosaic" aria-hidden="true"></div>
+            <button class="info-back-btn history-back-btn back-action-btn" id="historyBackButton" type="button" aria-label="Volver a modos de juego">&lt; VOLVER</button>
+
+            <div class="history-layout">
+              <section class="history-route-panel" aria-label="Ruta fija del modo historia">
+                <div class="quickplay-title">MODO HISTORIA</div>
+                <div class="history-route-subtitle">Ruta fija de 5 combates. Supera rivales para desbloquearlos en Partida Rápida.</div>
+                <div class="history-route" id="historyRoute" role="list" aria-label="Ruta del modo historia"></div>
+              </section>
+
+              <section class="history-summary-panel" aria-live="polite">
+                <div class="history-stage-text" id="historyStageText">STAGE 1</div>
+                <div class="history-versus-board">
+                  <div class="history-portrait-card player">
+                    <img class="history-portrait" id="historyPlayerPortrait" alt="">
+                    <div class="history-portrait-label" id="historyPlayerLabel">TÚ</div>
+                  </div>
+                  <div class="history-versus-mark">VS</div>
+                  <div class="history-portrait-card opponent">
+                    <img class="history-portrait" id="historyOpponentPortrait" alt="">
+                    <div class="history-portrait-label" id="historyOpponentLabel">RIVAL</div>
+                  </div>
+                </div>
+                <div class="quickplay-fighter-name history-fighter-name" id="historyFighterName">OPONENTE</div>
+                <div class="difficulty-meter quickplay-difficulty history-difficulty" id="historyDifficulty" aria-label="Dificultad">
+                  <span class="difficulty-star">&#9733;</span>
+                  <span class="difficulty-star">&#9733;</span>
+                  <span class="difficulty-star">&#9733;</span>
+                  <span class="difficulty-star">&#9733;</span>
+                  <span class="difficulty-star">&#9733;</span>
+                </div>
+                <div class="history-record-grid">
+                  <div class="history-record-card">
+                    <span class="history-record-label">RECORD</span>
+                    <strong class="history-record-value" id="historyRecord">0W - 0L</strong>
+                  </div>
+                  <div class="history-record-card">
+                    <span class="history-record-label">MEJOR KO</span>
+                    <strong class="history-record-value" id="historyBestKo">--:--</strong>
+                  </div>
+                  <div class="history-record-card">
+                    <span class="history-record-label">KOs</span>
+                    <strong class="history-record-value" id="historyKoCount">0</strong>
+                  </div>
+                </div>
+                <div class="history-status-text" id="historyStatus">Selecciona un combate.</div>
+                <button class="retro-menu-btn quickplay-start-btn history-start-btn" id="historyStartButton" type="button">JUGAR</button>
+              </section>
+            </div>
+          </div>
+          <div class="quickplay-menu-panel" id="quickplayMenuPanel" hidden>
+            <div class="quickplay-mosaic" id="quickplayMosaic" aria-hidden="true"></div>
+            <button class="info-back-btn quickplay-back-btn back-action-btn" id="quickplayBackButton" type="button" aria-label="Volver a modos de juego">&lt; VOLVER</button>
+
+            <div class="quickplay-layout">
+              <section class="quickplay-grid-panel" aria-label="Selección de oponente">
+                <div class="quickplay-title">SELECCIONA OPONENTE</div>
+                <div class="quickplay-grid" id="quickplayGrid" role="grid" aria-label="Oponentes disponibles"></div>
+              </section>
+
+              <section class="quickplay-preview-panel" aria-live="polite">
+                <div class="quickplay-preview-stage">
+                  <div class="quickplay-preview-lock-message" id="quickplayPreviewLockMessage" hidden></div>
+                  <img class="quickplay-preview-sprite" id="quickplayPreview" alt="">
+                </div>
+                <div class="quickplay-fighter-name" id="quickplayFighterName">OPONENTE</div>
+                <div class="difficulty-meter quickplay-difficulty" id="quickplayDifficulty" aria-label="Dificultad">
+                  <span class="difficulty-star">&#9733;</span>
+                  <span class="difficulty-star">&#9733;</span>
+                  <span class="difficulty-star">&#9733;</span>
+                  <span class="difficulty-star">&#9733;</span>
+                  <span class="difficulty-star">&#9733;</span>
+                </div>
+                <button class="retro-menu-btn quickplay-start-btn" id="quickplayStartButton" type="button" disabled>JUGAR</button>
+              </section>
+            </div>
+          </div>
+
+          <div class="medals-menu-panel" id="medalsMenuPanel" hidden>
+            <div class="quickplay-mosaic medals-mosaic" id="medalsMosaic" aria-hidden="true"></div>
+            <button class="info-back-btn medals-back-btn back-action-btn" id="medalsBackButton" type="button" aria-label="Volver al menu">&lt; VOLVER</button>
+
+            <div class="medals-layout">
+              <section class="quickplay-grid-panel medals-grid-panel" aria-label="Coleccion de medallas">
+                <div class="quickplay-title">MEDALLAS</div>
+                <div class="medals-collection-text" id="medalsCollectionText">0 / 12 CONSEGUIDAS</div>
+                <div class="quickplay-grid medals-grid" id="medalsGrid" role="grid" aria-label="Medallas de oponentes"></div>
+              </section>
+
+              <section class="quickplay-preview-panel medals-preview-panel" aria-live="polite">
+                <div class="medals-status-stamp locked" id="medalsStatusStamp">NO LE HAS GANADO</div>
+                <div class="quickplay-preview-stage medals-preview-stage">
+                  <img class="quickplay-preview-sprite medals-preview-sprite" id="medalsPreview" alt="">
+                </div>
+                <div class="quickplay-fighter-name" id="medalsFighterName">OPONENTE</div>
+                <div class="difficulty-meter quickplay-difficulty" id="medalsDifficulty" aria-label="Dificultad">
+                  <span class="difficulty-star">&#9733;</span>
+                  <span class="difficulty-star">&#9733;</span>
+                  <span class="difficulty-star">&#9733;</span>
+                  <span class="difficulty-star">&#9733;</span>
+                  <span class="difficulty-star">&#9733;</span>
+                </div>
+                <div class="medals-fighter-record" id="medalsFighterRecord">RECORD 0W0L</div>
+              </section>
+            </div>
+          </div>
+
+          <div class="statistics-menu-panel" id="statisticsMenuPanel" hidden>
+            <div class="quickplay-mosaic statistics-mosaic" id="statisticsMosaic" aria-hidden="true"></div>
+            <button class="info-back-btn statistics-back-btn back-action-btn" id="statisticsBackButton" type="button" aria-label="Volver al menu">&lt; VOLVER</button>
+
+            <div class="statistics-layout">
+              <section class="statistics-data-panel" aria-label="Estadisticas del jugador">
+                <div class="statistics-title">ESTADÍSTICAS</div>
+                <div class="statistics-scroll-shell">
+                  <div class="statistics-scroll-indicator statistics-scroll-up" id="statisticsScrollUp" aria-hidden="true">▲</div>
+                  <div class="statistics-list" id="statisticsList">
+                    <div class="statistics-row"><span>RECORD DE PELEAS</span><strong id="statisticsRecord">0W0L</strong></div>
+                    <div class="statistics-row" id="statisticsBestKoRow"><span>MEJOR TIEMPO DE K/O</span><strong id="statisticsBestKo">--</strong></div>
+                    <div class="statistics-row"><span>CANTIDAD DE COMBATES</span><strong id="statisticsFightCount">0</strong></div>
+                    <div class="statistics-row"><span>WINS PERFECTAS</span><strong id="statisticsPerfectWins">0</strong></div>
+                    <div class="statistics-row"><span>MEDALLAS</span><strong id="statisticsMedals">0</strong></div>
+                    <div class="statistics-row"><span>MÁS PELEADO</span><strong id="statisticsMostFought">--</strong></div>
+                    <div class="statistics-row"><span>IBAI CHALLENGE</span><strong id="statisticsChallenge">NO JUGADO</strong></div>
+                    <div class="statistics-row"><span>TORRE</span><strong id="statisticsTower">NO JUGADO</strong></div>
+                  </div>
+                  <div class="statistics-scroll-indicator statistics-scroll-down" id="statisticsScrollDown" aria-hidden="true">▼</div>
+                </div>
+
+                <div class="statistics-save-actions">
+                  <button class="retro-menu-btn statistics-save-btn" id="exportSaveButton" type="button">EXPORTAR PARTIDA</button>
+                  <button class="retro-menu-btn statistics-save-btn" id="importSaveButton" type="button">IMPORTAR PARTIDA</button>
+                  <button class="retro-menu-btn statistics-save-btn statistics-delete-btn" id="deleteSaveButton" type="button">BORRAR PARTIDA</button>
+                  <input id="importSaveInput" type="file" accept=".shub,application/json" hidden>
+                </div>
+                <div class="statistics-save-status" id="statisticsSaveStatus" aria-live="polite"></div>
+              </section>
+
+              <section class="statistics-player-panel" aria-label="Luchador del jugador">
+                <div class="statistics-player-stage">
+                  <img class="statistics-player-sprite" id="statisticsPlayerPreview" alt="Luchador del jugador">
+                </div>
+                <div class="statistics-player-name-row">
+                  <div class="statistics-player-name" id="statisticsPlayerName">BOXEADOR</div>
+                  <button class="statistics-edit-name-btn" id="statisticsEditNameButton" type="button" hidden>EDITAR</button>
+                </div>
+                <button class="retro-menu-btn statistics-trainer-card-btn" id="fighterCardButton" type="button">DESCARGAR TRAINER CARD</button>
+              </section>
+            </div>
+          </div>
+
+          <div class="name-edit-menu-panel" id="nameEditMenuPanel" hidden>
+            <div class="quickplay-mosaic name-edit-mosaic" id="nameEditMosaic" aria-hidden="true"></div>
+            <div class="name-edit-box">
+              <input class="player-name-input name-edit-input" id="statisticsNameInput" type="text" maxlength="25" autocomplete="off" spellcheck="false" aria-label="Editar nombre del boxeador">
+              <button class="retro-menu-btn name-edit-confirm" id="statisticsNameConfirmButton" type="button">CONFIRMAR</button>
+            </div>
+          </div>
+
+          <div class="delete-save-menu-panel" id="deleteSaveMenuPanel" hidden>
+            <div class="quickplay-mosaic delete-save-mosaic" id="deleteSaveMosaic" aria-hidden="true"></div>
+            <div class="delete-save-box">
+              <div class="delete-save-title">BORRAR PARTIDA</div>
+              <div class="delete-save-copy" id="deleteSaveCopy">ESTO ELIMINARÁ TODO TU PROGRESO, ESTADÍSTICAS Y NOMBRE. ESTA ACCIÓN NO SE PUEDE DESHACER.</div>
+              <div class="delete-save-actions">
+                <button class="retro-menu-btn statistics-delete-btn" id="deleteSaveConfirmButton" type="button">BORRAR PARTIDA</button>
+                <button class="retro-menu-btn" id="deleteSaveCancelButton" type="button">CANCELAR</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-panel options-menu-panel" id="optionsMenuPanel" hidden>
+            <div class="options-desktop-panel" id="optionsDesktopPanel">
+              <div class="options-menu-title">OPCIONES</div>
+
+              <label class="volume-setting">
+                <span>MUSICA</span>
+                <input class="volume-control" data-volume-channel="music" type="range" min="0" max="100" value="50" aria-label="Volumen de musica">
+              </label>
+              <label class="volume-setting">
+                <span>PUBLICO</span>
+                <input class="volume-control" data-volume-channel="crowd" type="range" min="0" max="100" value="80" aria-label="Volumen del publico">
+              </label>
+              <label class="volume-setting">
+                <span>EFECTOS</span>
+                <input class="volume-control" data-volume-channel="sfx" type="range" min="0" max="100" value="80" aria-label="Volumen de efectos">
+              </label>
+
+              <button class="retro-menu-btn compact back-action-btn" id="menuOptionsBackButton" type="button">VOLVER</button>
+            </div>
+
+            <div class="mobile-options-panel mobile-options-root" id="mobileOptionsRoot" hidden>
+              <div class="options-menu-title">OPCIONES</div>
+              <button class="retro-menu-btn" id="mobileOptionsGameButton" type="button">JUEGO</button>
+              <button class="retro-menu-btn" id="mobileOptionsSoundButton" type="button">SONIDOS</button>
+              <button class="retro-menu-btn compact back-action-btn" id="mobileOptionsBackButton" type="button">VOLVER</button>
+            </div>
+
+            <div class="mobile-options-panel mobile-options-subpanel" id="mobileOptionsGamePanel" hidden>
+              <div class="options-menu-title">JUEGO</div>
+              <label class="mobile-game-setting">
+                <span>TAMAÑO CONTROLES</span>
+                <input id="mobileControlSizeInput" type="range" min="75" max="125" value="100" step="5">
+                <strong id="mobileControlSizeValue">100%</strong>
+              </label>
+              <label class="mobile-game-setting">
+                <span>OPACIDAD CONTROLES</span>
+                <input id="mobileControlOpacityInput" type="range" min="35" max="100" value="68" step="1">
+                <strong id="mobileControlOpacityValue">68%</strong>
+              </label>
+              <label class="mobile-game-setting">
+                <span>TAMAÑO HUD</span>
+                <input id="mobileHudSizeInput" type="range" min="85" max="115" value="100" step="5">
+                <strong id="mobileHudSizeValue">100%</strong>
+              </label>
+              <label class="mobile-game-toggle">
+                <span>VIBRACIÓN</span>
+                <input id="mobileVibrationInput" type="checkbox" checked>
+                <strong id="mobileVibrationValue">ON</strong>
+              </label>
+              <button class="retro-menu-btn compact back-action-btn" id="mobileGameBackButton" type="button">VOLVER</button>
+            </div>
+
+            <div class="mobile-options-panel mobile-options-subpanel" id="mobileOptionsSoundPanel" hidden>
+              <div class="options-menu-title">SONIDOS</div>
+              <label class="volume-setting">
+                <span>MUSICA</span>
+                <input class="volume-control" data-volume-channel="music" type="range" min="0" max="100" value="50" aria-label="Volumen de musica en móvil">
+              </label>
+              <label class="volume-setting">
+                <span>PUBLICO</span>
+                <input class="volume-control" data-volume-channel="crowd" type="range" min="0" max="100" value="80" aria-label="Volumen del publico en móvil">
+              </label>
+              <label class="volume-setting">
+                <span>EFECTOS</span>
+                <input class="volume-control" data-volume-channel="sfx" type="range" min="0" max="100" value="80" aria-label="Volumen de efectos en móvil">
+              </label>
+              <button class="retro-menu-btn compact back-action-btn" id="mobileSoundBackButton" type="button">VOLVER</button>
+            </div>
+          </div>
+
+          <div class="information-menu-panel" id="informationMenuPanel" hidden>
+            <button class="info-back-btn back-action-btn" id="infoBackButton" type="button" aria-label="Volver al menú">&lt; VOLVER</button>
+            <button class="info-credits-btn" id="infoCreditsButton" type="button">CRÉDITOS</button>
+
+            <div class="info-page">
+              <p>Este juego es totalmente gratuito y ha sido
+creado únicamente con fines de entretenimiento.
+
+No busca faltar el respeto, perjudicar ni
+representar negativamente a ninguna persona.
+
+Cualquier solicitud legítima de retirada de
+contenido será atendida y acatada.</p>
+            </div>
+
+            <img class="info-logo" id="infoLogo" alt="StreamHUB">
+          </div>
+        </div>
+
+        <div class="credits-sequence hidden" id="creditsSequence" aria-hidden="true">
+          <div class="credits-menu-background" id="creditsMenuBackground" aria-hidden="true"></div>
+          <video class="credits-video" id="creditsVideo" preload="metadata" playsinline hidden></video>
+          <div class="credits-roll" id="creditsRoll" hidden>
+            <button class="credits-close-btn" id="creditsCloseButton" type="button">CERRAR</button>
+            <div class="credits-roll-content" id="creditsRollContent"></div>
+          </div>
+        </div>
+
+        <div class="tutorial-ui hidden" id="tutorialUi" aria-hidden="true">
+          <div class="tutorial-speech" id="tutorialSpeech">
+            <strong id="tutorialSpeaker">TONY BURDA</strong>
+            <span id="tutorialSpeechText"></span>
+            <div class="tutorial-actions" id="tutorialActions">
+              <button class="retro-menu-btn compact tutorial-next-btn" id="tutorialNextButton" type="button" hidden>CONTINUAR</button>
+              <button class="retro-menu-btn compact" id="tutorialPracticeAgainButton" type="button" hidden>PRACTICAR DE NUEVO</button>
+              <button class="retro-menu-btn compact" id="tutorialFightButton" type="button" hidden>PELEAR</button>
+            </div>
+          </div>
+          <div class="tutorial-progress" id="tutorialProgress"></div>
+        </div>
+
+        <div class="intro-sequence hidden" id="introSequence" aria-hidden="true">
+          <div class="intro-vignette" aria-hidden="true"></div>
+          <div class="intro-blackout" aria-hidden="true"></div>
+          <video class="intro-video" id="introVideo" preload="auto" playsinline aria-hidden="true"></video>
+          <div class="intro-subtitles" id="introSubtitles" aria-hidden="true">
+            <div class="intro-subtitle-box" id="introSubtitleText"></div>
+          </div>
+          <button class="intro-skip" id="introSkipButton" type="button" aria-label="Mantener presionado 3 segundos el boton o W A S D J K para saltar la introduccion. En teclado, Espacio salta inmediatamente.">
+            <span class="intro-skip-label">MANTÉN PARA SALTAR</span>
+            <!--<span class="intro-skip-keyhint">ESPACIO: SALTAR</span>-->
+            <span class="intro-skip-progress" aria-hidden="true"></span>
+          </button>
+          <div class="intro-whiteout" aria-hidden="true"></div>
+        </div>
+
+        <div class="pause-menu hidden" id="pauseMenu" aria-hidden="true">
+          <div class="pause-menu-shade" aria-hidden="true"></div>
+
+          <div class="pause-panel" id="pauseMainPanel">
+            <div class="pause-title">PAUSA</div>
+            <button class="retro-menu-btn" id="pauseResumeButton" type="button">REANUDAR</button>
+            <button class="retro-menu-btn" id="pauseOptionsButton" type="button">OPCIONES</button>
+            <button class="retro-menu-btn back-action-btn" id="pauseMenuButton" type="button">VOLVER AL MENU</button>
+            <div class="pause-hint">P PARA REANUDAR</div>
+          </div>
+
+          <div class="pause-panel pause-options-panel" id="pauseOptionsPanel" hidden>
+            <div class="pause-desktop-options" id="pauseDesktopOptionsPanel">
+              <div class="pause-title">OPCIONES</div>
+              <label class="volume-setting">
+                <span>MUSICA</span>
+                <input class="volume-control" data-volume-channel="music" type="range" min="0" max="100" value="50" aria-label="Volumen de musica durante pausa">
+              </label>
+              <label class="volume-setting">
+                <span>PUBLICO</span>
+                <input class="volume-control" data-volume-channel="crowd" type="range" min="0" max="100" value="80" aria-label="Volumen del publico durante pausa">
+              </label>
+              <label class="volume-setting">
+                <span>EFECTOS</span>
+                <input class="volume-control" data-volume-channel="sfx" type="range" min="0" max="100" value="80" aria-label="Volumen de efectos durante pausa">
+              </label>
+              <button class="retro-menu-btn compact back-action-btn" id="pauseOptionsBackButton" type="button">VOLVER</button>
+            </div>
+
+            <div class="pause-mobile-options pause-mobile-options-root" id="pauseMobileOptionsRoot" hidden>
+              <div class="pause-title">OPCIONES</div>
+              <button class="retro-menu-btn" id="pauseMobileGameButton" type="button">JUEGO</button>
+              <button class="retro-menu-btn" id="pauseMobileSoundButton" type="button">SONIDOS</button>
+              <button class="retro-menu-btn compact back-action-btn" id="pauseMobileOptionsBackButton" type="button">VOLVER</button>
+            </div>
+
+            <div class="pause-mobile-options pause-mobile-options-subpanel" id="pauseMobileGamePanel" hidden>
+              <div class="pause-title">JUEGO</div>
+              <label class="mobile-game-setting">
+                <span>TAMAÑO CONTROLES</span>
+                <input id="pauseMobileControlSizeInput" type="range" min="75" max="125" value="100" step="5">
+                <strong id="pauseMobileControlSizeValue">100%</strong>
+              </label>
+              <label class="mobile-game-setting">
+                <span>OPACIDAD CONTROLES</span>
+                <input id="pauseMobileControlOpacityInput" type="range" min="35" max="100" value="68" step="1">
+                <strong id="pauseMobileControlOpacityValue">68%</strong>
+              </label>
+              <label class="mobile-game-setting">
+                <span>TAMAÑO HUD</span>
+                <input id="pauseMobileHudSizeInput" type="range" min="85" max="115" value="100" step="5">
+                <strong id="pauseMobileHudSizeValue">100%</strong>
+              </label>
+              <label class="mobile-game-toggle">
+                <span>VIBRACIÓN</span>
+                <input id="pauseMobileVibrationInput" type="checkbox" checked>
+                <strong id="pauseMobileVibrationValue">ON</strong>
+              </label>
+              <button class="retro-menu-btn compact back-action-btn" id="pauseMobileGameBackButton" type="button">VOLVER</button>
+            </div>
+
+            <div class="pause-mobile-options pause-mobile-options-subpanel" id="pauseMobileSoundPanel" hidden>
+              <div class="pause-title">SONIDOS</div>
+              <label class="volume-setting">
+                <span>MUSICA</span>
+                <input class="volume-control" data-volume-channel="music" type="range" min="0" max="100" value="50" aria-label="Volumen de musica durante pausa en móvil">
+              </label>
+              <label class="volume-setting">
+                <span>PUBLICO</span>
+                <input class="volume-control" data-volume-channel="crowd" type="range" min="0" max="100" value="80" aria-label="Volumen del publico durante pausa en móvil">
+              </label>
+              <label class="volume-setting">
+                <span>EFECTOS</span>
+                <input class="volume-control" data-volume-channel="sfx" type="range" min="0" max="100" value="80" aria-label="Volumen de efectos durante pausa en móvil">
+              </label>
+              <button class="retro-menu-btn compact back-action-btn" id="pauseMobileSoundBackButton" type="button">VOLVER</button>
+            </div>
+          </div>
+
+          <div class="pause-panel pause-confirm-panel" id="pauseMenuConfirmPanel" hidden>
+            <div class="pause-title">VOLVER AL MENÚ</div>
+            <div class="pause-confirm-copy">¿SEGURO? EL COMBATE ACTUAL TERMINARÁ.</div>
+            <div class="pause-confirm-actions">
+              <button class="retro-menu-btn back-action-btn" id="pauseMenuConfirmButton" type="button">SÍ, VOLVER</button>
+              <button class="retro-menu-btn compact" id="pauseMenuCancelButton" type="button">CANCELAR</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="overlay hidden" id="overlay">
+          <div class="overlay-stats hidden" id="overlayStats"></div>
+          <div class="overlay-panel">
+            <div class="overlay-kicker" id="overlayKicker">VELADA DEL A&Ntilde;O VII</div>
+            <h2 id="overlayTitle">ROUND 1</h2>
+            <p id="overlayText"></p>
+            <div class="overlay-actions">
+              <button class="primary-btn" id="startButton" type="button" hidden>REPETIR COMBATE</button>
+              <button class="secondary-btn" id="menuReturnButton" type="button" hidden>MENU</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-controls" id="mobileControls" hidden aria-hidden="true">
+        <div class="mobile-dpad" aria-label="Controles de movimiento y bloqueo">
+          <img class="mobile-control-art mobile-dpad-arrows" src="assets/sprites/buttons/arrows.png" alt="" draggable="false">
+          <button class="mobile-hit mobile-hit-left" type="button" data-mobile-code="KeyA" data-mobile-mode="hold" aria-label="Mover a la izquierda"></button>
+          <button class="mobile-hit mobile-hit-block" type="button" data-mobile-code="KeyS" data-mobile-mode="hold" aria-label="Bloquear">
+            <img class="mobile-control-art" src="assets/sprites/buttons/block.png" alt="" draggable="false">
+          </button>
+          <button class="mobile-hit mobile-hit-right" type="button" data-mobile-code="KeyD" data-mobile-mode="hold" aria-label="Mover a la derecha"></button>
+        </div>
+
+        <button class="mobile-start-control" type="button" data-mobile-code="KeyP" data-mobile-mode="tap" aria-label="Pausa">
+          <img class="mobile-control-art" src="assets/sprites/buttons/start.png" alt="" draggable="false">
+        </button>
+
+        <div class="mobile-action-cluster" aria-label="Botones de ataque">
+          <button class="mobile-action-button mobile-action-b" type="button" data-mobile-code="KeyK" data-mobile-mode="tap" aria-label="Botón B, golpe fuerte">
+            <img class="mobile-control-art" src="assets/sprites/buttons/b.png" alt="" draggable="false">
+          </button>
+          <button class="mobile-action-button mobile-action-a" type="button" data-mobile-code="KeyJ" data-mobile-mode="tap" aria-label="Botón A, golpe rápido">
+            <img class="mobile-control-art" src="assets/sprites/buttons/a.png" alt="" draggable="false">
+          </button>
+        </div>
+      </div>
+
+      <div class="hud">
+        <div class="fighter-hud">
+          <div class="hud-label"><span id="playerNameText">BOXEADOR</span><strong id="playerHpText">100</strong></div>
+          <div class="health-track"><div class="health-fill" id="playerHpBar"></div></div>
+          <div class="stamina-meter ready" id="staminaMeter" aria-label="Estamina lista">
+            <span class="stamina-icon" aria-hidden="true"></span>
+            <span class="stamina-label" id="staminaLabel">ESTAMINA</span>
+            <span class="stamina-track" aria-hidden="true"><span class="stamina-fill" id="staminaFill"></span></span>
+          </div>
+        </div>
+
+        <div class="round-hud">
+          <strong id="roundText">ROUND 1 / 3</strong>
+          <span id="timerText">00:30</span>
+        </div>
+
+        <div class="fighter-hud opponent-hud">
+          <div class="hud-label"><span id="opponentNameText">CAROLA</span><strong id="opponentHpText">100</strong></div>
+          <div class="opponent-health-row">
+            <img class="opponent-hud-portrait" id="opponentHudPortrait" alt="" hidden>
+            <div class="health-track"><div class="health-fill" id="opponentHpBar"></div></div>
+          </div>
+        </div>
+      </div>
+
+
+    </section>
+
+  </main>
+
+  <script src="asset-config.js?v=combo-system-v3-stamina-window"></script>
+  <script src="progression.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/000-bootstrap-dom.js?v=combo-system-v3-stamina-window"></script>
+  <script src="src/boxing/010-run-mode.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/020-fighters.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/030-runtime-state.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/035-combat-stats.js?v=combo-system-v3-stamina-window"></script>
+  <script src="src/boxing/040-commentary-and-game-state.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/045-player-combo-system.js?v=combo-system-v3-stamina-window"></script>
+  <script src="src/boxing/050-assets-and-fighter-loading.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/055-player-protagonist-assets.js?v=front-idle-stats-fix-v5"></script>
+  <script src="src/boxing/060-audio-system.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/070-intro-and-quickplay.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/075-story-mode.js?v=story-layout-stats-fix-v5"></script>
+  <script src="src/boxing/080-medals-stats-and-trainer-card.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/085-progression-unlocks.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/090-cinematics-and-modes.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/095-tutorial-and-credits.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/100-ai-scoring-and-skills.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/110-fight-lifecycle-and-menus.js?v=combo-system-v3-stamina-window"></script>
+  <script src="src/boxing/120-player-and-opponent-combat.js?v=combo-system-v3-stamina-window"></script>
+  <script src="src/boxing/130-referee-phase-and-hud.js?v=combo-system-v3-stamina-window"></script>
+  <script src="src/boxing/140-render-and-loop.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/150-input-and-mobile.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/155-startup-story-data.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/157-startup-story-flow.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/160-loading-and-startup.js?v=phase34-stats-dynamic-champion-v4"></script>
+  <script src="src/boxing/170-init-and-bindings.js?v=phase34-stats-dynamic-champion-v4"></script>
+</body>
+</html>

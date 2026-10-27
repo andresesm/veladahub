@@ -1,0 +1,121 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "ibai1",
+      "action": "idle",
+      "run": "ibai1-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        27,
+        53,
+        437,
+        814
+      ],
+      "output_size": [
+        410,
+        761
+      ],
+      "source_center_x": 231.5,
+      "source_bottom": 809,
+      "main_component_area": 170606,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "ibai1",
+      "action": "idle",
+      "run": "ibai1-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        483,
+        46,
+        895,
+        814
+      ],
+      "output_size": [
+        412,
+        768
+      ],
+      "source_center_x": 688.5,
+      "source_bottom": 809,
+      "main_component_area": 172926,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "ibai1",
+      "action": "idle",
+      "run": "ibai1-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        940,
+        65,
+        1359,
+        814
+      ],
+      "output_size": [
+        419,
+        749
+      ],
+      "source_center_x": 1149.0,
+      "source_bottom": 809,
+      "main_component_area": 171227,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "ibai1",
+      "action": "idle",
+      "run": "ibai1-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        1408,
+        54,
+        1818,
+        814
+      ],
+      "output_size": [
+        410,
+        760
+      ],
+      "source_center_x": 1612.5,
+      "source_bottom": 809,
+      "main_component_area": 170854,
+      "resized": false
+    }
+  ]
+}

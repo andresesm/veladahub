@@ -1,0 +1,295 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "viruzz",
+      "action": "hit",
+      "run": "viruzz-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        2135,
+        736
+      ],
+      "source_bbox": [
+        15,
+        17,
+        408,
+        721
+      ],
+      "output_size": [
+        393,
+        704
+      ],
+      "source_center_x": 211.0,
+      "source_bottom": 716,
+      "main_component_area": 129069,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "viruzz",
+      "action": "hit",
+      "run": "viruzz-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        2135,
+        736
+      ],
+      "source_bbox": [
+        435,
+        55,
+        830,
+        722
+      ],
+      "output_size": [
+        395,
+        667
+      ],
+      "source_center_x": 632.0,
+      "source_bottom": 717,
+      "main_component_area": 121572,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "viruzz",
+      "action": "hit",
+      "run": "viruzz-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        2135,
+        736
+      ],
+      "source_bbox": [
+        815,
+        24,
+        1306,
+        721
+      ],
+      "output_size": [
+        491,
+        697
+      ],
+      "source_center_x": 1060.0,
+      "source_bottom": 716,
+      "main_component_area": 133124,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "viruzz",
+      "action": "hit",
+      "run": "viruzz-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        2135,
+        736
+      ],
+      "source_bbox": [
+        1291,
+        31,
+        1734,
+        721
+      ],
+      "output_size": [
+        443,
+        690
+      ],
+      "source_center_x": 1512.0,
+      "source_bottom": 716,
+      "main_component_area": 132780,
+      "resized": false
+    },
+    {
+      "file": "05.png",
+      "character": "viruzz",
+      "action": "hit",
+      "run": "viruzz-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 5,
+      "sheet_size": [
+        2135,
+        736
+      ],
+      "source_bbox": [
+        1728,
+        125,
+        2129,
+        721
+      ],
+      "output_size": [
+        401,
+        596
+      ],
+      "source_center_x": 1928.0,
+      "source_bottom": 716,
+      "main_component_area": 121791,
+      "resized": false
+    },
+    {
+      "file": "06.png",
+      "character": "viruzz",
+      "action": "hit",
+      "run": "viruzz-v2",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        2062,
+        763
+      ],
+      "source_bbox": [
+        19,
+        34,
+        447,
+        728
+      ],
+      "output_size": [
+        428,
+        694
+      ],
+      "source_center_x": 232.5,
+      "source_bottom": 723,
+      "main_component_area": 134088,
+      "resized": false
+    },
+    {
+      "file": "07.png",
+      "character": "viruzz",
+      "action": "hit",
+      "run": "viruzz-v2",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        2062,
+        763
+      ],
+      "source_bbox": [
+        456,
+        75,
+        837,
+        728
+      ],
+      "output_size": [
+        381,
+        653
+      ],
+      "source_center_x": 646.0,
+      "source_bottom": 723,
+      "main_component_area": 110000,
+      "resized": false
+    },
+    {
+      "file": "08.png",
+      "character": "viruzz",
+      "action": "hit",
+      "run": "viruzz-v2",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        2062,
+        763
+      ],
+      "source_bbox": [
+        850,
+        34,
+        1254,
+        728
+      ],
+      "output_size": [
+        404,
+        694
+      ],
+      "source_center_x": 1051.5,
+      "source_bottom": 723,
+      "main_component_area": 121552,
+      "resized": false
+    },
+    {
+      "file": "09.png",
+      "character": "viruzz",
+      "action": "hit",
+      "run": "viruzz-v2",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        2062,
+        763
+      ],
+      "source_bbox": [
+        1262,
+        113,
+        1629,
+        728
+      ],
+      "output_size": [
+        367,
+        615
+      ],
+      "source_center_x": 1445.0,
+      "source_bottom": 723,
+      "main_component_area": 103456,
+      "resized": false
+    },
+    {
+      "file": "10.png",
+      "character": "viruzz",
+      "action": "hit",
+      "run": "viruzz-v2",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 5,
+      "sheet_size": [
+        2062,
+        763
+      ],
+      "source_bbox": [
+        1621,
+        66,
+        2057,
+        728
+      ],
+      "output_size": [
+        436,
+        662
+      ],
+      "source_center_x": 1838.5,
+      "source_bottom": 723,
+      "main_component_area": 117802,
+      "resized": false
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "trainer",
+      "action": "move_left",
+      "run": "trainer",
+      "state": "move_left",
+      "source_file": "move_left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1086,
+        1448
+      ],
+      "source_bbox": [
+        148,
+        12,
+        978,
+        1425
+      ],
+      "output_size": [
+        830,
+        1413
+      ],
+      "source_center_x": 562.5,
+      "source_bottom": 1420,
+      "main_component_area": 448407,
+      "resized": false
+    }
+  ]
+}

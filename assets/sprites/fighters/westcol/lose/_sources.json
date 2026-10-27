@@ -1,0 +1,59 @@
+{
+  "tool_version": "4.1.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "a",
+      "action": "lose",
+      "source_file": "lose.png.raw.png",
+      "source_relative": "lose.png.raw.png",
+      "source_kind": "sheet",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        83,
+        90,
+        650,
+        1156
+      ],
+      "output_size": [
+        567,
+        1066
+      ],
+      "source_center_x": 366.0,
+      "source_bottom": 1151,
+      "main_component_area": 307726,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "a",
+      "action": "lose",
+      "source_file": "lose.png.raw.png",
+      "source_relative": "lose.png.raw.png",
+      "source_kind": "sheet",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        690,
+        229,
+        1273,
+        1155
+      ],
+      "output_size": [
+        583,
+        926
+      ],
+      "source_center_x": 981.0,
+      "source_bottom": 1150,
+      "main_component_area": 273910,
+      "resized": false
+    }
+  ]
+}

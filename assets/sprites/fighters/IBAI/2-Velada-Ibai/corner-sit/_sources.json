@@ -1,0 +1,63 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "ibai2",
+      "action": "corner-sit",
+      "run": "ibai2-v1",
+      "state": "corner-sit",
+      "source_file": "corner-sit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        20,
+        165,
+        642,
+        1072
+      ],
+      "output_size": [
+        622,
+        907
+      ],
+      "source_center_x": 330.5,
+      "source_bottom": 1067,
+      "main_component_area": 356949,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "ibai2",
+      "action": "corner-sit",
+      "run": "ibai2-v1",
+      "state": "corner-sit",
+      "source_file": "corner-sit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        667,
+        141,
+        1287,
+        1074
+      ],
+      "output_size": [
+        620,
+        933
+      ],
+      "source_center_x": 976.5,
+      "source_bottom": 1069,
+      "main_component_area": 357470,
+      "resized": false
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+/* v0.9 - larger 16:9 viewport + draft opponent intro pipeline */
+.canvas-wrap{
+  width:calc(100% - 18px);
+  max-width:none;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+.game-menu .menu-logo,
+.game-menu .menu-panel{
+  transition:opacity .14s linear,filter .14s linear;
+}
+.game-menu.intro-launching .menu-logo,
+.game-menu.intro-launching .menu-panel{
+  opacity:0;
+  pointer-events:none;
+}
+
+.intro-sequence{
+  --intro-blackout-duration:850ms;
+  --intro-fade-duration:420ms;
+  position:absolute;
+  inset:0;
+  z-index:40;
+  overflow:hidden;
+  pointer-events:none;
+  background:transparent;
+  opacity:1;
+  font-family:'PressStart2P',monospace;
+}
+.intro-sequence.hidden{display:none}
+.intro-frame{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  image-rendering:pixelated;
+  image-rendering:crisp-edges;
+}
+.intro-vignette{
+  position:absolute;
+  z-index:2;
+  inset:-35%;
+  opacity:0;
+  transform:scale(2.35);
+  background:radial-gradient(
+    circle at 50% 50%,
+    rgba(0,0,0,0) 0 18%,
+    rgba(0,0,0,.12) 29%,
+    rgba(0,0,0,.62) 48%,
+    rgba(0,0,0,.94) 63%,
+    #000 76%
+  );
+}
+.intro-blackout{
+  position:absolute;
+  z-index:3;
+  inset:0;
+  background:#000;
+  opacity:0;
+}
+.intro-sequence.closing .intro-vignette{
+  animation:intro-vignette-close var(--intro-blackout-duration) cubic-bezier(.55,.02,.86,.38) forwards;
+}
+.intro-sequence.closing .intro-blackout{
+  animation:intro-black-fill var(--intro-blackout-duration) linear forwards;
+}
+.intro-sequence.black .intro-blackout{opacity:1}
+.intro-sequence.frame-mode{background:#000}
+.intro-sequence.frame-mode .intro-frame{opacity:1}
+.intro-sequence.frame-mode .intro-blackout{opacity:0}
+.intro-sequence.opening{
+  animation:intro-sequence-open var(--intro-fade-duration) ease-out forwards;
+}
+
+@keyframes intro-vignette-close{
+  0%{opacity:0;transform:scale(2.35)}
+  12%{opacity:.42}
+  100%{opacity:1;transform:scale(.72)}
+}
+@keyframes intro-black-fill{
+  0%,62%{opacity:0}
+  100%{opacity:1}
+}
+@keyframes intro-sequence-open{
+  from{opacity:1}
+  to{opacity:0}
+}
+
+@media(max-width:820px){
+  .canvas-wrap,.hud{width:calc(100% - 12px)}
+}
+
+/* v0.9 - information pages */
+.game-menu.information-open .menu-logo{
+  opacity:0;
+  pointer-events:none;
+}
+.information-menu-panel{
+  position:absolute;
+  inset:0;
+  z-index:4;
+  box-sizing:border-box;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:8% 9% 7%;
+  color:#fff7dc;
+  font-family:'PressStart2P',monospace;
+  text-align:center;
+  text-shadow:2px 2px 0 #05070a;
+}
+.information-menu-panel[hidden]{display:none}
+.info-back-btn{
+  position:absolute;
+  left:3.5%;
+  top:4.5%;
+  min-height:34px;
+  padding:7px 10px;
+  border:2px solid #e7b94d;
+  color:#fff7dc;
+  background:rgba(42,7,12,.92);
+  box-shadow:inset 0 0 0 1px #be6b2d,3px 3px 0 rgba(0,0,0,.72);
+  font:inherit;
+  font-size:clamp(.38rem,.7vw,.52rem);
+  cursor:pointer;
+}
+.info-page{
+  width:min(900px,88%);
+  margin-top:-2%;
+}
+.info-page[hidden]{display:none}
+.info-page p{
+  margin:0;
+  white-space:pre-line;
+  font-size:clamp(.44rem,.78vw,.68rem);
+  line-height:1.75;
+  letter-spacing:.015em;
+}
+.info-page-nav{
+  position:absolute;
+  left:50%;
+  bottom:15%;
+  display:flex;
+  align-items:center;
+  gap:18px;
+  transform:translateX(-50%);
+  color:#e9c871;
+  font-size:clamp(.38rem,.65vw,.5rem);
+}
+.info-arrow{
+  width:42px;
+  height:34px;
+  border:2px solid #e7b94d;
+  color:#fff7dc;
+  background:linear-gradient(180deg,#8f202a 0%,#430a11 100%);
+  box-shadow:2px 2px 0 rgba(0,0,0,.7);
+  font:inherit;
+  cursor:pointer;
+}
+.info-arrow:disabled{
+  opacity:.28;
+  cursor:default;
+}
+.info-logo{
+  position:absolute;
+  left:50%;
+  bottom:4.2%;
+  width:min(11%,112px);
+  max-height:8%;
+  object-fit:contain;
+  transform:translateX(-50%);
+  filter:invert(1) drop-shadow(3px 4px 0 rgba(0,0,0,.84));
+}
+
+/* v0.9 - MP4 opponent intro + inverse white flash */
+.intro-sequence{
+  --intro-white-reveal-duration:520ms;
+}
+.intro-video{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  background:#000;
+}
+.intro-whiteout{
+  position:absolute;
+  inset:0;
+  z-index:5;
+  background:#fff;
+  opacity:0;
+}
+.intro-sequence.black.video-mode{
+  background:#000;
+}
+.intro-sequence.black.video-mode .intro-video{opacity:1}
+.intro-sequence.black.video-mode .intro-blackout{opacity:0}
+.intro-sequence.black.video-mode .intro-vignette{opacity:0}
+.intro-sequence.white-hold{
+  background:#fff;
+}
+.intro-sequence.white-hold .intro-whiteout{opacity:1}
+.intro-sequence.white-hold .intro-video,
+.intro-sequence.white-hold .intro-blackout,
+.intro-sequence.white-hold .intro-vignette{opacity:0}
+.intro-sequence.white-opening{
+  background:transparent;
+}
+.intro-sequence.white-opening .intro-whiteout{
+  opacity:1;
+  animation:intro-white-reveal var(--intro-white-reveal-duration) ease-out forwards;
+}
+.intro-sequence.white-opening .intro-video,
+.intro-sequence.white-opening .intro-blackout,
+.intro-sequence.white-opening .intro-vignette{opacity:0}
+@keyframes intro-white-reveal{
+  0%{opacity:1}
+  35%{opacity:.88}
+  100%{opacity:0}
+}
+
+@media(max-width:820px){
+  .information-menu-panel{padding:10% 6% 8%}
+  .info-page{width:94%}
+  .info-page p{font-size:clamp(.38rem,1.05vw,.55rem);line-height:1.65}
+  .info-page-nav{bottom:14%;gap:12px}
+  .info-logo{width:min(15%,96px);bottom:3.5%}
+}
+
+
+/* v0.9 - HUD below the viewport + fading commentator feed */
+@media(max-width:560px){
+  .combat-commentary{top:7px;width:92%}
+  #fightStatus{padding:6px 8px;font-size:.40rem;line-height:1.45}
+  .hud{margin-bottom:10px;padding:12px}
+}
+
+/* v0.9 - hold-to-skip intro control */
+.intro-skip{
+  --skip-progress:0%;
+  position:absolute;
+  right:18px;
+  bottom:18px;
+  z-index:8;
+  min-width:190px;
+  padding:10px 12px 12px;
+  border:2px solid #d7b24a;
+  color:#fff8de;
+  background:rgba(24,8,10,.88);
+  box-shadow:inset 0 0 0 1px rgba(255,225,132,.18),3px 3px 0 rgba(0,0,0,.72);
+  font-family:'PressStart2P',monospace;
+  font-size:clamp(.34rem,.58vw,.48rem);
+  line-height:1.4;
+  text-align:center;
+  text-shadow:2px 2px 0 #000;
+  cursor:pointer;
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  user-select:none;
+  -webkit-user-select:none;
+  touch-action:none;
+}
+.intro-skip::after{
+  content:'';
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:var(--skip-progress);
+  height:4px;
+  background:#f1ca57;
+  box-shadow:0 -1px 0 rgba(255,255,255,.25);
+}
+.intro-sequence.black.video-mode.can-skip .intro-skip{
+  opacity:.92;
+  visibility:visible;
+  pointer-events:auto;
+}
+.intro-skip.is-holding{
+  border-color:#fff0a4;
+  color:#fff;
+  background:rgba(58,12,15,.94);
+}
+.intro-skip.is-complete{
+  border-color:#fff;
+  color:#fff;
+  background:#6f1118;
+}
+@media(max-width:560px){
+  .intro-skip{
+    right:10px;
+    bottom:10px;
+    min-width:154px;
+    padding:8px 9px 10px;
+    font-size:.32rem;
+  }
+}
+
+
+/* v0.9 - sequence.mp4 subtitles, visually matched to combat commentary */
+.intro-subtitles{
+  position:absolute;
+  z-index:7;
+  top:12px;
+  left:50%;
+  width:min(88%,820px);
+  transform:translateX(-50%);
+  display:flex;
+  justify-content:center;
+  pointer-events:none;
+  text-align:center;
+  font-family:'PressStart2P',monospace;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity 120ms ease-out;
+}
+.intro-subtitles.is-visible{
+  opacity:1;
+  visibility:visible;
+}
+.intro-subtitle-box{
+  display:inline-block;
+  max-width:100%;
+  padding:8px 12px;
+  border:1px solid rgba(231,185,77,.34);
+  border-radius:7px;
+  color:#fff2bd;
+  background:rgba(29,8,11,.74);
+  box-shadow:0 3px 0 rgba(0,0,0,.32);
+  font-size:clamp(.47rem,.86vw,.67rem);
+  line-height:1.55;
+  text-shadow:2px 2px 0 #05070a;
+  white-space:pre-line;
+}
+@media(max-width:560px){
+  .intro-subtitles{top:7px;width:92%}
+  .intro-subtitle-box{padding:6px 8px;font-size:.40rem;line-height:1.45}
+}
+
+

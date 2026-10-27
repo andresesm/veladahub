@@ -1,0 +1,121 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "viruzz",
+      "action": "lose",
+      "run": "viruzz-v1",
+      "state": "lose",
+      "source_file": "lose.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        62,
+        77,
+        622,
+        1180
+      ],
+      "output_size": [
+        560,
+        1103
+      ],
+      "source_center_x": 341.5,
+      "source_bottom": 1175,
+      "main_component_area": 307542,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "viruzz",
+      "action": "lose",
+      "run": "viruzz-v1",
+      "state": "lose",
+      "source_file": "lose.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        676,
+        445,
+        1265,
+        1151
+      ],
+      "output_size": [
+        589,
+        706
+      ],
+      "source_center_x": 970.0,
+      "source_bottom": 1146,
+      "main_component_area": 250591,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "viruzz",
+      "action": "lose",
+      "run": "viruzz-v2",
+      "state": "lose",
+      "source_file": "lose.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        98,
+        82,
+        649,
+        1125
+      ],
+      "output_size": [
+        551,
+        1043
+      ],
+      "source_center_x": 373.0,
+      "source_bottom": 1120,
+      "main_component_area": 288988,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "viruzz",
+      "action": "lose",
+      "run": "viruzz-v2",
+      "state": "lose",
+      "source_file": "lose.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        692,
+        402,
+        1271,
+        1104
+      ],
+      "output_size": [
+        579,
+        702
+      ],
+      "source_center_x": 981.0,
+      "source_bottom": 1099,
+      "main_component_area": 231155,
+      "resized": false
+    }
+  ]
+}

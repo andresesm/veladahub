@@ -1,0 +1,63 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "ibai5",
+      "action": "lose",
+      "run": "ibai5-v1",
+      "state": "lose",
+      "source_file": "lose.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        150,
+        39,
+        612,
+        1162
+      ],
+      "output_size": [
+        462,
+        1123
+      ],
+      "source_center_x": 380.5,
+      "source_bottom": 1157,
+      "main_component_area": 210238,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "ibai5",
+      "action": "lose",
+      "run": "ibai5-v1",
+      "state": "lose",
+      "source_file": "lose.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        708,
+        156,
+        1257,
+        1162
+      ],
+      "output_size": [
+        549,
+        1006
+      ],
+      "source_center_x": 982.0,
+      "source_bottom": 1157,
+      "main_component_area": 198260,
+      "resized": false
+    }
+  ]
+}

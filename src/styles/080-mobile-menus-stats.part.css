@@ -1,0 +1,613 @@
+/* v0.9.6-mobile - phone menus, persistent stats actions and mobile option submenus */
+.options-desktop-panel{
+  display:grid;
+  gap:10px;
+}
+.options-desktop-panel[hidden],
+.mobile-options-panel[hidden]{display:none !important}
+.mobile-options-panel{
+  display:none;
+}
+.mobile-ignore-button{
+  margin-top:-6px;
+  padding:8px 12px;
+  border:0;
+  color:#bfc4cf;
+  background:transparent;
+  font-family:'PressStart2P',monospace;
+  font-size:clamp(.30rem,1.05vw,.45rem);
+  line-height:1.4;
+  text-decoration:underline;
+  text-underline-offset:4px;
+  cursor:pointer;
+  touch-action:manipulation;
+}
+.mobile-ignore-button:hover,
+.mobile-ignore-button:focus-visible{
+  color:#fff2bd;
+  outline:none;
+}
+
+/* Medallas: give the fighter name/record more breathing room below the preview. */
+.medals-preview-sprite{
+  height:min(82%,260px);
+  max-width:88%;
+}
+
+html.mobile-game body{
+  /* The viewport itself cannot scroll, but local menu scrollers may pan vertically. */
+  touch-action:manipulation;
+}
+
+html.mobile-game .statistics-layout{
+  width:95%;
+  height:88%;
+  margin-top:4.8%;
+  gap:2.5%;
+  align-items:stretch;
+  grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+}
+html.mobile-game .statistics-data-panel{
+  height:100%;
+  min-height:0;
+  align-content:stretch;
+  grid-template-rows:auto minmax(0,1fr) auto auto;
+  gap:6px;
+}
+html.mobile-game .statistics-title{
+  width:100%;
+  padding:0 8px 2px;
+  box-sizing:border-box;
+  text-align:center;
+  font-size:clamp(.44rem,1.45vh,.62rem);
+  line-height:1.3;
+}
+html.mobile-game .statistics-list{
+  min-height:0;
+  overflow-x:hidden;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  touch-action:pan-y;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+  gap:4px;
+  padding:1px 2px 2px 0;
+}
+html.mobile-game .statistics-list::-webkit-scrollbar{display:none}
+html.mobile-game .statistics-row{
+  min-height:31px;
+  padding:5px 7px;
+  gap:7px;
+  border-width:1px;
+}
+html.mobile-game .statistics-row span{
+  font-size:clamp(.29rem,1.04vh,.38rem);
+  line-height:1.4;
+}
+html.mobile-game .statistics-row strong{
+  font-size:clamp(.32rem,1.12vh,.43rem);
+  line-height:1.3;
+}
+html.mobile-game .statistics-save-actions{
+  position:relative;
+  z-index:5;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:4px;
+  flex:0 0 auto;
+  padding-top:2px;
+  background:linear-gradient(180deg,transparent,rgba(16,8,24,.38) 28%);
+}
+html.mobile-game .statistics-save-btn{
+  min-height:31px;
+  padding:5px 4px;
+  font-size:clamp(.22rem,.82vh,.31rem);
+  line-height:1.25;
+}
+html.mobile-game .statistics-delete-btn{
+  grid-column:auto;
+}
+html.mobile-game .statistics-save-status{
+  min-height:10px;
+  font-size:clamp(.20rem,.72vh,.28rem);
+  line-height:1.2;
+}
+html.mobile-game .statistics-player-panel{
+  height:100%;
+}
+html.mobile-game .statistics-player-name{
+  font-size:clamp(.40rem,1.35vh,.58rem);
+}
+html.mobile-game .statistics-player-sprite{
+  height:min(92%,220px);
+}
+
+/* Mobile Options becomes a two-branch menu: JUEGO and SONIDOS. */
+html.mobile-game .options-menu-panel{
+  left:50%;
+  top:50%;
+  width:min(470px,72vw);
+  max-height:86vh;
+  padding:12px;
+  transform:translate(-50%,-50%);
+  overflow:hidden;
+}
+html.mobile-game .options-desktop-panel{display:none !important}
+html.mobile-game .mobile-options-panel{
+  display:grid;
+  gap:8px;
+  width:100%;
+}
+html.mobile-game .mobile-options-panel[hidden]{display:none !important}
+html.mobile-game .mobile-options-root .retro-menu-btn{
+  min-height:38px;
+}
+html.mobile-game .mobile-options-subpanel{
+  gap:7px;
+}
+html.mobile-game .mobile-game-setting,
+html.mobile-game .mobile-game-toggle{
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) minmax(110px,1fr) 48px;
+  align-items:center;
+  gap:8px;
+  min-height:35px;
+  padding:6px 8px;
+  border:1px solid rgba(231,185,77,.32);
+  background:rgba(11,7,13,.38);
+  color:#fff1c3;
+  font-family:'PressStart2P',monospace;
+  font-size:clamp(.25rem,.88vh,.34rem);
+  line-height:1.35;
+}
+html.mobile-game .mobile-game-setting input[type='range']{
+  width:100%;
+  accent-color:#c83831;
+}
+html.mobile-game .mobile-game-setting strong,
+html.mobile-game .mobile-game-toggle strong{
+  color:#ffe06e;
+  text-align:right;
+  font-size:inherit;
+}
+html.mobile-game .mobile-game-toggle{
+  grid-template-columns:minmax(0,1fr) 28px 48px;
+}
+html.mobile-game .mobile-game-toggle input[type='checkbox']{
+  width:20px;
+  height:20px;
+  margin:0 auto;
+  accent-color:#c83831;
+}
+
+/* User-adjustable mobile UI settings. */
+html.mobile-game .mobile-dpad{
+  opacity:var(--mobile-controls-opacity,.68);
+  transform:scale(var(--mobile-controls-scale,1));
+  transform-origin:left bottom;
+}
+html.mobile-game .mobile-action-cluster{
+  transform:scale(var(--mobile-controls-scale,1));
+  transform-origin:right bottom;
+}
+html.mobile-game .mobile-action-button{
+  opacity:var(--mobile-controls-opacity,.68);
+}
+html.mobile-game .mobile-start-control{
+  opacity:var(--mobile-controls-opacity,.68);
+  transform:scale(var(--mobile-controls-scale,1));
+  transform-origin:right bottom;
+}
+html.mobile-game .game-card .hud{
+  transform:translateX(-50%) scale(var(--mobile-hud-scale,1));
+  transform-origin:top center;
+}
+
+html.mobile-game .medals-preview-sprite{
+  height:min(76%,190px);
+  max-width:82%;
+}
+
+@media (pointer:coarse) and (orientation:landscape) and (max-height:480px){
+  html.mobile-game .statistics-layout{
+    width:96%;
+    height:90%;
+    margin-top:4.2%;
+  }
+  html.mobile-game .statistics-title{
+    font-size:clamp(.38rem,1.35vh,.50rem);
+  }
+  html.mobile-game .statistics-row{
+    min-height:28px;
+    padding:4px 6px;
+  }
+  html.mobile-game .statistics-row span{
+    font-size:clamp(.27rem,1.12vh,.34rem);
+  }
+  html.mobile-game .statistics-row strong{
+    font-size:clamp(.30rem,1.20vh,.38rem);
+  }
+  html.mobile-game .statistics-save-btn{
+    min-height:27px;
+    font-size:clamp(.20rem,.82vh,.27rem);
+  }
+  html.mobile-game .statistics-player-sprite{
+    height:min(86%,170px);
+  }
+  html.mobile-game .options-menu-panel{
+    width:min(455px,76vw);
+    padding:9px;
+  }
+  html.mobile-game .mobile-options-panel{
+    gap:5px;
+  }
+  html.mobile-game .mobile-game-setting,
+  html.mobile-game .mobile-game-toggle{
+    min-height:29px;
+    padding:4px 6px;
+    font-size:clamp(.22rem,.92vh,.29rem);
+  }
+}
+
+/* v0.9.7-mobile - mobile readability, pause options and menu confirmation */
+
+/* Hold-to-skip must remain readable on both desktop and mobile. */
+.intro-skip{
+  min-width:220px;
+  padding:12px 14px 14px;
+  font-size:clamp(.44rem,.76vw,.60rem);
+  line-height:1.45;
+}
+.intro-skip-label{font-size:inherit}
+html.mobile-game .intro-skip{
+  right:max(12px,env(safe-area-inset-right));
+  bottom:max(12px,env(safe-area-inset-bottom));
+  min-width:205px;
+  padding:11px 13px 13px;
+  font-size:clamp(.48rem,1.75vh,.66rem);
+}
+
+/* Mobile statistics: readable rows, 4-5 visible at once, with an invisible local scroll. */
+html.mobile-game .statistics-layout{
+  width:95%;
+  height:90%;
+  margin-top:4.5%;
+  gap:2.5%;
+  grid-template-columns:minmax(0,1.10fr) minmax(0,.90fr);
+}
+html.mobile-game .statistics-data-panel{
+  position:static;
+  min-height:0;
+  height:100%;
+  padding-top:30px;
+  box-sizing:border-box;
+  grid-template-rows:minmax(0,1fr) auto auto;
+  align-content:stretch;
+  gap:7px;
+}
+html.mobile-game .statistics-title{
+  position:absolute;
+  top:0;
+  left:50%;
+  z-index:8;
+  width:max-content;
+  max-width:70%;
+  padding:0;
+  transform:translateX(-50%);
+  font-size:clamp(.52rem,1.65vh,.72rem);
+  line-height:1.35;
+  text-align:center;
+  white-space:nowrap;
+}
+html.mobile-game .statistics-list{
+  align-self:start;
+  width:100%;
+  height:min(48vh,226px);
+  max-height:min(48vh,226px);
+  min-height:0;
+  display:grid;
+  grid-auto-rows:minmax(40px,auto);
+  gap:6px;
+  padding:1px 3px 3px 0;
+  overflow-x:hidden;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  touch-action:pan-y;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+}
+html.mobile-game .statistics-list::-webkit-scrollbar{display:none}
+html.mobile-game .statistics-row{
+  min-height:40px;
+  padding:7px 9px;
+  gap:8px;
+  border-width:2px;
+}
+html.mobile-game .statistics-row span{
+  font-size:clamp(.34rem,1.28vh,.44rem);
+  line-height:1.4;
+}
+html.mobile-game .statistics-row strong{
+  font-size:clamp(.39rem,1.40vh,.50rem);
+  line-height:1.25;
+}
+html.mobile-game .statistics-save-actions{
+  position:relative;
+  z-index:7;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:6px;
+  padding-top:3px;
+  background:linear-gradient(180deg,transparent,rgba(16,8,24,.52) 25%);
+}
+html.mobile-game .statistics-save-btn{
+  min-height:38px;
+  padding:7px 6px;
+  font-size:clamp(.32rem,1.35vh,.44rem);
+  line-height:1.25;
+}
+html.mobile-game .statistics-delete-btn{
+  grid-column:1 / -1;
+}
+html.mobile-game .statistics-save-status{
+  min-height:13px;
+  font-size:clamp(.24rem,.92vh,.32rem);
+}
+
+/* Mobile Options gets its own framed panel so every branch looks like the game's menus. */
+html.mobile-game .mobile-options-panel{
+  box-sizing:border-box;
+  width:100%;
+  padding:12px;
+  border:2px solid rgba(231,185,77,.82);
+  background:rgba(22,7,10,.78);
+  box-shadow:inset 0 0 0 1px rgba(117,64,31,.88),4px 4px 0 rgba(0,0,0,.44);
+}
+html.mobile-game .mobile-options-panel .options-menu-title{
+  margin-bottom:3px;
+}
+
+/* Pause option branches. Desktop keeps the current sound panel; mobile gets JUEGO/SONIDOS. */
+.pause-panel[hidden]{display:none !important}
+.pause-desktop-options,
+.pause-mobile-options{
+  display:grid;
+  gap:10px;
+  width:100%;
+  box-sizing:border-box;
+}
+.pause-mobile-options[hidden],
+.pause-desktop-options[hidden]{display:none !important}
+html.mobile-game .pause-options-panel{
+  width:min(520px,82vw);
+  max-height:88vh;
+  overflow:hidden;
+}
+html.mobile-game .pause-mobile-options{
+  gap:7px;
+}
+html.mobile-game .pause-mobile-options-root .retro-menu-btn{
+  min-height:38px;
+}
+html.mobile-game .pause-mobile-options-subpanel .mobile-game-setting,
+html.mobile-game .pause-mobile-options-subpanel .mobile-game-toggle{
+  background:rgba(11,7,13,.48);
+}
+
+/* Confirm before abandoning an active fight on every platform. */
+.pause-confirm-panel{
+  width:min(430px,82%);
+  text-align:center;
+}
+.pause-confirm-copy{
+  color:#f5e6c3;
+  font-size:clamp(.36rem,.68vw,.50rem);
+  line-height:1.7;
+  text-shadow:2px 2px 0 #000;
+}
+.pause-confirm-actions{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+.pause-confirm-actions .retro-menu-btn{width:100%}
+html.mobile-game .pause-confirm-panel{
+  width:min(470px,78vw);
+}
+html.mobile-game .pause-confirm-copy{
+  font-size:clamp(.30rem,1.15vh,.42rem);
+}
+
+@media (pointer:coarse) and (orientation:landscape) and (max-height:480px){
+  html.mobile-game .statistics-layout{
+    width:96%;
+    height:91%;
+    margin-top:4%;
+  }
+  html.mobile-game .statistics-data-panel{
+    padding-top:26px;
+    gap:5px;
+  }
+  html.mobile-game .statistics-title{
+    font-size:clamp(.46rem,1.55vh,.60rem);
+  }
+  html.mobile-game .statistics-list{
+    height:min(47vh,202px);
+    max-height:min(47vh,202px);
+    grid-auto-rows:minmax(36px,auto);
+    gap:5px;
+  }
+  html.mobile-game .statistics-row{
+    min-height:36px;
+    padding:6px 8px;
+  }
+  html.mobile-game .statistics-row span{
+    font-size:clamp(.32rem,1.22vh,.40rem);
+  }
+  html.mobile-game .statistics-row strong{
+    font-size:clamp(.36rem,1.34vh,.46rem);
+  }
+  html.mobile-game .statistics-save-btn{
+    min-height:34px;
+    padding:6px 5px;
+    font-size:clamp(.29rem,1.16vh,.38rem);
+  }
+  html.mobile-game .mobile-options-panel{
+    padding:9px;
+  }
+  html.mobile-game .pause-options-panel{
+    width:min(505px,84vw);
+    padding:10px;
+  }
+  html.mobile-game .pause-mobile-options{
+    gap:5px;
+  }
+}
+
+/* v0.9.8-mobile - statistics scroll cues, player-name placement and control tuning */
+.statistics-scroll-shell{
+  position:relative;
+  min-width:0;
+  min-height:0;
+}
+.statistics-scroll-indicator{
+  display:none;
+}
+
+/* Player name now belongs below the player sprite on every platform. */
+.statistics-player-panel{
+  grid-template-rows:minmax(0,1fr) auto;
+}
+.statistics-player-name{
+  max-width:92%;
+  font-size:clamp(.72rem,1.50vw,1rem);
+}
+
+/* Keep the skip control dimensions, but make its copy easier to read. */
+.intro-skip{
+  font-size:clamp(.52rem,.90vw,.72rem);
+}
+html.mobile-game .intro-skip{
+  font-size:clamp(.64rem,2.20vh,.86rem);
+}
+
+html.mobile-game .statistics-layout{
+  width:95%;
+  height:86%;
+  margin-top:6.2%;
+}
+html.mobile-game .statistics-data-panel{
+  padding-top:38px;
+  grid-template-rows:minmax(0,1fr) auto auto;
+  gap:8px;
+}
+html.mobile-game .statistics-title{
+  top:6px;
+}
+html.mobile-game .statistics-scroll-shell{
+  align-self:start;
+  width:100%;
+  height:min(48vh,226px);
+  max-height:min(48vh,226px);
+}
+html.mobile-game .statistics-list{
+  width:100%;
+  height:100%;
+  max-height:none;
+  box-sizing:border-box;
+  padding:3px 5px 3px 0;
+}
+html.mobile-game .statistics-scroll-indicator{
+  position:absolute;
+  left:50%;
+  z-index:12;
+  display:block;
+  min-width:28px;
+  padding:3px 7px 2px;
+  border:1px solid rgba(231,185,77,.58);
+  border-radius:999px;
+  color:#ffe08a;
+  background:rgba(20,7,25,.82);
+  box-shadow:2px 2px 0 rgba(0,0,0,.45);
+  font-family:'PressStart2P',monospace;
+  font-size:clamp(.30rem,1.10vh,.40rem);
+  line-height:1;
+  text-align:center;
+  opacity:0;
+  pointer-events:none;
+  transform:translateX(-50%) scale(.86);
+  transition:opacity .12s linear,transform .12s ease;
+}
+html.mobile-game .statistics-scroll-indicator.is-visible{
+  opacity:.92;
+  transform:translateX(-50%) scale(1);
+}
+html.mobile-game .statistics-scroll-up{top:4px}
+html.mobile-game .statistics-scroll-down{bottom:4px}
+
+/* More breathing room around the portrait, with the larger name directly below it. */
+html.mobile-game .statistics-player-panel{
+  grid-template-rows:minmax(0,1fr) auto;
+  gap:8px;
+  padding-top:10px;
+  padding-bottom:8px;
+  box-sizing:border-box;
+}
+html.mobile-game .statistics-player-name-row{
+  min-height:30px;
+}
+html.mobile-game .statistics-player-name{
+  max-width:94%;
+  font-size:clamp(.56rem,1.82vh,.78rem);
+  line-height:1.25;
+}
+
+/* Bring the persistent save actions slightly upward as a block. */
+html.mobile-game .statistics-save-actions,
+html.mobile-game .statistics-save-status{
+  transform:translateY(-10px);
+}
+
+/* A/B and START: slightly higher and further left than v0.9.7. */
+html.mobile-game{
+  --mobile-actions-right:clamp(32px,6vw,108px);
+  --mobile-actions-bottom:clamp(28px,6vh,56px);
+  --mobile-start-right:clamp(34px,5vw,88px);
+  --mobile-start-bottom:clamp(132px,33vh,275px);
+}
+
+@media (pointer:coarse) and (orientation:landscape) and (max-height:480px){
+  html.mobile-game .statistics-layout{
+    width:96%;
+    height:87%;
+    margin-top:5.8%;
+  }
+  html.mobile-game .statistics-data-panel{
+    padding-top:34px;
+    gap:7px;
+  }
+  html.mobile-game .statistics-title{top:5px}
+  html.mobile-game .statistics-scroll-shell{
+    height:min(47vh,202px);
+    max-height:min(47vh,202px);
+  }
+  html.mobile-game .statistics-player-panel{
+    padding-top:8px;
+    padding-bottom:6px;
+    gap:6px;
+  }
+  html.mobile-game .statistics-player-name{
+    font-size:clamp(.48rem,1.72vh,.64rem);
+  }
+  html.mobile-game .statistics-save-actions,
+  html.mobile-game .statistics-save-status{
+    transform:translateY(-8px);
+  }
+  html.mobile-game{
+    --mobile-actions-right:clamp(24px,5vw,60px);
+    --mobile-actions-bottom:clamp(18px,4vh,28px);
+    --mobile-start-right:clamp(22px,4vw,52px);
+    --mobile-start-bottom:clamp(106px,31vh,150px);
+  }
+}
+

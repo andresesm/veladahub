@@ -1,0 +1,121 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "ibai2",
+      "action": "attack",
+      "run": "ibai2-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        27,
+        65,
+        460,
+        797
+      ],
+      "output_size": [
+        433,
+        732
+      ],
+      "source_center_x": 243.0,
+      "source_bottom": 792,
+      "main_component_area": 165086,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "ibai2",
+      "action": "attack",
+      "run": "ibai2-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        496,
+        65,
+        887,
+        797
+      ],
+      "output_size": [
+        391,
+        732
+      ],
+      "source_center_x": 691.0,
+      "source_bottom": 792,
+      "main_component_area": 152967,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "ibai2",
+      "action": "attack",
+      "run": "ibai2-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        951,
+        66,
+        1412,
+        797
+      ],
+      "output_size": [
+        461,
+        731
+      ],
+      "source_center_x": 1181.0,
+      "source_bottom": 792,
+      "main_component_area": 169732,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "ibai2",
+      "action": "attack",
+      "run": "ibai2-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        1431,
+        65,
+        1818,
+        802
+      ],
+      "output_size": [
+        387,
+        737
+      ],
+      "source_center_x": 1624.0,
+      "source_bottom": 797,
+      "main_component_area": 161140,
+      "resized": false
+    }
+  ]
+}

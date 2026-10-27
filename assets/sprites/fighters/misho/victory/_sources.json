@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "misho-amoli",
+      "action": "victory",
+      "run": "misho-amoli-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1599,
+        984
+      ],
+      "source_bbox": [
+        34,
+        87,
+        473,
+        955
+      ],
+      "output_size": [
+        439,
+        868
+      ],
+      "source_center_x": 253.0,
+      "source_bottom": 950,
+      "main_component_area": 182317,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "misho-amoli",
+      "action": "victory",
+      "run": "misho-amoli-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1599,
+        984
+      ],
+      "source_bbox": [
+        548,
+        98,
+        1051,
+        955
+      ],
+      "output_size": [
+        503,
+        857
+      ],
+      "source_center_x": 799.0,
+      "source_bottom": 950,
+      "main_component_area": 196821,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "misho-amoli",
+      "action": "victory",
+      "run": "misho-amoli-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1599,
+        984
+      ],
+      "source_bbox": [
+        1101,
+        10,
+        1559,
+        955
+      ],
+      "output_size": [
+        458,
+        945
+      ],
+      "source_center_x": 1329.5,
+      "source_bottom": 950,
+      "main_component_area": 204136,
+      "resized": false
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "faceless",
+      "action": "victory",
+      "run": "faceless-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        36,
+        130,
+        482,
+        948
+      ],
+      "output_size": [
+        446,
+        818
+      ],
+      "source_center_x": 258.5,
+      "source_bottom": 943,
+      "main_component_area": 166865,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "faceless",
+      "action": "victory",
+      "run": "faceless-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        566,
+        36,
+        1016,
+        947
+      ],
+      "output_size": [
+        450,
+        911
+      ],
+      "source_center_x": 790.5,
+      "source_bottom": 942,
+      "main_component_area": 174399,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "faceless",
+      "action": "victory",
+      "run": "faceless-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1084,
+        48,
+        1559,
+        944
+      ],
+      "output_size": [
+        475,
+        896
+      ],
+      "source_center_x": 1321.0,
+      "source_bottom": 939,
+      "main_component_area": 181748,
+      "resized": false
+    }
+  ]
+}

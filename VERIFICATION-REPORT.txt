@@ -1,0 +1,58 @@
+VELADAHUB - VERIFICATION REPORT - REFACTOR PHASE 2
+Date: 2026-09-19
+
+SCOPE
+- Phase 1 had already been validated by real user playthrough.
+- Phase 2 changes Boxing from a single runtime script to 19 directly-loaded classic scripts.
+- CSS runtime remains unchanged.
+
+RUNTIME STRUCTURE
+PASS  index.html loads asset-config.js first.
+PASS  index.html loads progression.js second.
+PASS  index.html then loads 19 src/boxing/*.js files in numeric order.
+PASS  index.html does NOT load boxing.js during normal runtime.
+PASS  No duplicate script sources.
+
+JAVASCRIPT
+PASS  asset-config.js syntax.
+PASS  progression.js syntax.
+PASS  compatibility boxing.js syntax.
+PASS  all 19 src/boxing runtime scripts parse independently.
+PASS  348 top-level runtime declarations checked with no duplicate names.
+PASS  freshStats loads before state initialization.
+
+DOM CONTRACTS
+PASS  165 HTML IDs, no duplicates.
+PASS  163 unique document.getElementById references resolved.
+PASS  160 dom.* keys used and declared.
+
+ROSTER
+PASS  12 fighters.
+PASS  roster object keys and fighter IDs agree.
+
+GENERATED / SOURCE PARITY
+PASS  boxing.js compatibility bundle is generated from src/boxing and synchronized.
+PASS  styles.css is byte-identical to the concatenated src/styles sources.
+
+SEQUENTIAL RUNTIME SMOKE TEST
+PASS  all 19 Boxing scripts execute sequentially in a Node VM with a simulated DOM.
+PASS  no ReferenceError, redeclaration error or load-order failure during module bootstrap/bindings.
+NOTE  init() is intentionally skipped in this smoke test because the submitted package contains no assets.
+
+UNCHANGED FROM USER-VALIDATED PHASE 1
+PASS  asset-config.js SHA256 unchanged:
+      d5ae8c5ff0b2b5b5ea7dc010aa4a82b012fba8ba44f073597d7ef93b8c988594
+PASS  progression.js SHA256 unchanged:
+      82f7e784b24bc2a2cff9d7517a01f19af734a8969267cc4a2c68c861881e3138
+PASS  styles.css SHA256 unchanged:
+      40300cd9b9d41e4137ef524dd146efcdb171305600b1e38dc319302a5218d50d
+PASS  manifest.webmanifest SHA256 unchanged:
+      02e8c0087caec16809f6f60fb6cce1902e777334ba5b1ae21b03c988c0cf34c8
+
+BOXING SOURCE DELTA VS USER-VALIDATED PHASE 1
+- The cross-file IIFE wrapper was removed from the directly-loaded modules.
+- freshStats() was moved before state creation because separate classic scripts do not provide cross-file function hoisting before an earlier script executes.
+- The generated compatibility boxing.js otherwise retains the validated source ordering/content; the observed code diff is the relocation of freshStats().
+
+LIMITATION
+A complete browser playthrough cannot be performed from this package alone because the user intentionally omitted assets. The included structural checks and smoke test validate the modular load architecture, but the final acceptance test remains a real playthrough with the project's assets.

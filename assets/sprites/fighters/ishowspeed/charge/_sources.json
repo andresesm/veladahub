@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "ishowspeed",
+      "action": "charge",
+      "run": "ishowspeed-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        38,
+        45,
+        581,
+        946
+      ],
+      "output_size": [
+        543,
+        901
+      ],
+      "source_center_x": 309.0,
+      "source_bottom": 941,
+      "main_component_area": 212880,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "ishowspeed",
+      "action": "charge",
+      "run": "ishowspeed-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        594,
+        84,
+        1040,
+        926
+      ],
+      "output_size": [
+        446,
+        842
+      ],
+      "source_center_x": 816.5,
+      "source_bottom": 921,
+      "main_component_area": 192662,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "ishowspeed",
+      "action": "charge",
+      "run": "ishowspeed-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1051,
+        51,
+        1588,
+        944
+      ],
+      "output_size": [
+        537,
+        893
+      ],
+      "source_center_x": 1319.0,
+      "source_bottom": 939,
+      "main_component_area": 212574,
+      "resized": false
+    }
+  ]
+}

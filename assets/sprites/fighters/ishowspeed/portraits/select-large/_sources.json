@@ -1,0 +1,34 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "ishowspeed",
+      "action": "portraits/select-large",
+      "run": "portraits\\ishowspeed-v2",
+      "state": "select-large",
+      "source_file": "select-large.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1254,
+        1254
+      ],
+      "source_bbox": [
+        25,
+        29,
+        1237,
+        1254
+      ],
+      "output_size": [
+        1212,
+        1225
+      ],
+      "source_center_x": 630.5,
+      "source_bottom": 1253,
+      "main_component_area": 913043,
+      "resized": false
+    }
+  ]
+}

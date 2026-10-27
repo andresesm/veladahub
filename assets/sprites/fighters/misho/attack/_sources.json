@@ -1,0 +1,121 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "misho-amoli",
+      "action": "attack",
+      "run": "misho-amoli-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        14,
+        20,
+        431,
+        834
+      ],
+      "output_size": [
+        417,
+        814
+      ],
+      "source_center_x": 222.0,
+      "source_bottom": 829,
+      "main_component_area": 154768,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "misho-amoli",
+      "action": "attack",
+      "run": "misho-amoli-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        486,
+        20,
+        884,
+        829
+      ],
+      "output_size": [
+        398,
+        809
+      ],
+      "source_center_x": 684.5,
+      "source_bottom": 824,
+      "main_component_area": 151195,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "misho-amoli",
+      "action": "attack",
+      "run": "misho-amoli-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        937,
+        24,
+        1370,
+        835
+      ],
+      "output_size": [
+        433,
+        811
+      ],
+      "source_center_x": 1153.0,
+      "source_bottom": 830,
+      "main_component_area": 153461,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "misho-amoli",
+      "action": "attack",
+      "run": "misho-amoli-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        1409,
+        18,
+        1828,
+        834
+      ],
+      "output_size": [
+        419,
+        816
+      ],
+      "source_center_x": 1618.0,
+      "source_bottom": 829,
+      "main_component_area": 151338,
+      "resized": false
+    }
+  ]
+}

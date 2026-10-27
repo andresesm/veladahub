@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "jagger",
+      "action": "move-left",
+      "run": "jagger-v1",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        30,
+        51,
+        525,
+        930
+      ],
+      "output_size": [
+        495,
+        879
+      ],
+      "source_center_x": 277.0,
+      "source_bottom": 925,
+      "main_component_area": 192302,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "jagger",
+      "action": "move-left",
+      "run": "jagger-v1",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        539,
+        51,
+        944,
+        944
+      ],
+      "output_size": [
+        405,
+        893
+      ],
+      "source_center_x": 741.0,
+      "source_bottom": 939,
+      "main_component_area": 174946,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "jagger",
+      "action": "move-left",
+      "run": "jagger-v1",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1047,
+        54,
+        1569,
+        945
+      ],
+      "output_size": [
+        522,
+        891
+      ],
+      "source_center_x": 1307.5,
+      "source_bottom": 940,
+      "main_component_area": 194301,
+      "resized": false
+    }
+  ]
+}

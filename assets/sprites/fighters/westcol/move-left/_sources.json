@@ -1,0 +1,86 @@
+{
+  "tool_version": "4.1.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "a",
+      "action": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_relative": "move-left.png.raw.png",
+      "source_kind": "sheet",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1657,
+        949
+      ],
+      "source_bbox": [
+        27,
+        51,
+        515,
+        922
+      ],
+      "output_size": [
+        488,
+        871
+      ],
+      "source_center_x": 270.5,
+      "source_bottom": 917,
+      "main_component_area": 194596,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "a",
+      "action": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_relative": "move-left.png.raw.png",
+      "source_kind": "sheet",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1657,
+        949
+      ],
+      "source_bbox": [
+        633,
+        58,
+        1019,
+        919
+      ],
+      "output_size": [
+        386,
+        861
+      ],
+      "source_center_x": 825.5,
+      "source_bottom": 914,
+      "main_component_area": 173031,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "a",
+      "action": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_relative": "move-left.png.raw.png",
+      "source_kind": "sheet",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1657,
+        949
+      ],
+      "source_bbox": [
+        1116,
+        51,
+        1624,
+        923
+      ],
+      "output_size": [
+        508,
+        872
+      ],
+      "source_center_x": 1369.5,
+      "source_bottom": 918,
+      "main_component_area": 196028,
+      "resized": false
+    }
+  ]
+}

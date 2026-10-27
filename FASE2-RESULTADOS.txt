@@ -1,0 +1,9 @@
+PunchHUB - Fase 2 / resultados de validacion
+
+- Pruebas deterministas: 26/26 PASS
+- Formulario desktop: delta_y 0.0 px / delta_h 0.0 px
+- Formulario mobile landscape: delta_y 0.0 px / delta_h 0.0 px
+- Sintaxis JS: PASS (asset-config.js, progression.js, boxing.js y modulos incluidos)
+- intro.mp4: integracion implementada para assets/audio/intro.mp4; el binario no forma parte del ZIP de archivos afectados
+- Cues: 38 IDs narrativos configurados, monotonos, ultimo cue 120 s
+- sequence.mp4 / combate / sprites: sin cambios funcionales de Fase 2
