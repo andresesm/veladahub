@@ -1,0 +1,302 @@
+/* Phase 1: cinematic text opening. Scoped overrides; fight/stats styles are untouched. */
+.startup-overlay{
+  padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));
+  overflow:hidden;
+  overscroll-behavior:none;
+}
+.startup-overlay .startup-stage[hidden],
+.startup-overlay [hidden]{display:none !important}
+.startup-overlay .startup-stage{
+  position:relative;
+  z-index:1;
+  max-height:calc(100dvh - 32px);
+  overflow:hidden;
+  overscroll-behavior:none;
+}
+.startup-story-video-layer{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  overflow:hidden;
+  pointer-events:none;
+  background:#000;
+}
+.startup-story-video{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  object-position:center center;
+}
+.startup-story-video-shade{
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at 50% 44%,rgba(0,0,0,.22) 0%,rgba(0,0,0,.48) 58%,rgba(0,0,0,.72) 100%);
+}
+.startup-overlay .startup-fade-stage{
+  opacity:0;
+  transition:opacity .75s ease;
+  will-change:opacity;
+}
+.startup-overlay .startup-fade-stage.is-visible{opacity:1}
+.startup-overlay .startup-fade-stage.is-fading-out{opacity:0}
+.startup-overlay :focus-visible{outline:2px solid #fff0b0;outline-offset:5px}
+
+.startup-advance-cue{
+  position:absolute;
+  left:50%;
+  bottom:4px;
+  width:38px;
+  height:34px;
+  display:grid;
+  place-items:center;
+  margin:0;
+  transform:translateX(-50%);
+  pointer-events:none;
+  z-index:3;
+}
+.startup-advance-chevron{
+  display:block;
+  width:14px;
+  height:14px;
+  border-right:3px solid #f2d788;
+  border-bottom:3px solid #f2d788;
+  transform:rotate(45deg);
+  filter:drop-shadow(0 0 4px rgba(242,215,136,.25));
+  animation:startupCueBob 1s ease-in-out infinite;
+}
+@keyframes startupCueBob{
+  0%,100%{transform:translateY(-3px) rotate(45deg);opacity:.48}
+  50%{transform:translateY(4px) rotate(45deg);opacity:1}
+}
+
+.startup-overlay .startup-notice-stage{
+  padding-bottom:44px;
+}
+
+.startup-story-stage{
+  width:min(980px,92vw);
+  min-height:min(360px,70dvh);
+  grid-template-rows:minmax(0,1fr) auto;
+  justify-items:center;
+  align-items:center;
+  gap:8px;
+}
+.startup-story-scroll{
+  width:100%;
+  min-height:0;
+  overflow:hidden;
+  padding:10px 18px 48px;
+  display:grid;
+  place-items:center;
+}
+.startup-story-text{
+  width:min(900px,100%);
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  font-size:clamp(12px,1.25vw,17px);
+  line-height:1.9;
+  color:#f5f0e8;
+  text-align:center;
+  text-shadow:0 2px 3px #000,0 0 12px rgba(0,0,0,.95);
+}
+
+.startup-profile-form{
+  display:grid;
+  justify-items:center;
+  gap:16px;
+  width:min(620px,92vw);
+  padding:14px 12px 18px;
+}
+.startup-profile-controls{
+  width:100%;
+  display:grid;
+  justify-items:center;
+  gap:16px;
+  visibility:hidden;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .22s ease;
+}
+.startup-profile-controls.is-visible{
+  visibility:visible;
+  opacity:1;
+  pointer-events:auto;
+}
+.startup-profile-form .startup-name-copy{
+  font-size:clamp(13px,1.35vw,18px);
+  line-height:1.5;
+}
+.startup-profile-form .player-name-input{
+  width:min(500px,100%);
+  min-height:48px;
+  padding:14px;
+  font-size:16px;
+}
+.startup-gender-options{
+  display:flex;
+  justify-content:center;
+  gap:18px;
+  margin:0;
+  padding:0;
+  border:0;
+}
+.startup-gender-options label{
+  position:relative;
+  display:grid;
+  place-items:center;
+  width:64px;
+  height:56px;
+  padding:0;
+  border:2px solid #857449;
+  border-radius:8px;
+  cursor:pointer;
+  font-family:Arial,sans-serif;
+  font-size:30px;
+  line-height:1;
+  color:#e8ddc4;
+  transition:border-color .14s ease,background .14s ease,transform .14s ease;
+}
+.startup-gender-options label:hover{transform:translateY(-1px);border-color:#c4aa6a}
+.startup-gender-options label:has(input:checked){border-color:#f6d686;background:#252014;color:#fff0b0}
+.startup-gender-options input{
+  position:absolute;
+  width:1px;
+  height:1px;
+  opacity:0;
+  pointer-events:none;
+}
+.startup-profile-error{
+  font-family:Arial,sans-serif;
+  font-size:14px;
+  line-height:1.4;
+  color:#ffb6b6;
+  margin:0;
+  text-align:center;
+}
+.startup-profile-error:empty{display:none}
+.startup-profile-confirm{
+  margin-top:2px !important;
+  min-height:42px !important;
+  padding:9px 16px !important;
+  font-size:clamp(9px,1vw,11px) !important;
+}
+.startup-profile-confirm:disabled{opacity:.45;filter:none;cursor:default}
+
+.startup-overlay .startup-fullscreen-stage{
+  gap:14px;
+  padding:16px 16px 54px;
+}
+.startup-overlay .startup-fullscreen-title{
+  font-size:clamp(12px,1.45vw,18px);
+  line-height:1.7;
+}
+.startup-overlay .startup-fullscreen-image{max-height:28vh}
+.startup-ios-advice{
+  display:grid;
+  grid-template-columns:100px 1fr;
+  align-items:center;
+  gap:12px;
+  padding:12px;
+  border:1px solid #857449;
+}
+.startup-ios-advice .startup-ios-audio-image{width:100%;max-height:90px}
+.startup-ios-advice .startup-ios-audio-copy{width:100%;font-family:Arial,sans-serif;font-size:13px}
+
+.startup-overlay:focus{outline:none}
+
+@media(max-height:540px){
+  .startup-overlay{padding:10px 14px}
+  .startup-overlay .startup-stage{max-height:calc(100dvh - 20px)}
+  .startup-overlay .startup-notice-stage{padding-bottom:30px}
+  .startup-overlay .startup-notice-stage p{font-family:Arial,sans-serif;font-size:13px;line-height:1.48}
+  .startup-story-stage{min-height:0;gap:4px}
+  .startup-story-scroll{padding:4px 10px 32px}
+  .startup-story-text{font-size:11px;line-height:1.65}
+  .startup-advance-cue{height:24px;bottom:1px}
+  .startup-advance-chevron{width:11px;height:11px;border-width:0 2px 2px 0}
+  .startup-profile-form{gap:8px;padding:8px 10px}
+  .startup-profile-controls{gap:8px}
+  .startup-profile-form .player-name-input{min-height:40px;padding:9px 12px}
+  .startup-gender-options label{width:52px;height:42px;font-size:24px}
+  .startup-profile-confirm{min-height:36px !important;padding:7px 12px !important}
+  .startup-overlay .startup-fullscreen-stage{padding:10px 10px 38px;gap:7px}
+  .startup-overlay .startup-fullscreen-image{max-height:25vh}
+  .startup-ios-advice{padding:8px;gap:8px;grid-template-columns:74px 1fr}
+  .startup-ios-advice .startup-ios-audio-copy{font-size:11px;line-height:1.4}
+}
+
+@media(max-width:560px) and (orientation:portrait){
+  .startup-story-stage{width:min(94vw,720px)}
+  .startup-story-text{font-size:clamp(11px,3.2vw,15px);line-height:1.72}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .startup-overlay .startup-fade-stage{transition-duration:.01ms}
+  .startup-advance-chevron{animation:none;transform:translateY(2px) rotate(45deg)}
+}
+
+
+
+/* Phase 2 correction: ambient intro frames replace intro.mp4 */
+.startup-story-video-layer{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  overflow:hidden;
+  pointer-events:none;
+  background:#000;
+  display:grid;
+  place-items:center;
+}
+.startup-story-backdrop-image{
+  display:block;
+  width:50%;
+  height:50%;
+  max-width:50%;
+  max-height:50%;
+  object-fit:contain;
+  opacity:.25;
+  filter:blur(var(--startup-backdrop-blur, 0px));
+  transform:scale(var(--startup-backdrop-scale, 1));
+  transition:opacity .12s linear, filter .12s linear, transform .12s linear;
+}
+.startup-story-video-layer[data-frame-visible="false"] .startup-story-backdrop-image{
+  opacity:0 !important;
+}
+.startup-story-blink{
+  position:absolute;
+  inset:0;
+  z-index:2;
+  pointer-events:none;
+}
+.startup-story-blink-lid{
+  position:absolute;
+  left:0;
+  right:0;
+  height:0;
+  background:#000;
+  transition:height 90ms ease;
+}
+.startup-story-blink-top{ top:0; }
+.startup-story-blink-bottom{ bottom:0; }
+.startup-story-video-layer[data-blink="closed"] .startup-story-blink-lid{
+  height:50%;
+}
+.startup-story-video-shade{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  background:radial-gradient(circle at center, rgba(0,0,0,.02), rgba(0,0,0,.16) 60%, rgba(0,0,0,.34));
+}
+
+
+/* PRESENTA: six-second synchronized image/audio entrance. */
+.startup-present-stage.startup-present-fade{
+  opacity:0;
+  transition:opacity var(--startup-present-fade-duration,6000ms) linear;
+  will-change:opacity;
+}
+.startup-present-stage.startup-present-fade.is-present-visible{
+  opacity:1;
+}

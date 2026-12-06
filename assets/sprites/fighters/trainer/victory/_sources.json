@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "trainer",
+      "action": "victory",
+      "run": "trainer-v2",
+      "state": "victory",
+      "source_file": "victory.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        63,
+        54,
+        504,
+        944
+      ],
+      "output_size": [
+        441,
+        890
+      ],
+      "source_center_x": 283.0,
+      "source_bottom": 939,
+      "main_component_area": 189710,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "trainer",
+      "action": "victory",
+      "run": "trainer-v2",
+      "state": "victory",
+      "source_file": "victory.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        612,
+        59,
+        1013,
+        944
+      ],
+      "output_size": [
+        401,
+        885
+      ],
+      "source_center_x": 812.0,
+      "source_bottom": 939,
+      "main_component_area": 171759,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "trainer",
+      "action": "victory",
+      "run": "trainer-v2",
+      "state": "victory",
+      "source_file": "victory.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1104,
+        21,
+        1516,
+        944
+      ],
+      "output_size": [
+        412,
+        923
+      ],
+      "source_center_x": 1309.5,
+      "source_bottom": 939,
+      "main_component_area": 179415,
+      "resized": false
+    }
+  ]
+}

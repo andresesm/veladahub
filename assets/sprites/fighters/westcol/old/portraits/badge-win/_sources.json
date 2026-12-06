@@ -1,0 +1,63 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "westcol",
+      "action": "portraits/badge-win",
+      "run": "portraits\\westcol-v1",
+      "state": "badge-win",
+      "source_file": "badge-win.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1254,
+        1254
+      ],
+      "source_bbox": [
+        335,
+        10,
+        938,
+        1228
+      ],
+      "output_size": [
+        603,
+        1218
+      ],
+      "source_center_x": 636.0,
+      "source_bottom": 1223,
+      "main_component_area": 302908,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "westcol",
+      "action": "portraits/badge-win",
+      "run": "portraits\\westcol-v2",
+      "state": "badge-win",
+      "source_file": "badge-win.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1254,
+        1254
+      ],
+      "source_bbox": [
+        68,
+        95,
+        1180,
+        1192
+      ],
+      "output_size": [
+        1112,
+        1097
+      ],
+      "source_center_x": 623.5,
+      "source_bottom": 1187,
+      "main_component_area": 703855,
+      "resized": false
+    }
+  ]
+}

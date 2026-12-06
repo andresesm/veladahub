@@ -1,0 +1,150 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "ibai4",
+      "action": "hit",
+      "run": "ibai4-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        20,
+        71,
+        433,
+        719
+      ],
+      "output_size": [
+        413,
+        648
+      ],
+      "source_center_x": 226.0,
+      "source_bottom": 714,
+      "main_component_area": 87846,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "ibai4",
+      "action": "hit",
+      "run": "ibai4-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        490,
+        42,
+        739,
+        724
+      ],
+      "output_size": [
+        249,
+        682
+      ],
+      "source_center_x": 614.0,
+      "source_bottom": 719,
+      "main_component_area": 80107,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "ibai4",
+      "action": "hit",
+      "run": "ibai4-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        853,
+        151,
+        1164,
+        723
+      ],
+      "output_size": [
+        311,
+        572
+      ],
+      "source_center_x": 1008.0,
+      "source_bottom": 718,
+      "main_component_area": 76660,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "ibai4",
+      "action": "hit",
+      "run": "ibai4-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        1255,
+        55,
+        1565,
+        721
+      ],
+      "output_size": [
+        310,
+        666
+      ],
+      "source_center_x": 1409.5,
+      "source_bottom": 716,
+      "main_component_area": 83891,
+      "resized": false
+    },
+    {
+      "file": "05.png",
+      "character": "ibai4",
+      "action": "hit",
+      "run": "ibai4-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 5,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        1663,
+        120,
+        2052,
+        722
+      ],
+      "output_size": [
+        389,
+        602
+      ],
+      "source_center_x": 1857.0,
+      "source_bottom": 717,
+      "main_component_area": 76805,
+      "resized": false
+    }
+  ]
+}

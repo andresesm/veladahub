@@ -1,0 +1,295 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "carola",
+      "action": "hit",
+      "run": "carola-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        2138,
+        736
+      ],
+      "source_bbox": [
+        23,
+        43,
+        387,
+        707
+      ],
+      "output_size": [
+        364,
+        664
+      ],
+      "source_center_x": 204.5,
+      "source_bottom": 702,
+      "main_component_area": 106974,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "carola",
+      "action": "hit",
+      "run": "carola-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        2138,
+        736
+      ],
+      "source_bbox": [
+        451,
+        48,
+        820,
+        703
+      ],
+      "output_size": [
+        369,
+        655
+      ],
+      "source_center_x": 635.0,
+      "source_bottom": 698,
+      "main_component_area": 108056,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "carola",
+      "action": "hit",
+      "run": "carola-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        2138,
+        736
+      ],
+      "source_bbox": [
+        875,
+        61,
+        1247,
+        703
+      ],
+      "output_size": [
+        372,
+        642
+      ],
+      "source_center_x": 1060.5,
+      "source_bottom": 698,
+      "main_component_area": 113564,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "carola",
+      "action": "hit",
+      "run": "carola-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        2138,
+        736
+      ],
+      "source_bbox": [
+        1260,
+        70,
+        1753,
+        703
+      ],
+      "output_size": [
+        493,
+        633
+      ],
+      "source_center_x": 1506.0,
+      "source_bottom": 698,
+      "main_component_area": 119617,
+      "resized": false
+    },
+    {
+      "file": "05.png",
+      "character": "carola",
+      "action": "hit",
+      "run": "carola-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 5,
+      "sheet_size": [
+        2138,
+        736
+      ],
+      "source_bbox": [
+        1742,
+        61,
+        2113,
+        705
+      ],
+      "output_size": [
+        371,
+        644
+      ],
+      "source_center_x": 1927.0,
+      "source_bottom": 700,
+      "main_component_area": 105716,
+      "resized": false
+    },
+    {
+      "file": "06.png",
+      "character": "carola",
+      "action": "hit",
+      "run": "carola-v2",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        28,
+        84,
+        382,
+        729
+      ],
+      "output_size": [
+        354,
+        645
+      ],
+      "source_center_x": 204.5,
+      "source_bottom": 724,
+      "main_component_area": 111667,
+      "resized": false
+    },
+    {
+      "file": "07.png",
+      "character": "carola",
+      "action": "hit",
+      "run": "carola-v2",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        436,
+        151,
+        798,
+        728
+      ],
+      "output_size": [
+        362,
+        577
+      ],
+      "source_center_x": 616.5,
+      "source_bottom": 723,
+      "main_component_area": 98340,
+      "resized": false
+    },
+    {
+      "file": "08.png",
+      "character": "carola",
+      "action": "hit",
+      "run": "carola-v2",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        794,
+        53,
+        1215,
+        729
+      ],
+      "output_size": [
+        421,
+        676
+      ],
+      "source_center_x": 1004.0,
+      "source_bottom": 724,
+      "main_component_area": 115081,
+      "resized": false
+    },
+    {
+      "file": "09.png",
+      "character": "carola",
+      "action": "hit",
+      "run": "carola-v2",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        1223,
+        99,
+        1612,
+        728
+      ],
+      "output_size": [
+        389,
+        629
+      ],
+      "source_center_x": 1417.0,
+      "source_bottom": 723,
+      "main_component_area": 104756,
+      "resized": false
+    },
+    {
+      "file": "10.png",
+      "character": "carola",
+      "action": "hit",
+      "run": "carola-v2",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 5,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        1612,
+        117,
+        2039,
+        724
+      ],
+      "output_size": [
+        427,
+        607
+      ],
+      "source_center_x": 1825.0,
+      "source_bottom": 719,
+      "main_component_area": 108674,
+      "resized": false
+    }
+  ]
+}

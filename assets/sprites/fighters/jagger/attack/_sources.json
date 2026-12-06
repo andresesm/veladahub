@@ -1,0 +1,121 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "jagger",
+      "action": "attack",
+      "run": "jagger-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1823,
+        863
+      ],
+      "source_bbox": [
+        37,
+        53,
+        440,
+        819
+      ],
+      "output_size": [
+        403,
+        766
+      ],
+      "source_center_x": 238.0,
+      "source_bottom": 814,
+      "main_component_area": 132404,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "jagger",
+      "action": "attack",
+      "run": "jagger-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1823,
+        863
+      ],
+      "source_bbox": [
+        486,
+        53,
+        878,
+        815
+      ],
+      "output_size": [
+        392,
+        762
+      ],
+      "source_center_x": 681.5,
+      "source_bottom": 810,
+      "main_component_area": 127480,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "jagger",
+      "action": "attack",
+      "run": "jagger-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1823,
+        863
+      ],
+      "source_bbox": [
+        926,
+        59,
+        1343,
+        823
+      ],
+      "output_size": [
+        417,
+        764
+      ],
+      "source_center_x": 1134.0,
+      "source_bottom": 818,
+      "main_component_area": 142890,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "jagger",
+      "action": "attack",
+      "run": "jagger-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        1823,
+        863
+      ],
+      "source_bbox": [
+        1376,
+        55,
+        1802,
+        815
+      ],
+      "output_size": [
+        426,
+        760
+      ],
+      "source_center_x": 1588.5,
+      "source_bottom": 810,
+      "main_component_area": 134408,
+      "resized": false
+    }
+  ]
+}

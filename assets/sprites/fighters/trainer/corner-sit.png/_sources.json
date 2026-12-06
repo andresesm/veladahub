@@ -1,0 +1,63 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "trainer",
+      "action": "corner-sit.png",
+      "run": "trainer-v2",
+      "state": "corner-sit.png",
+      "source_file": "corner-sit.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1913,
+        822
+      ],
+      "source_bbox": [
+        302,
+        40,
+        877,
+        774
+      ],
+      "output_size": [
+        575,
+        734
+      ],
+      "source_center_x": 589.0,
+      "source_bottom": 769,
+      "main_component_area": 225914,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "trainer",
+      "action": "corner-sit.png",
+      "run": "trainer-v2",
+      "state": "corner-sit.png",
+      "source_file": "corner-sit.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1913,
+        822
+      ],
+      "source_bbox": [
+        1031,
+        52,
+        1604,
+        774
+      ],
+      "output_size": [
+        573,
+        722
+      ],
+      "source_center_x": 1317.0,
+      "source_bottom": 769,
+      "main_component_area": 223880,
+      "resized": false
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "carola",
+      "action": "portraits/hud-small",
+      "run": "portraits\\carola-v2",
+      "state": "hud-small",
+      "source_file": "hud-small.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1254,
+        1254
+      ],
+      "source_bbox": [
+        93,
+        98,
+        1160,
+        1170
+      ],
+      "output_size": [
+        1067,
+        1072
+      ],
+      "source_center_x": 626.0,
+      "source_bottom": 1165,
+      "main_component_area": 692443,
+      "resized": false
+    }
+  ]
+}

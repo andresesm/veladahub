@@ -1,0 +1,576 @@
+{
+  "version": 2,
+  "id": "ibai5",
+  "sprites": {
+    "attack": [
+      "attack/01.png",
+      "attack/02.png",
+      "attack/03.png",
+      "attack/04.png"
+    ],
+    "block": [
+      "block/01.png",
+      "block/02.png",
+      "block/03.png"
+    ],
+    "charge": [
+      "charge/01.png",
+      "charge/02.png",
+      "charge/03.png"
+    ],
+    "cornerSit": [
+      "corner-sit/01.png",
+      "corner-sit/02.png"
+    ],
+    "hit": [
+      "hit/01.png",
+      "hit/02.png",
+      "hit/03.png",
+      "hit/04.png",
+      "hit/05.png"
+    ],
+    "idle": [
+      "idle/01.png",
+      "idle/02.png",
+      "idle/03.png",
+      "idle/04.png"
+    ],
+    "lose": [
+      "lose/01.png",
+      "lose/02.png"
+    ],
+    "moveLeft": [
+      "move-left/01.png",
+      "move-left/02.png",
+      "move-left/03.png"
+    ],
+    "moveRight": [
+      "move-right/01.png",
+      "move-right/02.png",
+      "move-right/03.png"
+    ],
+    "victory": [
+      "victory/01.png",
+      "victory/02.png",
+      "victory/03.png"
+    ]
+  },
+  "logicalCell": {
+    "width": 119,
+    "height": 220
+  },
+  "spriteMeta": {
+    "attack/01.png": {
+      "cellHeightRatio": 0.95662368,
+      "sourceSheetHeight": 853,
+      "framePixelSize": [
+        356,
+        816
+      ],
+      "sourceSheetWidth": 1844,
+      "sourceBBox": [
+        47,
+        18,
+        403,
+        834
+      ],
+      "sourceBottom": 829
+    },
+    "attack/02.png": {
+      "cellHeightRatio": 0.95662368,
+      "sourceSheetHeight": 853,
+      "framePixelSize": [
+        343,
+        816
+      ],
+      "sourceSheetWidth": 1844,
+      "sourceBBox": [
+        508,
+        16,
+        851,
+        832
+      ],
+      "sourceBottom": 827
+    },
+    "attack/03.png": {
+      "cellHeightRatio": 0.93903869,
+      "sourceSheetHeight": 853,
+      "framePixelSize": [
+        410,
+        801
+      ],
+      "sourceSheetWidth": 1844,
+      "sourceBBox": [
+        952,
+        28,
+        1362,
+        829
+      ],
+      "sourceBottom": 824
+    },
+    "attack/04.png": {
+      "cellHeightRatio": 0.95310668,
+      "sourceSheetHeight": 853,
+      "framePixelSize": [
+        380,
+        813
+      ],
+      "sourceSheetWidth": 1844,
+      "sourceBBox": [
+        1433,
+        17,
+        1813,
+        830
+      ],
+      "sourceBottom": 825
+    },
+    "block/01.png": {
+      "cellHeightRatio": 0.93597561,
+      "sourceSheetHeight": 984,
+      "framePixelSize": [
+        376,
+        921
+      ],
+      "sourceSheetWidth": 1598,
+      "sourceBBox": [
+        101,
+        39,
+        477,
+        960
+      ],
+      "sourceBottom": 955
+    },
+    "block/02.png": {
+      "cellHeightRatio": 0.8902439,
+      "sourceSheetHeight": 984,
+      "framePixelSize": [
+        375,
+        876
+      ],
+      "sourceSheetWidth": 1598,
+      "sourceBBox": [
+        622,
+        84,
+        997,
+        960
+      ],
+      "sourceBottom": 955
+    },
+    "block/03.png": {
+      "cellHeightRatio": 0.85772358,
+      "sourceSheetHeight": 984,
+      "framePixelSize": [
+        361,
+        844
+      ],
+      "sourceSheetWidth": 1598,
+      "sourceBBox": [
+        1150,
+        116,
+        1511,
+        960
+      ],
+      "sourceBottom": 955
+    },
+    "charge/01.png": {
+      "cellHeightRatio": 0.92682927,
+      "sourceSheetHeight": 984,
+      "framePixelSize": [
+        515,
+        912
+      ],
+      "sourceSheetWidth": 1598,
+      "sourceBBox": [
+        34,
+        36,
+        549,
+        948
+      ],
+      "sourceBottom": 943
+    },
+    "charge/02.png": {
+      "cellHeightRatio": 0.90447154,
+      "sourceSheetHeight": 984,
+      "framePixelSize": [
+        440,
+        890
+      ],
+      "sourceSheetWidth": 1598,
+      "sourceBBox": [
+        613,
+        70,
+        1053,
+        960
+      ],
+      "sourceBottom": 955
+    },
+    "charge/03.png": {
+      "cellHeightRatio": 0.94410569,
+      "sourceSheetHeight": 984,
+      "framePixelSize": [
+        418,
+        929
+      ],
+      "sourceSheetWidth": 1598,
+      "sourceBBox": [
+        1149,
+        36,
+        1567,
+        965
+      ],
+      "sourceBottom": 960
+    },
+    "corner-sit/01.png": {
+      "cellHeightRatio": 0.91037344,
+      "sourceSheetHeight": 1205,
+      "framePixelSize": [
+        576,
+        1097
+      ],
+      "sourceSheetWidth": 1306,
+      "sourceBBox": [
+        40,
+        37,
+        616,
+        1134
+      ],
+      "sourceBottom": 1129
+    },
+    "corner-sit/02.png": {
+      "cellHeightRatio": 0.83236515,
+      "sourceSheetHeight": 1205,
+      "framePixelSize": [
+        575,
+        1003
+      ],
+      "sourceSheetWidth": 1306,
+      "sourceBBox": [
+        696,
+        152,
+        1271,
+        1155
+      ],
+      "sourceBottom": 1150
+    },
+    "hit/01.png": {
+      "cellHeightRatio": 0.92529489,
+      "sourceSheetHeight": 763,
+      "framePixelSize": [
+        373,
+        706
+      ],
+      "sourceSheetWidth": 2062,
+      "sourceBBox": [
+        43,
+        34,
+        416,
+        740
+      ],
+      "sourceBottom": 735
+    },
+    "hit/02.png": {
+      "cellHeightRatio": 0.8034076,
+      "sourceSheetHeight": 763,
+      "framePixelSize": [
+        318,
+        613
+      ],
+      "sourceSheetWidth": 2062,
+      "sourceBBox": [
+        470,
+        126,
+        788,
+        739
+      ],
+      "sourceBottom": 734
+    },
+    "hit/03.png": {
+      "cellHeightRatio": 0.93840105,
+      "sourceSheetHeight": 763,
+      "framePixelSize": [
+        381,
+        716
+      ],
+      "sourceSheetWidth": 2062,
+      "sourceBBox": [
+        827,
+        29,
+        1208,
+        745
+      ],
+      "sourceBottom": 740
+    },
+    "hit/04.png": {
+      "cellHeightRatio": 0.88990826,
+      "sourceSheetHeight": 763,
+      "framePixelSize": [
+        372,
+        679
+      ],
+      "sourceSheetWidth": 2062,
+      "sourceBBox": [
+        1284,
+        61,
+        1656,
+        740
+      ],
+      "sourceBottom": 735
+    },
+    "hit/05.png": {
+      "cellHeightRatio": 0.88466579,
+      "sourceSheetHeight": 763,
+      "framePixelSize": [
+        313,
+        675
+      ],
+      "sourceSheetWidth": 2062,
+      "sourceBBox": [
+        1723,
+        61,
+        2036,
+        736
+      ],
+      "sourceBottom": 731
+    },
+    "idle/01.png": {
+      "cellHeightRatio": 0.96365768,
+      "sourceSheetHeight": 853,
+      "framePixelSize": [
+        331,
+        822
+      ],
+      "sourceSheetWidth": 1844,
+      "sourceBBox": [
+        74,
+        17,
+        405,
+        839
+      ],
+      "sourceBottom": 834
+    },
+    "idle/02.png": {
+      "cellHeightRatio": 0.96365768,
+      "sourceSheetHeight": 853,
+      "framePixelSize": [
+        330,
+        822
+      ],
+      "sourceSheetWidth": 1844,
+      "sourceBBox": [
+        535,
+        17,
+        865,
+        839
+      ],
+      "sourceBottom": 834
+    },
+    "idle/03.png": {
+      "cellHeightRatio": 0.96365768,
+      "sourceSheetHeight": 853,
+      "framePixelSize": [
+        330,
+        822
+      ],
+      "sourceSheetWidth": 1844,
+      "sourceBBox": [
+        535,
+        17,
+        865,
+        839
+      ],
+      "sourceBottom": 834
+    },
+    "idle/04.png": {
+      "cellHeightRatio": 0.96365768,
+      "sourceSheetHeight": 853,
+      "framePixelSize": [
+        330,
+        822
+      ],
+      "sourceSheetWidth": 1844,
+      "sourceBBox": [
+        535,
+        17,
+        865,
+        839
+      ],
+      "sourceBottom": 834
+    },
+    "lose/01.png": {
+      "cellHeightRatio": 0.93117745,
+      "sourceSheetHeight": 1206,
+      "framePixelSize": [
+        462,
+        1123
+      ],
+      "sourceSheetWidth": 1305,
+      "sourceBBox": [
+        150,
+        39,
+        612,
+        1162
+      ],
+      "sourceBottom": 1157
+    },
+    "lose/02.png": {
+      "cellHeightRatio": 0.83416252,
+      "sourceSheetHeight": 1206,
+      "framePixelSize": [
+        549,
+        1006
+      ],
+      "sourceSheetWidth": 1305,
+      "sourceBBox": [
+        708,
+        156,
+        1257,
+        1162
+      ],
+      "sourceBottom": 1157
+    },
+    "move-left/01.png": {
+      "cellHeightRatio": 0.91167513,
+      "sourceSheetHeight": 985,
+      "framePixelSize": [
+        418,
+        898
+      ],
+      "sourceSheetWidth": 1597,
+      "sourceBBox": [
+        63,
+        54,
+        481,
+        952
+      ],
+      "sourceBottom": 947
+    },
+    "move-left/02.png": {
+      "cellHeightRatio": 0.8964467,
+      "sourceSheetHeight": 985,
+      "framePixelSize": [
+        296,
+        883
+      ],
+      "sourceSheetWidth": 1597,
+      "sourceBBox": [
+        641,
+        69,
+        937,
+        952
+      ],
+      "sourceBottom": 947
+    },
+    "move-left/03.png": {
+      "cellHeightRatio": 0.91167513,
+      "sourceSheetHeight": 985,
+      "framePixelSize": [
+        418,
+        898
+      ],
+      "sourceSheetWidth": 1597,
+      "sourceBBox": [
+        63,
+        54,
+        481,
+        952
+      ],
+      "sourceBottom": 947
+    },
+    "move-right/01.png": {
+      "cellHeightRatio": 0.93699187,
+      "sourceSheetHeight": 984,
+      "framePixelSize": [
+        436,
+        922
+      ],
+      "sourceSheetWidth": 1598,
+      "sourceBBox": [
+        80,
+        30,
+        516,
+        952
+      ],
+      "sourceBottom": 947
+    },
+    "move-right/02.png": {
+      "cellHeightRatio": 0.93699187,
+      "sourceSheetHeight": 984,
+      "framePixelSize": [
+        341,
+        922
+      ],
+      "sourceSheetWidth": 1598,
+      "sourceBBox": [
+        636,
+        30,
+        977,
+        952
+      ],
+      "sourceBottom": 947
+    },
+    "move-right/03.png": {
+      "cellHeightRatio": 0.94207317,
+      "sourceSheetHeight": 984,
+      "framePixelSize": [
+        393,
+        927
+      ],
+      "sourceSheetWidth": 1598,
+      "sourceBBox": [
+        1150,
+        30,
+        1543,
+        957
+      ],
+      "sourceBottom": 952
+    },
+    "victory/01.png": {
+      "cellHeightRatio": 0.8870614,
+      "sourceSheetHeight": 912,
+      "framePixelSize": [
+        356,
+        809
+      ],
+      "sourceSheetWidth": 1725,
+      "sourceBBox": [
+        105,
+        84,
+        461,
+        893
+      ],
+      "sourceBottom": 888
+    },
+    "victory/02.png": {
+      "cellHeightRatio": 0.95175439,
+      "sourceSheetHeight": 912,
+      "framePixelSize": [
+        349,
+        868
+      ],
+      "sourceSheetWidth": 1725,
+      "sourceBBox": [
+        689,
+        25,
+        1038,
+        893
+      ],
+      "sourceBottom": 888
+    },
+    "victory/03.png": {
+      "cellHeightRatio": 0.92872807,
+      "sourceSheetHeight": 912,
+      "framePixelSize": [
+        405,
+        847
+      ],
+      "sourceSheetWidth": 1725,
+      "sourceBBox": [
+        1216,
+        46,
+        1621,
+        893
+      ],
+      "sourceBottom": 888
+    }
+  }
+}

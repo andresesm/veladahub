@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "trainer",
+      "action": "trainer-blink",
+      "run": "trainer-v2",
+      "state": "trainer-blink",
+      "source_file": "trainer-blink.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        97,
+        22,
+        475,
+        961
+      ],
+      "output_size": [
+        378,
+        939
+      ],
+      "source_center_x": 285.5,
+      "source_bottom": 956,
+      "main_component_area": 217251,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "trainer",
+      "action": "trainer-blink",
+      "run": "trainer-v2",
+      "state": "trainer-blink",
+      "source_file": "trainer-blink.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        615,
+        22,
+        991,
+        962
+      ],
+      "output_size": [
+        376,
+        940
+      ],
+      "source_center_x": 802.5,
+      "source_bottom": 957,
+      "main_component_area": 216886,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "trainer",
+      "action": "trainer-blink",
+      "run": "trainer-v2",
+      "state": "trainer-blink",
+      "source_file": "trainer-blink.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1130,
+        22,
+        1508,
+        961
+      ],
+      "output_size": [
+        378,
+        939
+      ],
+      "source_center_x": 1318.5,
+      "source_bottom": 956,
+      "main_component_area": 217195,
+      "resized": false
+    }
+  ]
+}

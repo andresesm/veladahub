@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "ibai4",
+      "action": "charge",
+      "run": "ibai4-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1596,
+        985
+      ],
+      "source_bbox": [
+        48,
+        29,
+        498,
+        969
+      ],
+      "output_size": [
+        450,
+        940
+      ],
+      "source_center_x": 272.5,
+      "source_bottom": 964,
+      "main_component_area": 166677,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "ibai4",
+      "action": "charge",
+      "run": "ibai4-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1596,
+        985
+      ],
+      "source_bbox": [
+        598,
+        115,
+        1036,
+        958
+      ],
+      "output_size": [
+        438,
+        843
+      ],
+      "source_center_x": 816.5,
+      "source_bottom": 953,
+      "main_component_area": 157184,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "ibai4",
+      "action": "charge",
+      "run": "ibai4-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1596,
+        985
+      ],
+      "source_bbox": [
+        1098,
+        23,
+        1553,
+        958
+      ],
+      "output_size": [
+        455,
+        935
+      ],
+      "source_center_x": 1325.0,
+      "source_bottom": 953,
+      "main_component_area": 164436,
+      "resized": false
+    }
+  ]
+}

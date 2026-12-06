@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "main-male",
+  "sprites": {
+    "attackHeavy": [
+      "attack-heavy/01.png",
+      "attack-heavy/02.png"
+    ],
+    "attackLight": [
+      "attack-light/01.png",
+      "attack-light/02.png",
+      "attack-light/03.png",
+      "attack-light/04.png"
+    ],
+    "beltVictoryRaise": [
+      "belt-victory-raise/01.png",
+      "belt-victory-raise/02.png",
+      "belt-victory-raise/03.png",
+      "belt-victory-raise/04.png"
+    ],
+    "block": [
+      "block/01.png",
+      "block/02.png",
+      "block/03.png",
+      "block/04.png"
+    ],
+    "blockHit": [
+      "block-hit/01.png",
+      "block-hit/02.png",
+      "block-hit/03.png",
+      "block-hit/04.png",
+      "block-hit/05.png"
+    ],
+    "dodgeLeft": [
+      "dodge-left/01.png",
+      "dodge-left/02.png",
+      "dodge-left/03.png"
+    ],
+    "dodgeRight": [
+      "dodge-right/01.png",
+      "dodge-right/02.png",
+      "dodge-right/03.png"
+    ],
+    "hit": [
+      "hit/01.png",
+      "hit/02.png",
+      "hit/03.png",
+      "hit/04.png",
+      "hit/05.png"
+    ],
+    "idle": [
+      "idle/01.png",
+      "idle/02.png",
+      "idle/03.png",
+      "idle/04.png",
+      "idle/05.png",
+      "idle/06.png",
+      "idle/07.png"
+    ],
+    "lose": [
+      "lose/01.png",
+      "lose/02.png",
+      "lose/03.png"
+    ],
+    "moveLeft": [
+      "move-left/01.png",
+      "move-left/02.png",
+      "move-left/03.png"
+    ],
+    "moveRight": [
+      "move-right/01.png",
+      "move-right/02.png",
+      "move-right/03.png"
+    ],
+    "victory": [
+      "victory/01.png",
+      "victory/02.png",
+      "victory/03.png"
+    ],
+    "frontIdle": {
+      "directory": "../../main-male/front-idle",
+      "discoverFrames": true,
+      "start": 1,
+      "pad": 2,
+      "extension": ".png",
+      "maxFrames": 3
+    },
+    "beltShoulder01": [
+      "belt-shoulder/01/01.png",
+      "belt-shoulder/01/02.png",
+      "belt-shoulder/01/03.png",
+      "belt-shoulder/01/04.png"
+    ],
+    "beltShoulder02": [
+      "belt-shoulder/02/01.png",
+      "belt-shoulder/02/02.png",
+      "belt-shoulder/02/03.png",
+      "belt-shoulder/02/04.png"
+    ]
+  },
+  "animationModes": {
+    "idle": "loop",
+    "moveLeft": "loop",
+    "moveRight": "loop",
+    "attackLight": "random",
+    "attackHeavy": "random",
+    "block": "sequence",
+    "blockHit": "random",
+    "dodgeLeft": "sequence",
+    "dodgeRight": "sequence",
+    "hit": "random",
+    "lose": "sequence",
+    "victory": "sequence",
+    "beltVictoryRaise": "sequence",
+    "frontIdle": "loop",
+    "beltShoulder01": "sequence",
+    "beltShoulder02": "sequence"
+  },
+  "statisticsChampionAnimations": [
+    "beltVictoryRaise",
+    "beltShoulder01",
+    "beltShoulder02"
+  ]
+}

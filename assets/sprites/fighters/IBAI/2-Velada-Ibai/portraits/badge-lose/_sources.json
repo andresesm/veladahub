@@ -1,0 +1,34 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "ibai2",
+      "action": "portraits/badge-lose",
+      "run": "portraits\\ibai2-v2",
+      "state": "badge-lose",
+      "source_file": "badge-lose.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1254,
+        1254
+      ],
+      "source_bbox": [
+        28,
+        68,
+        1236,
+        1199
+      ],
+      "output_size": [
+        1208,
+        1131
+      ],
+      "source_center_x": 631.5,
+      "source_bottom": 1194,
+      "main_component_area": 892286,
+      "resized": false
+    }
+  ]
+}

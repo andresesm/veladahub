@@ -1,0 +1,362 @@
+/* v1.2 gameplay: tutorial, unlocks, credits and desktop fullscreen notice */
+.startup-fullscreen-stage{
+  display:grid;
+  justify-items:center;
+  align-content:center;
+  gap:24px;
+  padding:28px;
+  text-align:center;
+}
+.startup-fullscreen-title{
+  max-width:760px;
+  color:#f5f2ff;
+  font-family:'PressStart2P',monospace;
+  font-size:clamp(.58rem,1.25vw,.88rem);
+  line-height:1.85;
+  text-shadow:3px 3px 0 rgba(0,0,0,.74);
+}
+.startup-fullscreen-image{
+  width:min(360px,58vw);
+  max-height:38vh;
+  object-fit:contain;
+  image-rendering:pixelated;
+}
+
+.retro-menu-btn.is-locked,
+.retro-menu-btn[aria-disabled='true']{
+  border-color:#656872 !important;
+  color:#c8cad0 !important;
+  background:linear-gradient(180deg,#6d7078 0%,#555860 49%,#45484f 50%,#373940 100%) !important;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.08),4px 4px 0 rgba(0,0,0,.58) !important;
+  filter:grayscale(.35) saturate(.35) !important;
+  cursor:not-allowed !important;
+}
+
+.quickplay-slot.fighter-locked{
+  cursor:not-allowed;
+  border-color:#5f6068;
+  background:rgba(20,20,24,.72);
+}
+.quickplay-slot.fighter-locked .quickplay-slot-portrait{
+  filter:brightness(0);
+  opacity:1;
+}
+.quickplay-slot.fighter-locked::after{
+  content:'BLOQUEADO';
+  position:absolute;
+  left:4px;
+  right:4px;
+  bottom:5px;
+  z-index:3;
+  padding:5px 3px 4px;
+  border:1px solid rgba(225,225,230,.25);
+  background:rgba(8,8,11,.78);
+  color:#c7c8ce;
+  font-family:'PressStart2P',monospace;
+  font-size:clamp(.22rem,.42vw,.31rem);
+  line-height:1.3;
+  text-align:center;
+}
+.quickplay-slot.fighter-locked.selected{border-color:#5f6068}
+.quickplay-start-btn.is-locked{filter:grayscale(1) brightness(.72)}
+
+.info-credits-btn{
+  position:absolute;
+  top:16px;
+  right:18px;
+  z-index:4;
+  min-height:34px;
+  padding:8px 11px;
+  border:2px solid rgba(231,221,245,.58);
+  background:rgba(29,17,43,.72);
+  color:#e8e1ef;
+  box-shadow:3px 3px 0 rgba(0,0,0,.52);
+  font-family:'PressStart2P',monospace;
+  font-size:clamp(.34rem,.58vw,.46rem);
+  cursor:pointer;
+}
+.info-credits-btn:hover,
+.info-credits-btn:focus-visible{filter:brightness(1.14);outline:none}
+
+.credits-sequence{
+  position:absolute;
+  inset:0;
+  z-index:24;
+  overflow:hidden;
+  background:#030407;
+  font-family:'PressStart2P',monospace;
+}
+.credits-sequence.hidden{display:none}
+.credits-menu-background{
+  position:absolute;
+  inset:0;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-size:cover;
+  opacity:.60;
+  filter:saturate(.82) brightness(.64);
+}
+.credits-sequence::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:rgba(3,4,7,.28);
+}
+.credits-video{
+  position:absolute;
+  inset:0;
+  z-index:4;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  background:#000;
+}
+.credits-roll{
+  position:absolute;
+  inset:0;
+  z-index:3;
+  overflow:hidden;
+}
+.credits-roll[hidden],.credits-video[hidden]{display:none}
+.credits-close-btn{
+  position:absolute;
+  top:14px;
+  right:14px;
+  z-index:7;
+  padding:7px 9px;
+  border:1px solid rgba(235,235,239,.50);
+  background:rgba(12,12,17,.54);
+  color:#dddde2;
+  font-family:'PressStart2P',monospace;
+  font-size:clamp(.28rem,.48vw,.38rem);
+  cursor:pointer;
+  opacity:.78;
+}
+.credits-close-btn:hover,.credits-close-btn:focus-visible{opacity:1;outline:none}
+.credits-roll-content{
+  position:absolute;
+  top:0;
+  left:50%;
+  width:min(760px,84%);
+  transform:translate(-50%,100vh);
+  will-change:transform;
+  color:#f7f6fb;
+  text-align:center;
+  font-family:'PressStart2P',monospace;
+  font-size:clamp(.42rem,.74vw,.60rem);
+  line-height:2.05;
+  text-shadow:3px 3px 0 rgba(0,0,0,.78);
+}
+.credits-section{
+  margin:0 0 92px;
+}
+.credits-section h2{
+  margin:0 0 28px;
+  color:#ffe29a;
+  font-size:clamp(.58rem,1.08vw,.82rem);
+  line-height:1.6;
+  letter-spacing:.04em;
+}
+.credits-section > div{margin:0 0 12px}
+.credits-dedication{
+  display:grid;
+  gap:70px;
+}
+.credits-dedication p{
+  margin:0;
+  line-height:2.2;
+}
+
+.tutorial-ui{
+  position:absolute;
+  inset:0;
+  z-index:11;
+  pointer-events:none;
+  font-family:'PressStart2P',monospace;
+}
+.tutorial-ui.hidden{display:none}
+.tutorial-speech{
+  position:absolute;
+  top:24%;
+  right:4.5%;
+  width:min(390px,39%);
+  padding:14px 15px 15px;
+  border:3px solid rgba(239,238,246,.86);
+  background:rgba(15,18,28,.93);
+  box-shadow:inset 0 0 0 2px rgba(98,119,162,.55),5px 5px 0 rgba(0,0,0,.50);
+  color:#f6f4ff;
+  font-size:clamp(.40rem,.72vw,.58rem);
+  line-height:1.75;
+}
+.tutorial-speech::before{
+  content:'';
+  position:absolute;
+  left:-14px;
+  top:50%;
+  width:22px;
+  height:22px;
+  transform:translateY(-50%) rotate(45deg);
+  border-left:3px solid rgba(239,238,246,.86);
+  border-bottom:3px solid rgba(239,238,246,.86);
+  background:#111521;
+}
+.tutorial-speech strong{
+  display:block;
+  margin-bottom:10px;
+  color:#ffe18c;
+  font-size:clamp(.42rem,.75vw,.60rem);
+}
+.tutorial-speech span{display:block}
+.tutorial-progress{
+  position:absolute;
+  left:3.2%;
+  bottom:5%;
+  display:grid;
+  gap:6px;
+  min-width:min(330px,42%);
+  padding:10px 12px;
+  border:2px solid rgba(209,225,255,.48);
+  background:rgba(8,13,24,.78);
+  box-shadow:4px 4px 0 rgba(0,0,0,.44);
+  color:#d9ecff;
+  font-size:clamp(.34rem,.62vw,.49rem);
+  line-height:1.55;
+}
+.tutorial-progress-line{white-space:nowrap}
+
+.medals-slot.selected{
+  border-color:#ffe354;
+  box-shadow:
+    inset 0 0 0 2px #ef8f2c,
+    0 0 0 3px rgba(255,245,115,.30),
+    4px 4px 0 rgba(0,0,0,.55);
+}
+
+/* FIN DE ROUND lives directly below the combat-stat strip area. */
+.overlay.round-summary-mode{
+  display:block;
+  padding:0;
+}
+.overlay.round-summary-mode .overlay-panel{
+  position:absolute;
+  top:clamp(158px,30%,205px);
+  left:50%;
+  transform:translateX(-50%);
+}
+
+@media (pointer:coarse), (max-width:760px){
+  .startup-fullscreen-stage{gap:14px;padding:16px}
+  .startup-fullscreen-title{font-size:clamp(.36rem,1.35vh,.52rem);line-height:1.65}
+  .startup-fullscreen-image{width:min(240px,48vw);max-height:32vh}
+  .tutorial-speech{
+    top:16%;
+    right:3%;
+    width:44%;
+    padding:9px 10px;
+    border-width:2px;
+    font-size:clamp(.28rem,1.05vh,.42rem);
+    line-height:1.55;
+  }
+  .tutorial-speech::before{left:-10px;width:15px;height:15px;border-width:2px}
+  .tutorial-progress{
+    left:2.5%;
+    bottom:4%;
+    min-width:38%;
+    padding:7px 8px;
+    font-size:clamp(.24rem,.92vh,.36rem);
+  }
+  .credits-roll-content{width:82%;font-size:clamp(.30rem,1.00vh,.43rem);line-height:1.85}
+  .credits-section{margin-bottom:62px}
+  .credits-dedication{gap:44px}
+  .overlay.round-summary-mode .overlay-panel{top:clamp(118px,31%,156px)}
+}
+
+/* Tutorial conversation + post-practice decision controls. */
+.tutorial-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:12px;
+  pointer-events:auto;
+}
+.tutorial-actions .retro-menu-btn{
+  flex:1 1 150px;
+  min-width:0;
+  min-height:38px;
+  padding:8px 10px;
+  font-size:clamp(.32rem,.56vw,.44rem);
+}
+.tutorial-actions .retro-menu-btn[hidden]{display:none}
+
+@media (pointer:coarse), (max-width:760px){
+  .tutorial-actions{gap:5px;margin-top:8px}
+  .tutorial-actions .retro-menu-btn{
+    flex-basis:120px;
+    min-height:30px;
+    padding:6px 7px;
+    font-size:clamp(.23rem,.85vh,.33rem);
+  }
+}
+
+/* Locked fighters never reveal their real identity. Their cards and animated
+   previews use Faceless as a pure black silhouette plus a white question mark. */
+.quickplay-slot.fighter-locked .quickplay-slot-portrait,
+.medals-slot.fighter-locked .medals-slot-portrait,
+.quickplay-preview-sprite.fighter-silhouette,
+.medals-preview-sprite.fighter-silhouette{
+  filter:brightness(0) !important;
+  opacity:1 !important;
+}
+.fighter-lock-question{
+  position:absolute;
+  z-index:4;
+  left:50%;
+  top:43%;
+  transform:translate(-50%,-50%);
+  color:#fff;
+  font-family:'PressStart2P',monospace;
+  font-size:clamp(1rem,2.3vw,1.65rem);
+  line-height:1;
+  text-shadow:3px 3px 0 rgba(0,0,0,.85);
+  pointer-events:none;
+}
+.quickplay-preview-panel.identity-locked .quickplay-preview-stage,
+.medals-preview-panel.identity-locked .quickplay-preview-stage{
+  position:relative;
+}
+.quickplay-preview-panel.identity-locked .quickplay-preview-stage::after,
+.medals-preview-panel.identity-locked .quickplay-preview-stage::after{
+  content:'?';
+  position:absolute;
+  z-index:5;
+  left:50%;
+  top:40%;
+  transform:translate(-50%,-50%);
+  color:#fff;
+  font-family:'PressStart2P',monospace;
+  font-size:clamp(2rem,5vw,4rem);
+  line-height:1;
+  text-shadow:5px 5px 0 rgba(0,0,0,.82);
+  pointer-events:none;
+}
+.quickplay-preview-panel.identity-locked .quickplay-difficulty,
+.medals-preview-panel.identity-locked .quickplay-difficulty{
+  opacity:0;
+}
+
+/* Standard Partida Rapida results sit clearly above screen center. */
+.overlay.result-mode.quickplay-result-mode .overlay-panel{
+  transform:translateY(-20vh);
+}
+
+.startup-fullscreen-stage .startup-ok-btn{
+  margin-top:2px;
+}
+
+@media (max-width:760px){
+  .overlay.result-mode.quickplay-result-mode .overlay-panel{
+    transform:translateY(-14vh);
+  }
+}

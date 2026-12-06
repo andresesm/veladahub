@@ -1,0 +1,82 @@
+{
+  "source": "Inicio_fin_PunchHub_V2.docx",
+  "sha256": "3fc3d530a2e12e2c20ca5fb706bef8e841780c959e201f72e91670027a29c0df",
+  "section": "INICIO DE JUEGO",
+  "rows": [
+    {
+      "row": 1,
+      "male": "31a3681b3fc87463f3a66d528eab9bd4565f055b01570da52094a0ff05fb907c",
+      "female": "31a3681b3fc87463f3a66d528eab9bd4565f055b01570da52094a0ff05fb907c"
+    },
+    {
+      "row": 2,
+      "male": "72eea914f876489a7d544885eb70335384baa34e5f02aef1017e6ce63bdfb94a",
+      "female": "72eea914f876489a7d544885eb70335384baa34e5f02aef1017e6ce63bdfb94a"
+    },
+    {
+      "row": 3,
+      "male": "84f348304e762a0bdfecdb0d5e6e00ffa408ad5b46539cb2e3523bdf25e111e4",
+      "female": "84f348304e762a0bdfecdb0d5e6e00ffa408ad5b46539cb2e3523bdf25e111e4"
+    },
+    {
+      "row": 4,
+      "male": "29b41e833fcb1e40b70e28da4090537bcf83f82a2521929b70b81c5ca42d97fa",
+      "female": "29b41e833fcb1e40b70e28da4090537bcf83f82a2521929b70b81c5ca42d97fa"
+    },
+    {
+      "row": 5,
+      "male": "7bf6cf4f774896930b14489478b6095f4fc9af1ce03290511211b7951f8c408b",
+      "female": "7bf6cf4f774896930b14489478b6095f4fc9af1ce03290511211b7951f8c408b"
+    },
+    {
+      "row": 6,
+      "male": "e5fe2683eecb786c37c11bc407224a63f8324c818bf20f784a3a9485f355298f",
+      "female": "e5fe2683eecb786c37c11bc407224a63f8324c818bf20f784a3a9485f355298f"
+    },
+    {
+      "row": 7,
+      "male": "758844a334eca2c98c0c1df7ff8bef9ce845b69e6ffc3e2889a210e3cf18ded3",
+      "female": "6af29f1fd21a5819eadfad28821fd793bc421da2c5a3efa21dd19cdf9e717e62"
+    },
+    {
+      "row": 8,
+      "male": "036f8040aea1130cb0f577f0a375868b47d2bbd807c05064acc38e9558577d9b",
+      "female": "036f8040aea1130cb0f577f0a375868b47d2bbd807c05064acc38e9558577d9b"
+    },
+    {
+      "row": 9,
+      "male": "b588de74ca7aa2ffe5644fc569db8dc97dae5a275c492265028efd814ed843be",
+      "female": "b588de74ca7aa2ffe5644fc569db8dc97dae5a275c492265028efd814ed843be"
+    },
+    {
+      "row": 10,
+      "male": "5b6bde2724f3ff92476bee43a9c9f6cb23f53e701b815accba4dacef740320fa",
+      "female": "1c21ae3779bf89257444294cc64a0f1946c6d4007dbcaafd8478057df476d927"
+    },
+    {
+      "row": 11,
+      "male": "0ae8cdaf22e62b5184062bfe19ad8685414f061c683d47548e4a186f315598f8",
+      "female": "0ae8cdaf22e62b5184062bfe19ad8685414f061c683d47548e4a186f315598f8"
+    },
+    {
+      "row": 12,
+      "male": "75decb3c0229018c18c8b678e67fcd6e1cc4506b9bbb29d1d40bc2827e55a1a8",
+      "female": "4a1300124428b5c79d3c66bc1b76b45a71e17d40bff3454fe143fa4432eb7f34"
+    },
+    {
+      "row": 13,
+      "male": "ded2d4fc324bb2887dc7653d2f02e228295e6661179bd73af4f2d90e8b8f9400",
+      "female": "ded2d4fc324bb2887dc7653d2f02e228295e6661179bd73af4f2d90e8b8f9400"
+    },
+    {
+      "row": 14,
+      "male": "266fe07844c3147219d03c95713c46237f993295b328ef4806cc4f17a5994618",
+      "female": "266fe07844c3147219d03c95713c46237f993295b328ef4806cc4f17a5994618"
+    },
+    {
+      "row": 15,
+      "male": "985406de7b8f87f4b2f0eb62cb092d67d6f7db74d2f218de1236b96990843505",
+      "female": "985406de7b8f87f4b2f0eb62cb092d67d6f7db74d2f218de1236b96990843505"
+    }
+  ]
+}

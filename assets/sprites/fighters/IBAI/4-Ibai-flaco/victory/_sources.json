@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "ibai4",
+      "action": "victory",
+      "run": "ibai4-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        94,
+        52,
+        465,
+        966
+      ],
+      "output_size": [
+        371,
+        914
+      ],
+      "source_center_x": 279.0,
+      "source_bottom": 961,
+      "main_component_area": 137650,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "ibai4",
+      "action": "victory",
+      "run": "ibai4-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        586,
+        102,
+        1024,
+        972
+      ],
+      "output_size": [
+        438,
+        870
+      ],
+      "source_center_x": 804.5,
+      "source_bottom": 967,
+      "main_component_area": 153664,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "ibai4",
+      "action": "victory",
+      "run": "ibai4-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1130,
+        12,
+        1527,
+        966
+      ],
+      "output_size": [
+        397,
+        954
+      ],
+      "source_center_x": 1328.0,
+      "source_bottom": 961,
+      "main_component_area": 147453,
+      "resized": false
+    }
+  ]
+}

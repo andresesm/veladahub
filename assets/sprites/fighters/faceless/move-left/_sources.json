@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "faceless",
+      "action": "move-left",
+      "run": "faceless-v1",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        25,
+        74,
+        518,
+        944
+      ],
+      "output_size": [
+        493,
+        870
+      ],
+      "source_center_x": 271.0,
+      "source_bottom": 939,
+      "main_component_area": 188227,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "faceless",
+      "action": "move-left",
+      "run": "faceless-v1",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        583,
+        74,
+        988,
+        944
+      ],
+      "output_size": [
+        405,
+        870
+      ],
+      "source_center_x": 785.0,
+      "source_bottom": 939,
+      "main_component_area": 173585,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "faceless",
+      "action": "move-left",
+      "run": "faceless-v1",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1073,
+        74,
+        1572,
+        944
+      ],
+      "output_size": [
+        499,
+        870
+      ],
+      "source_center_x": 1322.0,
+      "source_bottom": 939,
+      "main_component_area": 188413,
+      "resized": false
+    }
+  ]
+}

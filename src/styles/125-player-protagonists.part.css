@@ -1,0 +1,10 @@
+/* Phase 3-4: selected protagonist in Statistics. The 88% base height leaves
+   enough vertical room for belt poses whose original PNGs are taller than idle. */
+.statistics-player-sprite.is-main-protagonist{
+  height:min(88%,310px);
+  max-height:88%;
+  transform-origin:center bottom;
+}
+.statistics-player-sprite.is-main-protagonist.is-champion{
+  filter:drop-shadow(5px 7px 0 rgba(0,0,0,.38)) drop-shadow(0 0 10px rgba(242,207,98,.10));
+}

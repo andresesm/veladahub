@@ -1,0 +1,63 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "ishowspeed",
+      "action": "corner-sit",
+      "run": "ishowspeed-v1",
+      "state": "corner-sit",
+      "source_file": "corner-sit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        17,
+        79,
+        641,
+        1111
+      ],
+      "output_size": [
+        624,
+        1032
+      ],
+      "source_center_x": 328.5,
+      "source_bottom": 1106,
+      "main_component_area": 370493,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "ishowspeed",
+      "action": "corner-sit",
+      "run": "ishowspeed-v1",
+      "state": "corner-sit",
+      "source_file": "corner-sit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        664,
+        95,
+        1285,
+        1111
+      ],
+      "output_size": [
+        621,
+        1016
+      ],
+      "source_center_x": 974.0,
+      "source_bottom": 1106,
+      "main_component_area": 370630,
+      "resized": false
+    }
+  ]
+}

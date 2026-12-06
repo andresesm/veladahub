@@ -1,0 +1,121 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "trainer",
+      "action": "idle.png",
+      "run": "trainer-v2",
+      "state": "idle.png",
+      "source_file": "idle.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1849,
+        851
+      ],
+      "source_bbox": [
+        57,
+        33,
+        406,
+        811
+      ],
+      "output_size": [
+        349,
+        778
+      ],
+      "source_center_x": 231.0,
+      "source_bottom": 806,
+      "main_component_area": 139631,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "trainer",
+      "action": "idle.png",
+      "run": "trainer-v2",
+      "state": "idle.png",
+      "source_file": "idle.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1849,
+        851
+      ],
+      "source_bbox": [
+        519,
+        33,
+        869,
+        811
+      ],
+      "output_size": [
+        350,
+        778
+      ],
+      "source_center_x": 693.5,
+      "source_bottom": 806,
+      "main_component_area": 141325,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "trainer",
+      "action": "idle.png",
+      "run": "trainer-v2",
+      "state": "idle.png",
+      "source_file": "idle.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1849,
+        851
+      ],
+      "source_bbox": [
+        980,
+        34,
+        1330,
+        811
+      ],
+      "output_size": [
+        350,
+        777
+      ],
+      "source_center_x": 1154.5,
+      "source_bottom": 806,
+      "main_component_area": 140032,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "trainer",
+      "action": "idle.png",
+      "run": "trainer-v2",
+      "state": "idle.png",
+      "source_file": "idle.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        1849,
+        851
+      ],
+      "source_bbox": [
+        1443,
+        33,
+        1791,
+        811
+      ],
+      "output_size": [
+        348,
+        778
+      ],
+      "source_center_x": 1616.5,
+      "source_bottom": 806,
+      "main_component_area": 139493,
+      "resized": false
+    }
+  ]
+}

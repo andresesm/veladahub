@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "trainer",
+      "action": "charge.png",
+      "run": "trainer-v2",
+      "state": "charge.png",
+      "source_file": "charge.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        45,
+        52,
+        498,
+        920
+      ],
+      "output_size": [
+        453,
+        868
+      ],
+      "source_center_x": 271.0,
+      "source_bottom": 915,
+      "main_component_area": 198196,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "trainer",
+      "action": "charge.png",
+      "run": "trainer-v2",
+      "state": "charge.png",
+      "source_file": "charge.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        554,
+        94,
+        1045,
+        918
+      ],
+      "output_size": [
+        491,
+        824
+      ],
+      "source_center_x": 799.0,
+      "source_bottom": 913,
+      "main_component_area": 184123,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "trainer",
+      "action": "charge.png",
+      "run": "trainer-v2",
+      "state": "charge.png",
+      "source_file": "charge.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1093,
+        53,
+        1561,
+        925
+      ],
+      "output_size": [
+        468,
+        872
+      ],
+      "source_center_x": 1326.5,
+      "source_bottom": 920,
+      "main_component_area": 180375,
+      "resized": false
+    }
+  ]
+}

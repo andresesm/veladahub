@@ -1,0 +1,150 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "jagger",
+      "action": "hit",
+      "run": "jagger-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        26,
+        81,
+        408,
+        715
+      ],
+      "output_size": [
+        382,
+        634
+      ],
+      "source_center_x": 216.5,
+      "source_bottom": 710,
+      "main_component_area": 104522,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "jagger",
+      "action": "hit",
+      "run": "jagger-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        430,
+        132,
+        781,
+        715
+      ],
+      "output_size": [
+        351,
+        583
+      ],
+      "source_center_x": 605.0,
+      "source_bottom": 710,
+      "main_component_area": 93464,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "jagger",
+      "action": "hit",
+      "run": "jagger-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        821,
+        81,
+        1208,
+        715
+      ],
+      "output_size": [
+        387,
+        634
+      ],
+      "source_center_x": 1014.0,
+      "source_bottom": 710,
+      "main_component_area": 106724,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "jagger",
+      "action": "hit",
+      "run": "jagger-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        1223,
+        132,
+        1554,
+        716
+      ],
+      "output_size": [
+        331,
+        584
+      ],
+      "source_center_x": 1388.0,
+      "source_bottom": 711,
+      "main_component_area": 90112,
+      "resized": false
+    },
+    {
+      "file": "05.png",
+      "character": "jagger",
+      "action": "hit",
+      "run": "jagger-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 5,
+      "sheet_size": [
+        2064,
+        762
+      ],
+      "source_bbox": [
+        1591,
+        116,
+        2036,
+        716
+      ],
+      "output_size": [
+        445,
+        600
+      ],
+      "source_center_x": 1813.0,
+      "source_bottom": 711,
+      "main_component_area": 107511,
+      "resized": false
+    }
+  ]
+}

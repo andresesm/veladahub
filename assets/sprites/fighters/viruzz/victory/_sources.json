@@ -1,0 +1,179 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "viruzz",
+      "action": "victory",
+      "run": "viruzz-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1597,
+        985
+      ],
+      "source_bbox": [
+        46,
+        117,
+        508,
+        977
+      ],
+      "output_size": [
+        462,
+        860
+      ],
+      "source_center_x": 276.5,
+      "source_bottom": 972,
+      "main_component_area": 172495,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "viruzz",
+      "action": "victory",
+      "run": "viruzz-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1597,
+        985
+      ],
+      "source_bbox": [
+        566,
+        117,
+        1030,
+        966
+      ],
+      "output_size": [
+        464,
+        849
+      ],
+      "source_center_x": 797.5,
+      "source_bottom": 961,
+      "main_component_area": 186375,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "viruzz",
+      "action": "victory",
+      "run": "viruzz-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1597,
+        985
+      ],
+      "source_bbox": [
+        1088,
+        6,
+        1556,
+        966
+      ],
+      "output_size": [
+        468,
+        960
+      ],
+      "source_center_x": 1321.5,
+      "source_bottom": 961,
+      "main_component_area": 193055,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "viruzz",
+      "action": "victory",
+      "run": "viruzz-v2",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        51,
+        108,
+        495,
+        963
+      ],
+      "output_size": [
+        444,
+        855
+      ],
+      "source_center_x": 272.5,
+      "source_bottom": 958,
+      "main_component_area": 172825,
+      "resized": false
+    },
+    {
+      "file": "05.png",
+      "character": "viruzz",
+      "action": "victory",
+      "run": "viruzz-v2",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        562,
+        119,
+        1025,
+        960
+      ],
+      "output_size": [
+        463,
+        841
+      ],
+      "source_center_x": 793.0,
+      "source_bottom": 955,
+      "main_component_area": 177274,
+      "resized": false
+    },
+    {
+      "file": "06.png",
+      "character": "viruzz",
+      "action": "victory",
+      "run": "viruzz-v2",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1074,
+        16,
+        1534,
+        956
+      ],
+      "output_size": [
+        460,
+        940
+      ],
+      "source_center_x": 1303.5,
+      "source_bottom": 951,
+      "main_component_area": 196567,
+      "resized": false
+    }
+  ]
+}

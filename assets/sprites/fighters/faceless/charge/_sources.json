@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "faceless",
+      "action": "charge",
+      "run": "faceless-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1692,
+        930
+      ],
+      "source_bbox": [
+        35,
+        88,
+        543,
+        899
+      ],
+      "output_size": [
+        508,
+        811
+      ],
+      "source_center_x": 288.5,
+      "source_bottom": 894,
+      "main_component_area": 168406,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "faceless",
+      "action": "charge",
+      "run": "faceless-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1692,
+        930
+      ],
+      "source_bbox": [
+        590,
+        43,
+        1081,
+        898
+      ],
+      "output_size": [
+        491,
+        855
+      ],
+      "source_center_x": 835.0,
+      "source_bottom": 893,
+      "main_component_area": 182875,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "faceless",
+      "action": "charge",
+      "run": "faceless-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1692,
+        930
+      ],
+      "source_bbox": [
+        1139,
+        83,
+        1656,
+        899
+      ],
+      "output_size": [
+        517,
+        816
+      ],
+      "source_center_x": 1397.0,
+      "source_bottom": 894,
+      "main_component_area": 189701,
+      "resized": false
+    }
+  ]
+}

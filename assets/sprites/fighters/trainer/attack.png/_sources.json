@@ -1,0 +1,121 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "trainer",
+      "action": "attack.png",
+      "run": "trainer-v2",
+      "state": "attack.png",
+      "source_file": "attack.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1825,
+        862
+      ],
+      "source_bbox": [
+        24,
+        42,
+        419,
+        816
+      ],
+      "output_size": [
+        395,
+        774
+      ],
+      "source_center_x": 221.0,
+      "source_bottom": 811,
+      "main_component_area": 140872,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "trainer",
+      "action": "attack.png",
+      "run": "trainer-v2",
+      "state": "attack.png",
+      "source_file": "attack.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1825,
+        862
+      ],
+      "source_bbox": [
+        477,
+        42,
+        870,
+        812
+      ],
+      "output_size": [
+        393,
+        770
+      ],
+      "source_center_x": 673.0,
+      "source_bottom": 807,
+      "main_component_area": 138223,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "trainer",
+      "action": "attack.png",
+      "run": "trainer-v2",
+      "state": "attack.png",
+      "source_file": "attack.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1825,
+        862
+      ],
+      "source_bbox": [
+        933,
+        48,
+        1366,
+        811
+      ],
+      "output_size": [
+        433,
+        763
+      ],
+      "source_center_x": 1149.0,
+      "source_bottom": 806,
+      "main_component_area": 150164,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "trainer",
+      "action": "attack.png",
+      "run": "trainer-v2",
+      "state": "attack.png",
+      "source_file": "attack.png.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        1825,
+        862
+      ],
+      "source_bbox": [
+        1409,
+        44,
+        1811,
+        816
+      ],
+      "output_size": [
+        402,
+        772
+      ],
+      "source_center_x": 1609.5,
+      "source_bottom": 811,
+      "main_component_area": 137552,
+      "resized": false
+    }
+  ]
+}

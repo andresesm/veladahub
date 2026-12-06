@@ -1,0 +1,34 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "jagger",
+      "action": "portraits/hud-small",
+      "run": "portraits\\jagger-v2",
+      "state": "hud-small",
+      "source_file": "hud-small.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1254,
+        1254
+      ],
+      "source_bbox": [
+        102,
+        132,
+        1152,
+        1111
+      ],
+      "output_size": [
+        1050,
+        979
+      ],
+      "source_center_x": 626.5,
+      "source_bottom": 1106,
+      "main_component_area": 632403,
+      "resized": false
+    }
+  ]
+}

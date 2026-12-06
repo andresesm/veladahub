@@ -1,0 +1,150 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "westcol",
+      "action": "hit",
+      "run": "westcol-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        2062,
+        763
+      ],
+      "source_bbox": [
+        30,
+        89,
+        421,
+        715
+      ],
+      "output_size": [
+        391,
+        626
+      ],
+      "source_center_x": 225.0,
+      "source_bottom": 710,
+      "main_component_area": 110563,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "westcol",
+      "action": "hit",
+      "run": "westcol-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        2062,
+        763
+      ],
+      "source_bbox": [
+        438,
+        185,
+        770,
+        706
+      ],
+      "output_size": [
+        332,
+        521
+      ],
+      "source_center_x": 603.5,
+      "source_bottom": 701,
+      "main_component_area": 92600,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "westcol",
+      "action": "hit",
+      "run": "westcol-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        2062,
+        763
+      ],
+      "source_bbox": [
+        834,
+        70,
+        1239,
+        715
+      ],
+      "output_size": [
+        405,
+        645
+      ],
+      "source_center_x": 1036.0,
+      "source_bottom": 710,
+      "main_component_area": 111155,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "westcol",
+      "action": "hit",
+      "run": "westcol-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        2062,
+        763
+      ],
+      "source_bbox": [
+        1281,
+        105,
+        1634,
+        711
+      ],
+      "output_size": [
+        353,
+        606
+      ],
+      "source_center_x": 1457.0,
+      "source_bottom": 706,
+      "main_component_area": 102561,
+      "resized": false
+    },
+    {
+      "file": "05.png",
+      "character": "westcol",
+      "action": "hit",
+      "run": "westcol-v1",
+      "state": "hit",
+      "source_file": "hit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 5,
+      "sheet_size": [
+        2062,
+        763
+      ],
+      "source_bbox": [
+        1663,
+        96,
+        2032,
+        706
+      ],
+      "output_size": [
+        369,
+        610
+      ],
+      "source_center_x": 1847.0,
+      "source_bottom": 701,
+      "main_component_area": 105188,
+      "resized": false
+    }
+  ]
+}

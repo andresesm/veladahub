@@ -1,0 +1,121 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "ishowspeed",
+      "action": "attack",
+      "run": "ishowspeed-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        20,
+        38,
+        432,
+        810
+      ],
+      "output_size": [
+        412,
+        772
+      ],
+      "source_center_x": 225.5,
+      "source_bottom": 805,
+      "main_component_area": 138927,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "ishowspeed",
+      "action": "attack",
+      "run": "ishowspeed-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        473,
+        39,
+        882,
+        808
+      ],
+      "output_size": [
+        409,
+        769
+      ],
+      "source_center_x": 677.0,
+      "source_bottom": 803,
+      "main_component_area": 136402,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "ishowspeed",
+      "action": "attack",
+      "run": "ishowspeed-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        931,
+        54,
+        1375,
+        796
+      ],
+      "output_size": [
+        444,
+        742
+      ],
+      "source_center_x": 1152.5,
+      "source_bottom": 791,
+      "main_component_area": 152442,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "ishowspeed",
+      "action": "attack",
+      "run": "ishowspeed-v1",
+      "state": "attack",
+      "source_file": "attack.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        1414,
+        49,
+        1829,
+        811
+      ],
+      "output_size": [
+        415,
+        762
+      ],
+      "source_center_x": 1621.0,
+      "source_bottom": 806,
+      "main_component_area": 144877,
+      "resized": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "trainer",
+      "action": "lose",
+      "run": "trainer-v2",
+      "state": "lose",
+      "source_file": "lose.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1308,
+        1202
+      ],
+      "source_bbox": [
+        103,
+        101,
+        592,
+        1145
+      ],
+      "output_size": [
+        489,
+        1044
+      ],
+      "source_center_x": 347.0,
+      "source_bottom": 1140,
+      "main_component_area": 299824,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "trainer",
+      "action": "lose",
+      "run": "trainer-v2",
+      "state": "lose",
+      "source_file": "lose.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1308,
+        1202
+      ],
+      "source_bbox": [
+        766,
+        202,
+        1192,
+        1146
+      ],
+      "output_size": [
+        426,
+        944
+      ],
+      "source_center_x": 978.5,
+      "source_bottom": 1141,
+      "main_component_area": 256933,
+      "resized": false
+    }
+  ]
+}

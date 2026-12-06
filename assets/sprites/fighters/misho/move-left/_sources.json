@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "misho-amoli",
+      "action": "move-left",
+      "run": "misho-amoli-v1",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1709,
+        920
+      ],
+      "source_bbox": [
+        31,
+        37,
+        503,
+        850
+      ],
+      "output_size": [
+        472,
+        813
+      ],
+      "source_center_x": 266.5,
+      "source_bottom": 845,
+      "main_component_area": 175018,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "misho-amoli",
+      "action": "move-left",
+      "run": "misho-amoli-v1",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1709,
+        920
+      ],
+      "source_bbox": [
+        655,
+        39,
+        1042,
+        879
+      ],
+      "output_size": [
+        387,
+        840
+      ],
+      "source_center_x": 848.0,
+      "source_bottom": 874,
+      "main_component_area": 155040,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "misho-amoli",
+      "action": "move-left",
+      "run": "misho-amoli-v1",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1709,
+        920
+      ],
+      "source_bbox": [
+        1181,
+        37,
+        1667,
+        875
+      ],
+      "output_size": [
+        486,
+        838
+      ],
+      "source_center_x": 1423.5,
+      "source_bottom": 870,
+      "main_component_area": 175207,
+      "resized": false
+    }
+  ]
+}

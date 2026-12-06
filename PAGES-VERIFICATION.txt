@@ -1,0 +1,30 @@
+VELADAHUB — VERIFICACIÓN DE BORRADOR GITHUB PAGES
+Fecha: 2026-12-05
+Base: veladahub.zip (último archivo entregado por el usuario)
+
+PASS: verificación estática de rutas: 1.022 archivos referenciados distintos, 19 manifests de sprites.
+PASS: no hay colisiones por mayúsculas/minúsculas; se corrigieron 11 referencias de audio.
+PASS: HTML, CSS, scripts y PWA emplean rutas relativas; manifest start_url/scope = ./.
+PASS: tools/verify-project.mjs — 26 módulos, 218 IDs, 212 claves DOM, bundle JS y CSS sincronizados.
+PASS: tools/smoke-runtime.mjs — bootstrap secuencial de los 26 módulos.
+PASS: tools/test-combo.mjs.
+PASS: tools/test-phase34.mjs — 16/16.
+PASS: CSS servido al navegador intacto respecto del ZIP original.
+PASS: los archivos originales de assets se conservan; únicamente se ajustó el manifest femenino.
+PASS: los archivos individuales están por debajo de 100 MiB; el sitio está por debajo de 1 GB.
+
+CAMBIOS: se desactivaron tres cinemáticas opcionales cuyos vídeos no estaban en el ZIP,
+se mantuvo la transición alternativa si no se precarga la cinemática principal,
+se limitaron las búsquedas de front-idle femenino a los cuatro frames reales,
+se actualizó el identificador de caché sin perder los identificadores anteriores,
+se añadió .nojekyll, .gitignore, noindex y documentación de despliegue.
+Se corrigió una referencia DOM legacy a un nodo eliminado y se sincronizaron las
+fuentes parciales CSS con el CSS de runtime existente.
+
+LIMITACIONES: Chromium bloqueó el acceso a la URL HTTP de prueba local y a la URL
+simulada por política del entorno (ERR_BLOCKED_BY_ADMINISTRATOR). No se ha
+verificado una partida real, ni el despliegue en GitHub, ni Safari/iOS/Android.
+El análisis de rutas y los tests de Node son verificaciones estáticas/unitarias,
+no sustituyen la prueba funcional completa. La carga inicial mantiene el diseño
+de precarga original y puede ser pesada. Revisar los derechos de distribución
+antes de publicar. El borrador no se ha publicado en ninguna cuenta.

@@ -1,0 +1,237 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "viruzz",
+      "action": "idle",
+      "run": "viruzz-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        42,
+        46,
+        448,
+        831
+      ],
+      "output_size": [
+        406,
+        785
+      ],
+      "source_center_x": 244.5,
+      "source_bottom": 826,
+      "main_component_area": 141237,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "viruzz",
+      "action": "idle",
+      "run": "viruzz-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        499,
+        28,
+        905,
+        831
+      ],
+      "output_size": [
+        406,
+        803
+      ],
+      "source_center_x": 701.5,
+      "source_bottom": 826,
+      "main_component_area": 145430,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "viruzz",
+      "action": "idle",
+      "run": "viruzz-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        956,
+        55,
+        1362,
+        831
+      ],
+      "output_size": [
+        406,
+        776
+      ],
+      "source_center_x": 1158.5,
+      "source_bottom": 826,
+      "main_component_area": 143276,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "viruzz",
+      "action": "idle",
+      "run": "viruzz-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        1413,
+        45,
+        1818,
+        831
+      ],
+      "output_size": [
+        405,
+        786
+      ],
+      "source_center_x": 1615.0,
+      "source_bottom": 826,
+      "main_component_area": 142455,
+      "resized": false
+    },
+    {
+      "file": "05.png",
+      "character": "viruzz",
+      "action": "idle",
+      "run": "viruzz-v2",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        48,
+        53,
+        458,
+        824
+      ],
+      "output_size": [
+        410,
+        771
+      ],
+      "source_center_x": 252.5,
+      "source_bottom": 819,
+      "main_component_area": 141937,
+      "resized": false
+    },
+    {
+      "file": "06.png",
+      "character": "viruzz",
+      "action": "idle",
+      "run": "viruzz-v2",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        511,
+        51,
+        913,
+        823
+      ],
+      "output_size": [
+        402,
+        772
+      ],
+      "source_center_x": 711.5,
+      "source_bottom": 818,
+      "main_component_area": 141007,
+      "resized": false
+    },
+    {
+      "file": "07.png",
+      "character": "viruzz",
+      "action": "idle",
+      "run": "viruzz-v2",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        967,
+        68,
+        1370,
+        824
+      ],
+      "output_size": [
+        403,
+        756
+      ],
+      "source_center_x": 1168.0,
+      "source_bottom": 819,
+      "main_component_area": 138902,
+      "resized": false
+    },
+    {
+      "file": "08.png",
+      "character": "viruzz",
+      "action": "idle",
+      "run": "viruzz-v2",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        1425,
+        52,
+        1821,
+        824
+      ],
+      "output_size": [
+        396,
+        772
+      ],
+      "source_center_x": 1622.5,
+      "source_bottom": 819,
+      "main_component_area": 140008,
+      "resized": false
+    }
+  ]
+}

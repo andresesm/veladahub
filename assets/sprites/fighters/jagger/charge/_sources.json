@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "jagger",
+      "action": "charge",
+      "run": "jagger-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1654,
+        951
+      ],
+      "source_bbox": [
+        20,
+        98,
+        563,
+        899
+      ],
+      "output_size": [
+        543,
+        801
+      ],
+      "source_center_x": 291.0,
+      "source_bottom": 894,
+      "main_component_area": 188314,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "jagger",
+      "action": "charge",
+      "run": "jagger-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1654,
+        951
+      ],
+      "source_bbox": [
+        593,
+        23,
+        1082,
+        913
+      ],
+      "output_size": [
+        489,
+        890
+      ],
+      "source_center_x": 837.0,
+      "source_bottom": 908,
+      "main_component_area": 195459,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "jagger",
+      "action": "charge",
+      "run": "jagger-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1654,
+        951
+      ],
+      "source_bbox": [
+        1123,
+        42,
+        1587,
+        918
+      ],
+      "output_size": [
+        464,
+        876
+      ],
+      "source_center_x": 1354.5,
+      "source_bottom": 913,
+      "main_component_area": 175551,
+      "resized": false
+    }
+  ]
+}

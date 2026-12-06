@@ -1,0 +1,237 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "carola",
+      "action": "idle",
+      "run": "carola-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        23,
+        17,
+        434,
+        837
+      ],
+      "output_size": [
+        411,
+        820
+      ],
+      "source_center_x": 228.0,
+      "source_bottom": 832,
+      "main_component_area": 158144,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "carola",
+      "action": "idle",
+      "run": "carola-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        484,
+        54,
+        897,
+        837
+      ],
+      "output_size": [
+        413,
+        783
+      ],
+      "source_center_x": 690.0,
+      "source_bottom": 832,
+      "main_component_area": 154507,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "carola",
+      "action": "idle",
+      "run": "carola-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        945,
+        17,
+        1357,
+        837
+      ],
+      "output_size": [
+        412,
+        820
+      ],
+      "source_center_x": 1150.5,
+      "source_bottom": 832,
+      "main_component_area": 160872,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "carola",
+      "action": "idle",
+      "run": "carola-v1",
+      "state": "idle",
+      "source_file": "idle.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        1407,
+        17,
+        1818,
+        837
+      ],
+      "output_size": [
+        411,
+        820
+      ],
+      "source_center_x": 1612.0,
+      "source_bottom": 832,
+      "main_component_area": 157754,
+      "resized": false
+    },
+    {
+      "file": "05.png",
+      "character": "carola",
+      "action": "idle",
+      "run": "carola-v2",
+      "state": "idle",
+      "source_file": "idle.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        23,
+        17,
+        434,
+        837
+      ],
+      "output_size": [
+        411,
+        820
+      ],
+      "source_center_x": 228.0,
+      "source_bottom": 832,
+      "main_component_area": 158047,
+      "resized": false
+    },
+    {
+      "file": "06.png",
+      "character": "carola",
+      "action": "idle",
+      "run": "carola-v2",
+      "state": "idle",
+      "source_file": "idle.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        484,
+        54,
+        897,
+        837
+      ],
+      "output_size": [
+        413,
+        783
+      ],
+      "source_center_x": 690.0,
+      "source_bottom": 832,
+      "main_component_area": 154414,
+      "resized": false
+    },
+    {
+      "file": "07.png",
+      "character": "carola",
+      "action": "idle",
+      "run": "carola-v2",
+      "state": "idle",
+      "source_file": "idle.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        945,
+        17,
+        1357,
+        837
+      ],
+      "output_size": [
+        412,
+        820
+      ],
+      "source_center_x": 1150.5,
+      "source_bottom": 832,
+      "main_component_area": 160793,
+      "resized": false
+    },
+    {
+      "file": "08.png",
+      "character": "carola",
+      "action": "idle",
+      "run": "carola-v2",
+      "state": "idle",
+      "source_file": "idle.png",
+      "source_kind": "processed",
+      "selection_reason": "processed_only",
+      "frame_in_sheet": 4,
+      "sheet_size": [
+        1844,
+        853
+      ],
+      "source_bbox": [
+        1407,
+        17,
+        1818,
+        837
+      ],
+      "output_size": [
+        411,
+        820
+      ],
+      "source_center_x": 1612.0,
+      "source_bottom": 832,
+      "main_component_area": 157591,
+      "resized": false
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "viruzz",
+      "action": "move-left",
+      "run": "viruzz-v1",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        29,
+        45,
+        552,
+        949
+      ],
+      "output_size": [
+        523,
+        904
+      ],
+      "source_center_x": 290.0,
+      "source_bottom": 944,
+      "main_component_area": 200935,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "viruzz",
+      "action": "move-left",
+      "run": "viruzz-v1",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        579,
+        48,
+        977,
+        950
+      ],
+      "output_size": [
+        398,
+        902
+      ],
+      "source_center_x": 777.5,
+      "source_bottom": 945,
+      "main_component_area": 174553,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "viruzz",
+      "action": "move-left",
+      "run": "viruzz-v1",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1036,
+        46,
+        1576,
+        944
+      ],
+      "output_size": [
+        540,
+        898
+      ],
+      "source_center_x": 1305.5,
+      "source_bottom": 939,
+      "main_component_area": 198915,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "viruzz",
+      "action": "move-left",
+      "run": "viruzz-v2",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        27,
+        42,
+        527,
+        940
+      ],
+      "output_size": [
+        500,
+        898
+      ],
+      "source_center_x": 276.5,
+      "source_bottom": 935,
+      "main_component_area": 190078,
+      "resized": false
+    },
+    {
+      "file": "05.png",
+      "character": "viruzz",
+      "action": "move-left",
+      "run": "viruzz-v2",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        593,
+        42,
+        994,
+        940
+      ],
+      "output_size": [
+        401,
+        898
+      ],
+      "source_center_x": 793.0,
+      "source_bottom": 935,
+      "main_component_area": 168405,
+      "resized": false
+    },
+    {
+      "file": "06.png",
+      "character": "viruzz",
+      "action": "move-left",
+      "run": "viruzz-v2",
+      "state": "move-left",
+      "source_file": "move-left.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1060,
+        42,
+        1572,
+        929
+      ],
+      "output_size": [
+        512,
+        887
+      ],
+      "source_center_x": 1315.5,
+      "source_bottom": 924,
+      "main_component_area": 189609,
+      "resized": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "misho-amoli",
+      "action": "corner-sit",
+      "run": "misho-amoli-v1",
+      "state": "corner-sit",
+      "source_file": "corner-sit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        29,
+        159,
+        637,
+        1084
+      ],
+      "output_size": [
+        608,
+        925
+      ],
+      "source_center_x": 332.5,
+      "source_bottom": 1079,
+      "main_component_area": 303441,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "misho-amoli",
+      "action": "corner-sit",
+      "run": "misho-amoli-v1",
+      "state": "corner-sit",
+      "source_file": "corner-sit.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        665,
+        160,
+        1276,
+        1084
+      ],
+      "output_size": [
+        611,
+        924
+      ],
+      "source_center_x": 970.0,
+      "source_bottom": 1079,
+      "main_component_area": 303207,
+      "resized": false
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "carola",
+      "action": "lose",
+      "run": "carola-v1",
+      "state": "lose",
+      "source_file": "lose.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        69,
+        116,
+        616,
+        1145
+      ],
+      "output_size": [
+        547,
+        1029
+      ],
+      "source_center_x": 342.0,
+      "source_bottom": 1140,
+      "main_component_area": 285796,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "carola",
+      "action": "lose",
+      "run": "carola-v1",
+      "state": "lose",
+      "source_file": "lose.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        674,
+        436,
+        1254,
+        1111
+      ],
+      "output_size": [
+        580,
+        675
+      ],
+      "source_center_x": 963.5,
+      "source_bottom": 1106,
+      "main_component_area": 237810,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "carola",
+      "action": "lose",
+      "run": "carola-v2",
+      "state": "lose",
+      "source_file": "lose.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        83,
+        82,
+        599,
+        1142
+      ],
+      "output_size": [
+        516,
+        1060
+      ],
+      "source_center_x": 340.5,
+      "source_bottom": 1137,
+      "main_component_area": 304026,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "carola",
+      "action": "lose",
+      "run": "carola-v2",
+      "state": "lose",
+      "source_file": "lose.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1305,
+        1206
+      ],
+      "source_bbox": [
+        711,
+        211,
+        1245,
+        1142
+      ],
+      "output_size": [
+        534,
+        931
+      ],
+      "source_center_x": 977.5,
+      "source_bottom": 1137,
+      "main_component_area": 266903,
+      "resized": false
+    }
+  ]
+}

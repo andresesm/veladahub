@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "jagger",
+      "action": "victory",
+      "run": "jagger-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        34,
+        11,
+        497,
+        962
+      ],
+      "output_size": [
+        463,
+        951
+      ],
+      "source_center_x": 265.0,
+      "source_bottom": 957,
+      "main_component_area": 179915,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "jagger",
+      "action": "victory",
+      "run": "jagger-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        559,
+        95,
+        1040,
+        962
+      ],
+      "output_size": [
+        481,
+        867
+      ],
+      "source_center_x": 799.0,
+      "source_bottom": 957,
+      "main_component_area": 190792,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "jagger",
+      "action": "victory",
+      "run": "jagger-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1598,
+        984
+      ],
+      "source_bbox": [
+        1104,
+        95,
+        1564,
+        962
+      ],
+      "output_size": [
+        460,
+        867
+      ],
+      "source_center_x": 1333.5,
+      "source_bottom": 957,
+      "main_component_area": 161490,
+      "resized": false
+    }
+  ]
+}

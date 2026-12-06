@@ -1,0 +1,92 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "misho-amoli",
+      "action": "charge",
+      "run": "misho-amoli-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1596,
+        985
+      ],
+      "source_bbox": [
+        29,
+        42,
+        491,
+        942
+      ],
+      "output_size": [
+        462,
+        900
+      ],
+      "source_center_x": 259.5,
+      "source_bottom": 937,
+      "main_component_area": 202594,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "misho-amoli",
+      "action": "charge",
+      "run": "misho-amoli-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1596,
+        985
+      ],
+      "source_bbox": [
+        547,
+        89,
+        1055,
+        942
+      ],
+      "output_size": [
+        508,
+        853
+      ],
+      "source_center_x": 800.5,
+      "source_bottom": 937,
+      "main_component_area": 190422,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "misho-amoli",
+      "action": "charge",
+      "run": "misho-amoli-v1",
+      "state": "charge",
+      "source_file": "charge.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1596,
+        985
+      ],
+      "source_bbox": [
+        1121,
+        57,
+        1567,
+        952
+      ],
+      "output_size": [
+        446,
+        895
+      ],
+      "source_center_x": 1343.5,
+      "source_bottom": 947,
+      "main_component_area": 191574,
+      "resized": false
+    }
+  ]
+}

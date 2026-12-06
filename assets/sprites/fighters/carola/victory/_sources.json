@@ -1,0 +1,179 @@
+{
+  "tool_version": "2.0.0",
+  "frames": [
+    {
+      "file": "01.png",
+      "character": "carola",
+      "action": "victory",
+      "run": "carola-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1597,
+        985
+      ],
+      "source_bbox": [
+        58,
+        146,
+        476,
+        967
+      ],
+      "output_size": [
+        418,
+        821
+      ],
+      "source_center_x": 266.5,
+      "source_bottom": 962,
+      "main_component_area": 153555,
+      "resized": false
+    },
+    {
+      "file": "02.png",
+      "character": "carola",
+      "action": "victory",
+      "run": "carola-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1597,
+        985
+      ],
+      "source_bbox": [
+        581,
+        145,
+        1018,
+        967
+      ],
+      "output_size": [
+        437,
+        822
+      ],
+      "source_center_x": 799.0,
+      "source_bottom": 962,
+      "main_component_area": 169862,
+      "resized": false
+    },
+    {
+      "file": "03.png",
+      "character": "carola",
+      "action": "victory",
+      "run": "carola-v1",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1597,
+        985
+      ],
+      "source_bbox": [
+        1128,
+        13,
+        1542,
+        967
+      ],
+      "output_size": [
+        414,
+        954
+      ],
+      "source_center_x": 1334.5,
+      "source_bottom": 962,
+      "main_component_area": 164933,
+      "resized": false
+    },
+    {
+      "file": "04.png",
+      "character": "carola",
+      "action": "victory",
+      "run": "carola-v2",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 1,
+      "sheet_size": [
+        1582,
+        994
+      ],
+      "source_bbox": [
+        37,
+        99,
+        491,
+        971
+      ],
+      "output_size": [
+        454,
+        872
+      ],
+      "source_center_x": 263.5,
+      "source_bottom": 966,
+      "main_component_area": 177032,
+      "resized": false
+    },
+    {
+      "file": "05.png",
+      "character": "carola",
+      "action": "victory",
+      "run": "carola-v2",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 2,
+      "sheet_size": [
+        1582,
+        994
+      ],
+      "source_bbox": [
+        552,
+        125,
+        1013,
+        972
+      ],
+      "output_size": [
+        461,
+        847
+      ],
+      "source_center_x": 782.0,
+      "source_bottom": 967,
+      "main_component_area": 183217,
+      "resized": false
+    },
+    {
+      "file": "06.png",
+      "character": "carola",
+      "action": "victory",
+      "run": "carola-v2",
+      "state": "victory",
+      "source_file": "victory.png.raw.png",
+      "source_kind": "raw",
+      "selection_reason": "raw_preferred_highres",
+      "frame_in_sheet": 3,
+      "sheet_size": [
+        1582,
+        994
+      ],
+      "source_bbox": [
+        1068,
+        22,
+        1550,
+        973
+      ],
+      "output_size": [
+        482,
+        951
+      ],
+      "source_center_x": 1308.5,
+      "source_bottom": 968,
+      "main_component_area": 205900,
+      "resized": false
+    }
+  ]
+}

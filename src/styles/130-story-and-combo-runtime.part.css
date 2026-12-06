@@ -1,0 +1,268 @@
+
+.game-menu.history-open .menu-logo{display:none !important;}
+/* === Story mode selection panel === */
+.history-menu-panel{
+  position:absolute;
+  inset:0;
+  overflow:hidden;
+  isolation:isolate;
+}
+.history-layout{
+  position:relative;
+  z-index:2;
+  width:min(1360px,96%);
+  height:84%;
+  margin:4.2% auto 0;
+  display:grid;
+  grid-template-rows:auto 1fr;
+  gap:14px;
+}
+.history-route-panel,
+.history-summary-panel{
+  position:relative;
+  min-width:0;
+  border:2px solid rgba(255,255,255,.12);
+  border-radius:24px;
+  background:linear-gradient(180deg,rgba(10,12,28,.9),rgba(8,10,20,.84));
+  box-shadow:0 18px 34px rgba(0,0,0,.34);
+}
+.history-route-panel{
+  display:grid;
+  justify-items:center;
+  align-content:center;
+  padding:16px 24px 18px;
+}
+.history-route-panel .quickplay-title,
+.history-route-subtitle{
+  display:none !important;
+}
+.history-route{
+  width:min(1240px,100%);
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  gap:clamp(8px,1vw,14px);
+  flex-wrap:nowrap;
+}
+.history-node{
+  flex:1 1 0;
+  min-width:0;
+  display:grid;
+  justify-items:center;
+  align-content:start;
+  gap:10px;
+  padding:4px 4px 0;
+  border:none;
+  background:transparent;
+  color:#fff;
+  cursor:pointer;
+  transition:transform .18s ease, filter .18s ease, opacity .18s ease;
+}
+.history-node:hover:not(:disabled),
+.history-node:focus-visible{
+  transform:translateY(-2px);
+  outline:none;
+}
+.history-node:disabled{cursor:default}
+.history-node-stage{display:none !important}
+.history-node-dot{
+  width:26px;
+  height:26px;
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#dbd9e8,#8f8ba4 62%,#47455b 100%);
+  box-shadow:0 0 0 3px rgba(255,255,255,.10);
+}
+.history-node-name{
+  max-width:none;
+  color:#e7e7ef;
+  font-size:clamp(.44rem,.72vw,.68rem);
+  line-height:1.2;
+  text-align:center;
+  text-transform:uppercase;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  letter-spacing:.06em;
+}
+.history-node.is-selected .history-node-dot{
+  box-shadow:0 0 0 3px rgba(255,243,166,.22),0 0 18px rgba(255,243,166,.18);
+  background:radial-gradient(circle at 35% 35%,#ffbbb3,#b31f1f 68%,#410808 100%);
+}
+.history-node.is-cleared .history-node-dot{
+  background:radial-gradient(circle at 35% 35%,#fff5d1,#dcb246 68%,#6b4f0d 100%);
+  box-shadow:0 0 0 3px rgba(255,243,166,.18),0 0 16px rgba(255,213,112,.24);
+}
+.history-node.is-frontier .history-node-dot{
+  animation:historyFrontierPulse 1.35s ease-in-out infinite;
+}
+.history-node.is-locked{
+  opacity:.95;
+}
+.history-node.is-locked .history-node-dot{
+  background:radial-gradient(circle at 35% 35%,#9190a4,#57536c 62%,#302d3e 100%);
+}
+.history-node.is-locked .history-node-name{
+  color:#c8c7d3;
+}
+.history-route-connector{
+  align-self:13px;
+  flex:0 0 clamp(24px,3vw,46px);
+  height:4px;
+  margin-top:11px;
+  border-radius:999px;
+  background:rgba(255,255,255,.14);
+}
+.history-route-connector.is-active{
+  background:linear-gradient(90deg,#b6b5c6,#efe8aa);
+}
+.history-summary-panel{
+  display:grid;
+  justify-items:center;
+  align-content:start;
+  gap:clamp(12px,1.5vw,18px);
+  padding:clamp(16px,1.6vw,24px) clamp(22px,2vw,34px) clamp(22px,2.2vw,28px);
+}
+.history-stage-text{
+  color:#f3f0c0;
+  font-size:clamp(.92rem,1.9vw,1.5rem);
+  letter-spacing:.42em;
+  text-indent:.42em;
+  text-shadow:3px 3px 0 rgba(0,0,0,.55);
+}
+.history-versus-board{
+  width:min(980px,100%);
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  align-items:end;
+  gap:clamp(8px,1.2vw,20px);
+}
+.history-portrait-card{
+  min-width:0;
+  display:grid;
+  justify-items:center;
+  gap:12px;
+}
+.history-portrait{
+  width:min(100%,420px);
+  height:min(43vh,420px);
+  object-fit:contain;
+  image-rendering:auto;
+  filter:drop-shadow(8px 10px 0 rgba(0,0,0,.34));
+}
+.history-portrait-label{
+  color:#ffffff;
+  font-size:clamp(.70rem,1.18vw,.96rem);
+  line-height:1.1;
+  text-align:center;
+  text-transform:uppercase;
+  letter-spacing:.06em;
+  text-shadow:3px 3px 0 rgba(0,0,0,.55);
+}
+.history-versus-mark{
+  align-self:center;
+  color:#cb221f;
+  font-size:clamp(1.8rem,4vw,4rem);
+  font-style:italic;
+  line-height:1;
+  text-shadow:3px 3px 0 rgba(0,0,0,.55);
+}
+.history-fighter-name,
+.history-difficulty{
+  display:none !important;
+}
+.history-record-grid{
+  width:min(760px,100%);
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+}
+.history-record-card{
+  min-width:0;
+  display:grid;
+  gap:6px;
+  padding:12px 10px;
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,.12);
+  background:rgba(255,255,255,.04);
+  text-align:center;
+}
+.history-record-label{
+  color:#aeb7d1;
+  font-size:clamp(.38rem,.70vw,.56rem);
+  letter-spacing:.16em;
+}
+.history-record-value{
+  color:#fff;
+  font-size:clamp(.66rem,1.08vw,.96rem);
+}
+.history-status-text{
+  min-height:1.6em;
+  color:#d8ddf0;
+  font-size:clamp(.44rem,.8vw,.66rem);
+  line-height:1.45;
+  text-align:center;
+}
+.history-start-btn{
+  min-width:min(300px,100%);
+}
+@keyframes historyFrontierPulse{
+  0%,100%{transform:scale(1); box-shadow:0 0 0 3px rgba(255,243,166,.08),0 0 8px rgba(215,70,70,.18)}
+  50%{transform:scale(1.16); box-shadow:0 0 0 4px rgba(255,243,166,.22),0 0 18px rgba(255,243,166,.22)}
+}
+@media (max-width: 920px){
+  .history-layout{
+    width:94%;
+    height:88%;
+    margin-top:3.2%;
+    gap:10px;
+  }
+  .history-route{gap:8px}
+  .history-node{flex:1 1 0; min-width:0}
+  .history-node-name{max-width:100%; overflow:hidden; text-overflow:ellipsis; font-size:.42rem}
+  .history-route-connector{flex-basis:18px}
+  .history-versus-board{grid-template-columns:1fr; justify-items:center}
+  .history-versus-mark{transform:rotate(90deg)}
+  .history-portrait{height:min(28vh,220px)}
+  .history-record-grid{grid-template-columns:1fr}
+}
+
+/* === PunchHUB player combo system === */
+.combo-badge{
+  position:absolute;
+  z-index:14;
+  right:clamp(18px,3.2%,42px);
+  bottom:27%;
+  padding:7px 10px 6px;
+  border:2px solid rgba(255,232,116,.78);
+  border-radius:8px;
+  background:rgba(20,9,17,.72);
+  color:#ffe374;
+  font-family:'PressStart2P',monospace;
+  font-size:clamp(.62rem,1.45vw,1rem);
+  line-height:1;
+  text-shadow:2px 3px 0 #6e3200;
+  box-shadow:3px 4px 0 rgba(0,0,0,.48);
+  opacity:0;
+  transform:scale(.82) rotate(-3deg);
+  transform-origin:center;
+  pointer-events:none;
+  transition:opacity .10s linear,transform .10s steps(2,end);
+}
+.combo-badge.is-visible{
+  opacity:1;
+  transform:scale(1) rotate(-3deg);
+}
+.combo-badge.is-pulse{
+  animation:punchhubComboPulse .16s steps(2,end);
+}
+@keyframes punchhubComboPulse{
+  0%{transform:scale(.90) rotate(-3deg)}
+  55%{transform:scale(1.14) rotate(-3deg)}
+  100%{transform:scale(1) rotate(-3deg)}
+}
+html.mobile-game .combo-badge{
+  right:3.5%;
+  bottom:29%;
+  font-size:clamp(.42rem,1.5vh,.72rem);
+  padding:5px 7px 4px;
+}
