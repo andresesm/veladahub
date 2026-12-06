@@ -1,0 +1,171 @@
+{
+  "format": "punchhub-save",
+  "version": 6,
+  "profile": {
+    "name": "TEST100",
+    "gender": "male",
+    "protagonistId": "main-male"
+  },
+  "intro": {
+    "revision": "opening-v1",
+    "completed": true
+  },
+  "tutorial": {
+    "completed": true
+  },
+  "unlocks": {
+    "fighters": {
+      "carola": true,
+      "westcol": true,
+      "viruzz": true,
+      "jagger": true,
+      "faceless": true,
+      "ishowspeed": true,
+      "misho": true,
+      "ibai1": true,
+      "ibai2": true,
+      "ibai3": true,
+      "ibai4": true,
+      "ibai5": true,
+      "ibai6": true
+    }
+  },
+  "story": {
+    "defeated": {
+      "carola": true,
+      "westcol": true,
+      "viruzz": true,
+      "jagger": true,
+      "faceless": true,
+      "ishowspeed": true,
+      "misho": true,
+      "ibai1": true,
+      "ibai2": true,
+      "ibai3": true,
+      "ibai4": true,
+      "ibai5": true,
+      "ibai6": true
+    },
+    "endingSeen": true
+  },
+  "challengeDefeated": {
+    "ibai1": true,
+    "ibai2": true,
+    "ibai3": true,
+    "ibai4": true,
+    "ibai5": true,
+    "ibai6": true
+  },
+  "record": {
+    "wins": 13,
+    "losses": 0
+  },
+  "totalFights": 13,
+  "totalFightMs": 780000,
+  "bestKoMs": 10000,
+  "perfectWins": 13,
+  "fighters": {
+    "carola": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 10000
+    },
+    "westcol": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 10250
+    },
+    "viruzz": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 10500
+    },
+    "jagger": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 10750
+    },
+    "faceless": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 11000
+    },
+    "ishowspeed": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 11250
+    },
+    "misho": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 11500
+    },
+    "ibai1": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 11750
+    },
+    "ibai2": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 12000
+    },
+    "ibai3": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 12250
+    },
+    "ibai4": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 12500
+    },
+    "ibai5": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 12750
+    },
+    "ibai6": {
+      "wins": 1,
+      "losses": 0,
+      "fights": 1,
+      "beaten": true,
+      "bestKoMs": 13000
+    }
+  },
+  "modes": {
+    "ibaiChallenge": {
+      "completed": true,
+      "bestTimeMs": 180000,
+      "bestStage": 6
+    },
+    "tower": {
+      "bestFloor": 7
+    }
+  },
+  "updatedAt": "2026-10-05T15:12:08.671778Z"
+}
